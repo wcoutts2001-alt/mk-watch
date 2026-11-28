@@ -37,7 +37,7 @@
     "website:15900bf724060928",
     "website:7da7464fa6abab7f"
    ],
-   "last_success_at": "2026-11-28T03:24:50+00:00",
+   "last_success_at": "2026-11-28T12:06:21+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-11-26T20:21:19+00:00"
   },
@@ -106,11 +106,12 @@
     "facebook:cf90ce5b437bdf72",
     "facebook:690209f75b93b580",
     "facebook:325a65efbbb3ce46",
-    "facebook:33133da6eb665406"
+    "facebook:33133da6eb665406",
+    "facebook:05646eed312de8af"
    ],
-   "last_success_at": "2026-11-28T03:24:50+00:00",
+   "last_success_at": "2026-11-28T12:06:21+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-11-27T12:12:45+00:00"
+   "last_new_item_at": "2026-11-28T12:06:21+00:00"
   },
   "instagram": {
    "seen": [
@@ -134,7 +135,7 @@
     "instagram:e6738ad252d2dcb6",
     "instagram:1b1b9f00f77130db"
    ],
-   "last_success_at": "2026-11-28T03:24:50+00:00",
+   "last_success_at": "2026-11-28T12:06:21+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-11-26T20:21:19+00:00"
   },
@@ -142,15 +143,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-11-28T03:24:50+00:00",
+   "last_success_at": "2026-11-28T12:06:21+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:7d1a34ad5e289677",
-    "news:cbb8b97f93efb4b2",
     "news:58007f0fb7a80841",
     "news:86508fc1cb583d10",
     "news:d51b9175588cdfdc",
@@ -648,11 +647,13 @@
     "news:e0292ce36319c6b7",
     "news:b674964f93f64a03",
     "news:626f8e438bf5ac47",
-    "news:0f5e7ac3aedc640b"
+    "news:0f5e7ac3aedc640b",
+    "news:976e6e1e38e7d64d",
+    "news:191be0077eb5def1"
    ],
-   "last_success_at": "2026-11-28T03:24:50+00:00",
+   "last_success_at": "2026-11-28T12:06:21+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-11-27T21:18:52+00:00"
+   "last_new_item_at": "2026-11-28T12:06:21+00:00"
   }
  },
  "digest_queue": [],
