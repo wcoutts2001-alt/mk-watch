@@ -37,7 +37,7 @@
     "website:15900bf724060928",
     "website:7da7464fa6abab7f"
    ],
-   "last_success_at": "2026-11-28T12:06:21+00:00",
+   "last_success_at": "2026-11-28T19:58:35+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-11-26T20:21:19+00:00"
   },
@@ -109,7 +109,7 @@
     "facebook:33133da6eb665406",
     "facebook:05646eed312de8af"
    ],
-   "last_success_at": "2026-11-28T12:06:21+00:00",
+   "last_success_at": "2026-11-28T19:58:35+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-11-28T12:06:21+00:00"
   },
@@ -135,7 +135,7 @@
     "instagram:e6738ad252d2dcb6",
     "instagram:1b1b9f00f77130db"
    ],
-   "last_success_at": "2026-11-28T12:06:21+00:00",
+   "last_success_at": "2026-11-28T19:58:35+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-11-26T20:21:19+00:00"
   },
@@ -143,33 +143,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-11-28T12:06:21+00:00",
+   "last_success_at": "2026-11-28T19:58:35+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:58007f0fb7a80841",
-    "news:86508fc1cb583d10",
-    "news:d51b9175588cdfdc",
-    "news:8c13765f873cf84c",
-    "news:1d6b44694a98d32c",
-    "news:708e17ae456f8187",
-    "news:91e453cddbf36b82",
-    "news:49b783661ed1678f",
-    "news:c79e5ca9154a2432",
-    "news:bb55a0c83427e5ee",
-    "news:af6a3a5de567fb85",
-    "news:24166a41d78759ec",
-    "news:e0af7cf14f4c089b",
-    "news:2e6fd01521123a83",
-    "news:145c577a92909596",
-    "news:d906ef23be49e0f6",
-    "news:bf58714ca2b3c213",
-    "news:156756deee4d313d",
-    "news:3cfa17fd9da9468d",
-    "news:9e325343e1a6d67e",
     "news:4296a12d4cb017b3",
     "news:7ce49365535c19db",
     "news:79fe98554843086c",
@@ -649,13 +629,33 @@
     "news:626f8e438bf5ac47",
     "news:0f5e7ac3aedc640b",
     "news:976e6e1e38e7d64d",
-    "news:191be0077eb5def1"
+    "news:191be0077eb5def1",
+    "news:e1dec106314425ef",
+    "news:3974f4209acde222",
+    "news:8baeba3aa7422b95",
+    "news:112beb1341b987fe",
+    "news:82ad2e2846e107ae",
+    "news:857b46b508527987",
+    "news:67c362d1bf2a09a1",
+    "news:3a81aee7ace55054",
+    "news:4b67c089bf11b411",
+    "news:c85014d1746ea3d3",
+    "news:b70a83d8b9771bbd",
+    "news:2c47fe8282ae3831",
+    "news:7b1ebb273530654f",
+    "news:e43d6eb4604d9e60",
+    "news:ba4866b716c33fc0",
+    "news:91d07e3d5b83f9ab",
+    "news:fa99f47129b3613f",
+    "news:92511eceaca1a4da",
+    "news:8a7f38d03d002496",
+    "news:870987afc829893d"
    ],
-   "last_success_at": "2026-11-28T12:06:21+00:00",
+   "last_success_at": "2026-11-28T19:58:35+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-11-28T12:06:21+00:00"
+   "last_new_item_at": "2026-11-28T19:58:35+00:00"
   }
  },
  "digest_queue": [],
- "last_digest_date": "2026-11-27"
+ "last_digest_date": "2026-11-28"
 }
