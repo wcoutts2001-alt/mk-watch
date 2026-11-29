@@ -37,7 +37,7 @@
     "website:15900bf724060928",
     "website:7da7464fa6abab7f"
    ],
-   "last_success_at": "2026-11-28T19:58:35+00:00",
+   "last_success_at": "2026-11-29T01:06:05+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-11-26T20:21:19+00:00"
   },
@@ -109,7 +109,7 @@
     "facebook:33133da6eb665406",
     "facebook:05646eed312de8af"
    ],
-   "last_success_at": "2026-11-28T19:58:35+00:00",
+   "last_success_at": "2026-11-29T01:06:05+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-11-28T12:06:21+00:00"
   },
@@ -135,7 +135,7 @@
     "instagram:e6738ad252d2dcb6",
     "instagram:1b1b9f00f77130db"
    ],
-   "last_success_at": "2026-11-28T19:58:35+00:00",
+   "last_success_at": "2026-11-29T01:06:05+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-11-26T20:21:19+00:00"
   },
@@ -143,20 +143,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-11-28T19:58:35+00:00",
+   "last_success_at": "2026-11-29T01:06:05+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:4296a12d4cb017b3",
-    "news:7ce49365535c19db",
-    "news:79fe98554843086c",
-    "news:0b9ec56783d9a7ab",
-    "news:0fedcd0f1ba2fa70",
-    "news:92a7994f499b6e89",
-    "news:1c32eb61f4ec1e84",
     "news:aedf009345281903",
     "news:3e3a1275d8720638",
     "news:7ab42d66fff56480",
@@ -649,13 +642,39 @@
     "news:fa99f47129b3613f",
     "news:92511eceaca1a4da",
     "news:8a7f38d03d002496",
-    "news:870987afc829893d"
+    "news:870987afc829893d",
+    "news:c0ef749901b42db2",
+    "news:61d534ea22db383f",
+    "news:f5b1dd947e95566d",
+    "news:21d2c84fc8080a1b",
+    "news:647dae9f71adc826",
+    "news:0264810d8e094f51",
+    "news:475d56aa6e66b9ce"
    ],
-   "last_success_at": "2026-11-28T19:58:35+00:00",
+   "last_success_at": "2026-11-29T01:06:05+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-11-28T19:58:35+00:00"
+   "last_new_item_at": "2026-11-29T01:06:05+00:00"
   }
  },
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "text": "Jourová: Rezoluce naznačuje, že v Česku dochází k orbánizaci a vypínají se demokratické pojistky - iROZHLAS\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwgFBVV95cUxPR0E0SUhGVjU2RUZlZnM5bkxFMTNFM29WVFRHTkVkUVZmdG9NZ21lVGpGR0J3RHVWRUxGYkpIc0ZKWHNzUGlGUGk2R0pUVlQxaWhrRjN0NzF2MHAyMGRoNVNxU25PRTJXY2xabVBwWndyNWNqbXZFT2xENkpqM3FDWm1MNTl0LVZGMGExTTN6TTRkbkNaRHRyM1JuZFFYbGY1UV9XSmc1SGVPdk51ekVMSFhFMk1vbTR4ZFBlYkNyUjNxZw?oc=5"
+  },
+  {
+   "text": "HANIFF VIII Červený koberec: Spojení vietnamských a mezinárodních filmových barev. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimwFBVV95cUxQd2I3ZlE1TkN4bUtSV2lZOEZMTTIySmpuOWxJOUQtd0Z5T1FaNmowUXkwMmotbkFpUWFsa1l0dVFRVENhcmZVNkRyRTR6VlhNZTlxd2xweF9jRFRsUmRfTVRSR25ySFozenJXNFBXRXdqRnAwUGtfUUZCZENqNWN4RjA3bXBKOEVTY0RDRkVCWE9WM3dJN0ljVHp4RQ?oc=5"
+  },
+  {
+   "text": "Provincie Ninh Binh po organizační restrukturalizaci převádí a jmenuje 14 vedoucích do 2 oddělení. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilAFBVV95cUxNd2s3aDhQSzdzTUMzdThvUDNOQ1Z2ZzZ3WTMxcVdQWTIzUUdTbkJqQS1XMzI3YnIxWlRTY1JZbmRrV2g5b3ZuVGlhOWZwOTc5T285UDh2YWhwTlBITXhxajZfeUgtRXZmTW55X2wzMm5Pblp2Z3d2YnkwbDByMjhPWHByWkpVdE5LazNnZ2Q0TFNJY3RE?oc=5"
+  },
+  {
+   "text": "Slavnostní zahájení badmintonového turnaje mládeže a klubů provincie Thai Nguyen 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirwFBVV95cUxQaHlCci1zRDNBMmFQY21HX3kzTFppYW1EcUdRZjNLLXdyMzBvS2V4Tzkzcm1sQmJsck5NOU84WGZ5R0p4U3Z5a3ctU1l2UkhhTDJHNWFBRGhxQ0dLS0dkY0NRanVKMVRTTlhEQWV3TGVRUENObVlNMEhGMmU2czNKT2lJVlBobkNlMFZwcWRJdEEtTHZyT01pek5XRGE0cVN3ZmNCaFJDeHhjd29SajRR?oc=5"
+  },
+  {
+   "text": "Ti, kteří v komunitě udržují silné informační zdroje. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMihAFBVV95cUxOYTd2X3RwbWpicEFnVko2T0dEenB3YktCd051enFFRlBMQ2RDeEFwS1pqdjkzcWd0aFdadTNra0FfdHBSeHBCekdpQmN0MTV5RXJKNmZoSVhGb18yVXhXY1RRa2hpckx4cmk0ZTZoNDBMZU90NmpaeXFIMTBxREkwelRwU2U?oc=5"
+  },
+  {
+   "text": "Správa a propagace hodnoty výtvarného umění, fotografie a výstav v Dong Nai. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilwFBVV95cUxON1VzbmxtRHN5aWc1bHhBNlNSdEQxNm55dHBqdFNzNzB0TkJadjZZS3F3OTBIa3NIU0x4bHRKVGRxbFEwNHJFSVNKc2RnbFNTdnF1d1AxNE93elRyb05BTGFoeDN0QWdscmwxQ3JUOVZDZ3FyWFEzSE9mRWxMXzZRRjlOTW5FbkF6ckhBRkRfZUhlbjEzLUZz?oc=5"
+  }
+ ],
  "last_digest_date": "2026-11-28"
 }
