@@ -37,7 +37,7 @@
     "website:15900bf724060928",
     "website:7da7464fa6abab7f"
    ],
-   "last_success_at": "2026-11-29T17:11:25+00:00",
+   "last_success_at": "2026-11-29T23:08:02+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-11-26T20:21:19+00:00"
   },
@@ -110,7 +110,7 @@
     "facebook:05646eed312de8af",
     "facebook:f75034e3d7904b23"
    ],
-   "last_success_at": "2026-11-29T17:11:25+00:00",
+   "last_success_at": "2026-11-29T23:08:02+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-11-29T08:43:11+00:00"
   },
@@ -136,7 +136,7 @@
     "instagram:e6738ad252d2dcb6",
     "instagram:1b1b9f00f77130db"
    ],
-   "last_success_at": "2026-11-29T17:11:25+00:00",
+   "last_success_at": "2026-11-29T23:08:02+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-11-26T20:21:19+00:00"
   },
@@ -144,17 +144,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-11-29T17:11:25+00:00",
+   "last_success_at": "2026-11-29T23:08:02+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:5a4359583eb6d501",
-    "news:00622c02fbfb5d6e",
-    "news:0f8ea4946fec45b4",
-    "news:01e7d1f1e5324904",
     "news:1b4f30cfa32d537d",
     "news:a0b0963ae90dddd1",
     "news:fe490c6dd6072d9a",
@@ -650,13 +646,27 @@
     "news:4989a7a242e9eb82",
     "news:9a336f46da615f07",
     "news:d32d2d82d63baf68",
-    "news:b6a899a3db05563e"
+    "news:b6a899a3db05563e",
+    "news:bafa84bcf2f0c61d",
+    "news:decaecf290b02850",
+    "news:5f20a1d4758a7c48",
+    "news:b8dbbce0c44454ac"
    ],
-   "last_success_at": "2026-11-29T17:11:25+00:00",
+   "last_success_at": "2026-11-29T23:08:02+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-11-29T17:11:25+00:00"
+   "last_new_item_at": "2026-11-29T23:08:02+00:00"
   }
  },
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "text": "GALERIE: Kauza vily na Petřinách: Už není památkou, bourat ji majitel ale nesmí | FOTO 3 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwwFBVV95cUxPOFhMNTNtQm1Xc1B2YlVJalNNVUdjRkdDYU56aFR6dTNkMkY0ekRDb0l5ZVNuQ1VHS1JBRlZ3ME5CTDdBQ1ZQbnNrVjc2RDhBMDBTNXVSRDA5a241X2ZJWWx5VEtEX2Vwa2FXeG1Ua0Zwa3FEVXVwM3VIbE8xZlA2TnBScnFCbUJ4UFZ2UXM2X1BDSUFkMldzVGstZlA1c2M5SE5PcWttZHdnXzVib2pBQ0RPLWcyU2J5V2Q1aU40SEo1cGc?oc=5"
+  },
+  {
+   "text": "Kino se musí skutečně stát předním kulturním průmyslem. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikgFBVV95cUxPaEtGN3pNWldtR3loM0FKTlVLbnFNUDJFS3lzY3pQUll0MGJkUVBONXpfTVhadXpZOUFlZ2VndnY1NDZoaVlOZ19zZkg3MFBwR0FKaVdtYjFJQ3Y3QTdud21ZRDd6aU9oZDBBWG95WFVNbVVMVXRMTlJTZGRScmNiMTg0c1l0UlBzOXNwZkxESGd1Zw?oc=5"
+  },
+  {
+   "text": "V roce 2026 ocenění 109 vynikajících příkladů v oblasti informování na místní úrovni v celé zemi. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirAFBVV95cUxNMGJIQVNxcFhpRG1JeGdzQVB6MWNtazNpeFRtTW0wLXJocU9RNVE3dlRjVGlteEpSUVdObWdmODMxQWk0NXdSM080R2J4WHAxamFaczB1TWhKcFZOMVpIaEV5Q0toUW9zMW5IZVY5QXpUNTY5UWZTNE92OFRRZVdoLWFOZ0NsZ3V6V29fZjBUbU9EWnRLZTF1S0E5WGxjOUxvblVSSHdSY1FBZ2dZ?oc=5"
+  }
+ ],
  "last_digest_date": "2026-11-29"
 }
