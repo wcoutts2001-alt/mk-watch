@@ -37,7 +37,7 @@
     "website:15900bf724060928",
     "website:7da7464fa6abab7f"
    ],
-   "last_success_at": "2026-11-29T23:08:02+00:00",
+   "last_success_at": "2026-11-30T04:12:12+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-11-26T20:21:19+00:00"
   },
@@ -110,7 +110,7 @@
     "facebook:05646eed312de8af",
     "facebook:f75034e3d7904b23"
    ],
-   "last_success_at": "2026-11-29T23:08:02+00:00",
+   "last_success_at": "2026-11-30T04:12:12+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-11-29T08:43:11+00:00"
   },
@@ -136,7 +136,7 @@
     "instagram:e6738ad252d2dcb6",
     "instagram:1b1b9f00f77130db"
    ],
-   "last_success_at": "2026-11-29T23:08:02+00:00",
+   "last_success_at": "2026-11-30T04:12:12+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-11-26T20:21:19+00:00"
   },
@@ -144,18 +144,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-11-29T23:08:02+00:00",
+   "last_success_at": "2026-11-30T04:12:12+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:1b4f30cfa32d537d",
-    "news:a0b0963ae90dddd1",
-    "news:fe490c6dd6072d9a",
-    "news:517b38aa0aea4f82",
-    "news:3e2699d3b845052c",
     "news:f8f2a8a8df0d43c5",
     "news:b7d561ae5edf88a3",
     "news:1b83761cf54434b2",
@@ -650,11 +645,16 @@
     "news:bafa84bcf2f0c61d",
     "news:decaecf290b02850",
     "news:5f20a1d4758a7c48",
-    "news:b8dbbce0c44454ac"
+    "news:b8dbbce0c44454ac",
+    "news:c7f7c9ff3d7ec327",
+    "news:95b2f2ea752e4214",
+    "news:8788ce692d3f4d89",
+    "news:2196db6f438473cd",
+    "news:babcf823df573e27"
    ],
-   "last_success_at": "2026-11-29T23:08:02+00:00",
+   "last_success_at": "2026-11-30T04:12:12+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-11-29T23:08:02+00:00"
+   "last_new_item_at": "2026-11-30T04:12:12+00:00"
   }
  },
  "digest_queue": [
@@ -666,6 +666,21 @@
   },
   {
    "text": "V roce 2026 ocenění 109 vynikajících příkladů v oblasti informování na místní úrovni v celé zemi. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirAFBVV95cUxNMGJIQVNxcFhpRG1JeGdzQVB6MWNtazNpeFRtTW0wLXJocU9RNVE3dlRjVGlteEpSUVdObWdmODMxQWk0NXdSM080R2J4WHAxamFaczB1TWhKcFZOMVpIaEV5Q0toUW9zMW5IZVY5QXpUNTY5UWZTNE92OFRRZVdoLWFOZ0NsZ3V6V29fZjBUbU9EWnRLZTF1S0E5WGxjOUxvblVSSHdSY1FBZ2dZ?oc=5"
+  },
+  {
+   "text": "Ke střetu zájmů u grantových komisí máme analýzu, tvrdil náměstek. Resort kultury ale přiznal, že neexistuje - iROZHLAS\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiywFBVV95cUxQNWFZS3dCVVV4NkxlY3RSU25PaV9jYWU3NkRzLUZHTm9nOF9oV1c4VHRITEgtX3BqbWhBdWtyUHFLcVpLeG4xa01Kd1IyQjBZY2ZVYnZYWURRS3FiRE9PS0R0SkoyaUxLMUJxTlRpODFuNUVXejBZZnJ3Rl85Ymx3SEdaczFGNzlxV2h0WnF5SDd0MEFhd01SMVA4dDVDcXFKTDU2UjM5dG9wMEJWa2FNS0JnNmUwWlQxWjdxbDF3TkpCYzlZd1NXSW9pSQ?oc=5"
+  },
+  {
+   "text": "Slavnostní zakončení Hanojského festivalu kreativního designu 2026 představuje začátek nové kapitoly pro kreativní ekonomiku hlavního města. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuwFBVV95cUxNRnhzbXJHbVc5N0J6VjZSSktJYmEwYXBaUDY5R0VmMDNLUzBmTnBVR1ZvX0s2TC1scnhWRkN5U1NpRlNDU19MOFk2RWMyRFdnX2Ztb0t6cTZaZ09rRDh4N242QUdyREdUT3MzWlhoZ2lWWlZPcTRGNFdhN2JQeFV2ejBSZTlSeC15M1dRaHUxS1p2SGMySkNLNVZkSXZnY2JYNXNuUkFYYS02SjczU0NYamhIdFdxYk93cW5R?oc=5"
+  },
+  {
+   "text": "Šíření poselství o ochraně moře a ostrovů před Con Dao. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMie0FVX3lxTFBFZzdVVzlJc2c2dkg5UXhNeU9udkVqcmdsdEk5WjBIeFFLb0tBUy1uYmhjcjRRd0wydVBScHBhb0VnY3RpblViN21SX1haakZMTHhMMGdFQlpLdVZacEhNRUJsZ3dqdGtrUkxwR3FwV1piVVE4UG9VQXJUMA?oc=5"
+  },
+  {
+   "text": "Gia Lai rozšiřuje areál historického centra Dvojčat o téměř 9 300 m². - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiiAFBVV95cUxOeHU0ODZNYTQ5VW0ySHVFeXNtSndpRG5hRGZOZGxNanpwOHRaQW02alg4bVVBMkhWeHI2dzNXbGJoWGRra2sxZkgtOW4wRlZ5U18zNVFKenYtTXZCd1U3OWJoX1gwRGFxVEczcFlaaDFMbXhoUjhFWHpHWHNaNHhGNnVRci1LcGxR?oc=5"
+  },
+  {
+   "text": "VPUB - Místopředseda provinčního lidového výboru Nguyen Minh Phu se zúčastnil slavnostního zahájení běžeckého závodu Pu To Co Peak 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizwFBVV95cUxOLWJveGtiVFlpbWozeHlqSWNZU3BCUzJjLVRjVjdJOGltMkh4SUU3UmhtRURtckhSVGpGMkpvaUdhQm9UX0R4N3V4Q3BDTUkzYnN2TGo4MkZ4aVIwVnpuT2dlRW5SdUU2QUoydVpFWWZ5RWZkdkdGWXN2clZkdlNHS3l4NGdCbGhibUhjMHZmWWczYzBFMW0yVklBRGs0Ylk4SjU1eVJTVElOeFUwVDBQRHltVnpfUUJSbEJzamN1M0E1Um1UbW9JWEVOMEh4OHM?oc=5"
   }
  ],
  "last_digest_date": "2026-11-29"
