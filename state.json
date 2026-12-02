@@ -38,7 +38,7 @@
     "website:7da7464fa6abab7f",
     "website:e4c99798b65f543f"
    ],
-   "last_success_at": "2026-12-01T05:59:46+00:00",
+   "last_success_at": "2026-12-02T01:59:26+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-11-30T15:27:46+00:00"
   },
@@ -115,7 +115,9 @@
    ],
    "last_success_at": "2026-12-01T05:59:46+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-01T05:59:46+00:00"
+   "last_new_item_at": "2026-12-01T05:59:46+00:00",
+   "first_error_at": "2026-12-02T01:59:26+00:00",
+   "last_error": "RSS-Bridge HTTP 404: RSS-Bridge Bridge not found"
   },
   "instagram": {
    "seen": [
@@ -138,40 +140,24 @@
     "instagram:6bd9d8132fb150bc",
     "instagram:e6738ad252d2dcb6",
     "instagram:1b1b9f00f77130db",
-    "instagram:cf8539117338ab48"
+    "instagram:cf8539117338ab48",
+    "instagram:f259d61f378c1c74"
    ],
-   "last_success_at": "2026-12-01T05:59:46+00:00",
+   "last_success_at": "2026-12-02T01:59:26+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-11-30T15:27:46+00:00"
+   "last_new_item_at": "2026-12-02T01:59:26+00:00"
   },
   "x": {
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-01T05:59:46+00:00",
+   "last_success_at": "2026-12-02T01:59:26+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:f06379744d77eb1e",
-    "news:2d51e7672031d163",
-    "news:406f965fa86cc7a0",
-    "news:2bfa7a201ccc4cbf",
-    "news:0066843018fe9ebb",
-    "news:887a675e25f52a31",
-    "news:8ccae189e6bdaa68",
-    "news:902c065e6c65b9d9",
-    "news:f39871ac189337c3",
-    "news:3de175abe12d08a9",
-    "news:32ac3597e9aa62da",
-    "news:f3b9a9a4159b80c4",
-    "news:76bc7081ffa8a334",
-    "news:2e8a443fbe0cc7c8",
-    "news:eda80e9593b79ad9",
-    "news:497381b64ce86c0d",
-    "news:141c09841b367b9a",
     "news:58273428eb535db3",
     "news:94e43473c477d19f",
     "news:b727446ab7d0b6ad",
@@ -654,11 +640,28 @@
     "news:4d3fa732dd201baa",
     "news:cd46daa428c50e95",
     "news:a53efe41d8126d9e",
-    "news:4b6b0702855cc183"
+    "news:4b6b0702855cc183",
+    "news:10d579e7080e8a42",
+    "news:0c68ed7c707a5753",
+    "news:6f3885b8ad9f2f7e",
+    "news:0dd57c605afe0891",
+    "news:93b7a5e05f5465c6",
+    "news:0bdd84b255e5dbde",
+    "news:53ce426d707e2c3c",
+    "news:6bf4ae0cecb50ae7",
+    "news:3e7e4388f488cca6",
+    "news:44c2db2dd8d8bad0",
+    "news:921a335a2f8d15f3",
+    "news:280085bad870f717",
+    "news:d5dc59cd84e97330",
+    "news:9c5cef2b74db1d9e",
+    "news:58128bbc24b85f06",
+    "news:fd0398444bb5dc86",
+    "news:5e23309230e34d60"
    ],
-   "last_success_at": "2026-12-01T05:59:46+00:00",
+   "last_success_at": "2026-12-02T01:59:26+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-01T05:59:46+00:00"
+   "last_new_item_at": "2026-12-02T01:59:26+00:00"
   }
  },
  "digest_queue": [
@@ -769,6 +772,60 @@
   },
   {
    "text": "Da Nang uspořádá soutěž o nejlepšího turistického průvodce v roce 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijwFBVV95cUxQeTV5VVRIQkZGZHpKaUhGai03QWtoNFJjNXdGZWpyclBZaFNuSGhDRnhOYVV2aFBGVGtyV1FSUzV3LU9uVE44M1NJRXJBdWRyRHk2X1pubmZfaWNIbUtzSkZtTnJjczZOWE9MZ2RrNE5WcUdCYm1sOUNaTTV6MFJ6Skw5OFloT3A4Z0ppNXdnRQ?oc=5"
+  },
+  {
+   "text": "O podporu Ministerstva kultury se pro rok 2027 uchází 35 festivalových projektů....\n(Instagram)\nhttps://www.instagram.com/p/DgZtYK6o5zm/"
+  },
+  {
+   "text": "O státní podporu na rok 2027 požádalo ministerstvo kultury 35 festivalů - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiXEFVX3lxTE9zSjlmMHg1Uk13QUstbUZBdWtxWU1XZXNxWFVKeEQzdVdUb25uZUtiUkRwdUduVWR4bmphbFk4UDNoemRORkYydl9nNFBuSE8yM0hFVEZseTAyWUxy?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury, sportu a cestovního ruchu vyzývá veřejnost k hlasování o 10 nejvýznamnějších akcích roku 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqAFBVV95cUxPRTJVSk96TVNsMTZIdFdQNTZWczNsTWhsamw3WUF3S3RzUi1EbGFZaFl1dnVsck5aQUpsTnZEWmcwZmxKZjVqQ2lMQWY2ZGdDYkRDTnIxSU1iSG4wNG5xY0dmLVFsSG1GcG1aekdORnFNQ0dZTDJxNUFjbmxERnB3NU5Jcm8xZ3VTLThKSVUyX01DT2NoY3lyc3pvRzM0WjJTZ3dKVzdlaWw?oc=5"
+  },
+  {
+   "text": "„Bojíme se o naše památky,“ vzkazuje Brno a žaluje ministerstvo kultury - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwgFBVV95cUxPbUZ6LVZUdDFSYlk0LWo5UjF0ZTdObnpRVWl1aFF2dDYtSThHeTRGb1JyWVpUTkVyeFhNb3BsblNLRXFYTVNrMjNNanl0b3pzM0V1Zy1OamhKWVpBbV93UTdUQ2o2VmljWG9NUDdXQzNRSnF6NWNsZ1NzelUyWkFLZzUtZ2h5Znc4eTVTMnpRcmh3VWxiUVAybjBQNXBMdF9Yb3EtdU00X2hXeGNTQWxuZEs3T1BUbHdKWlRNck5LTVA2UQ?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury, sportu a cestovního ruchu blahopřeje Laosu k 51. výročí státního svátku - Odbor mezinárodní spolupráce - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirAFBVV95cUxPQTdNYXlkNWdMMGlLSEs1LUxZR3BLWFhRQXVLX0lHLXpIdXdtZE5BZnQ1LWp4UWppOUp1M1JkaHZFVnhCUnN4bGxoUmpHTFJyemRIdi1NTmZmdmtRbHJ1VDlfRjNsV285aFctaGt4TjNTanZ3RllsVmtibHVJdDI2RWxzY3MxSUFhSVN5TGhYYUNTZWg2d2lsaElReEkxNnNqUWI3MGZWU2NpWjVr?oc=5"
+  },
+  {
+   "text": "Bára Hrzánová. Hollywood? Radši pojedu do Prachatic, herci jsou na pobavení a pak za hradby - Stream.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3AFBVV95cUxOS1VlcVdIVzRPdGtVY3o0elcza0ZMNnlMcTM1R3E4WWUwR19RYlhuaTJ0S2ZkZmtsUnJDZmQ3Z3JGd3FKVzdqbkxWQUJwUDlUOE5TN0pTTDlkSnVoSXZNaVhuMGgtNWZxZldxRjFXVzQyNzNBYTFHZ2lWWG1OYnJZRU1vaTUzNHR0dmpVTlYtYTV5aFBBVlctYmw1YWdFTkFKUExod2VRVEk5LVFMbVFLa29YOW9vQ0hLajcyRnlxcFFJUkZmVHotRUFwRFdudm41bmY0WlJmTGJtMGxP?oc=5"
+  },
+  {
+   "text": "GALERIE: Vary jako obří covid party: Maďar si kvůli respirátorům rýpl do hvězd i politiků | FOTO 29 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi1AFBVV95cUxPaW05d3RsbEVkTFBBenNCYlhhOGxWdWplRzI4VURwTXRDeXRrenlUQ3RuLTRWbElmeVR2Rzhka3VuNmVXQ1RaRDlxSElPaGlIcWxzLTBnMDR4OVhhTnYzYmhMcUpqZm5FOXdrQ0tWLWZ4a0NjMnlWdW5MUzVOdFlXN200Q29OMVo3dDRndXdqNFdKbEI3ZzFIZmpILXVMY1dGMjNqQ0E1a1pKeDRuaFpOV0l1OHFmZDk1a3dwaUhCSEJFeC03XzBKclpwcVcxUERGZndwcg?oc=5"
+  },
+  {
+   "text": "Kerský zázrak: Chata Bohumila Hrabala se vrátila do dob své největší slávy.Jak teď vypadá slavné místo v lese? - iDNES.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4AFBVV95cUxPTTNOQTdMZVVMMTBSeWxNRTlueTdLOG9TcVRJLURiZ2l4SUw3czNWM3ZYdGQ0bnB6Y1FTc1pBbUlFR1lCRHJ4TlJHWUpRMXQ1Y1cxWkgtYkRIZXhHQ0xqUFBSLVVVYjFwNFc3YkY4V2NldWdua1JiX2NwX2JDYWQ3UUM1d0FlOC0wMkxnb2FuTGFmbGI0TGVwNVA2X0hDVFRuWVRZQ0QwbkwtQjl3c2k3LTFZa2dVNDM1LXItUkVKRFJvVXY4M0o5bUlCLTlmcTJtTlliWTZvRlpVZktoNk4xWg?oc=5"
+  },
+  {
+   "text": "Slib, že nám nebudou vládnout nemehla, Babišovi nevyšel - iROZHLAS\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipAFBVV95cUxOYWkxdWRfX3d1dFFaTVZ5bFUwODhHZXdSdEdHV3ppVjZYS1otNVNQbU1ZMW9zS1pjZW9BdS0yMVJOYm04MjNQbU1KVmIxV3puaE13NVMwMHVBXzNSdXdJT2pLbjdRTzM3OHZkZHlqazdSLTMwUjAya21IQWh2eUU4ZmVYbmY0bzlzclQwbEFvYjBubFJoNEZXZ2FYMDZ5OXp5MzhITw?oc=5"
+  },
+  {
+   "text": "Občané mohou online hlasovat o 10 nejvýznamnějších kulturních, sportovních a turistických akcích roku 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiogFBVV95cUxPR0dUazd6YTA5T0tKbXRLQTIxQ05zV2prcHIwLXYwNmFBc25TbV9aZ3poTjAtaml3cXJCRXJLdTRwRXBMMDJqVlFwT1hwT18zU29qdHJkVzVuOE5DVU4wLU5nWkYwc0M3VnZqb09QLVN3MXIxSjQtYzFpUVBONFk4dzltbDRZZkNya2gtMFAtZjRYT1hCNFJZMjVRaU42OTBGNXc?oc=5"
+  },
+  {
+   "text": "Souhrn aktualit o aktivitách v sektoru kultury, sportu a cestovního ruchu k 1. prosinci 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimgFBVV95cUxQSm9rVHluY2EzbWc4bU9IVkVzNDFjUXZaVEJPdTNybUg2Ym1TVjVxaDMtMm5qa2d2T2psZzBVRndBMG5tTGpkUE5UYUdEbExUdVFISUR0T1FqXzlQeUFqU2EyMGRRUi1BbHRHaXNJOW11Y0hWdHpmdFB5UlN4Q0hPTno1dXFiZUkzVXRqYXA2d0ZESXF5TlpJS0RB?oc=5"
+  },
+  {
+   "text": "GALERIE: Do Juditiny věže na Karlově mostě zatéká. Její opravy ale ministerstvo kultury odkládá | FOTO 4 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2gFBVV95cUxPSUdIVjBlV2ZjUndmaFJnQ2pzSjUyOW0zek1yU1lFZ1FWaUdKVTduWFJ0SWdRWHI1UzBiWlVBSWFwdzltZHF3RU1UUlR1Q2RZN3NiRzM1c20teEdxRHJNYkt6MkMtamVCaTMzdHBCMFQ5LVo4cWNwMVlJdzBkb013TF80T0ItLVZoUTRXd3JxSGd2NmtRR0VnRENOS0ExMktBR0FSTjVFR3lZNmN4aFhzMjdOT3h6S1JrQ0VERmpHVzllYjN0WGVOcnR4c29FTFVhdFFZOWpBcGkyUQ?oc=5"
+  },
+  {
+   "text": "GALERIE: Kauza vily na Petřinách: Už není památkou, bourat ji majitel ale nesmí | FOTO 4 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwwFBVV95cUxPOGNkZlg5bjkzMmxwS1BNTnU5UjFSS2R0alFaZnBPSTYtN1A5bHRKdldrem5PQzBxNENSUkVjWFlvR2tSQmU0dzAzUzhxckVBYlVsVkdKd25JTE5KRHhBOG5rZWtGenFHV2F1NnNmMnhjSHBYd1ZScXB0d2ZXYVhnLTdiR3lSbldzNGxDNkY1OE5GMnY3SHZRbnVyWFh4aEJQY0RqWW5UTkdBc2U4U3otcHcxUXEyU1ZXSEVWUVlpMUFWcWs?oc=5"
+  },
+  {
+   "text": "Posílení řízení aktivit dobrodružné turistiky. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMie0FVX3lxTE1lZGlsb0ZDQjB6Zkg2bmJKYWROS3lMcXYxNVhXSm4tOGlzMlA5WjNGbHEtaDNMNzcyWWFTb2laTWp2R21nU0YyUl9DSDk2bGNTa1o5b0VYaW1Gb0ktNVQ2ZHZ3UHVtZGhMT3lKbm42Z0ZCMXcwNGZIVDUycw?oc=5"
+  },
+  {
+   "text": "Vietnam - Irsko: Harmonická hudba, posilující přátelství - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiiwFBVV95cUxOejhTV2E4UkVjOFdrbkRDT0JDQnJ4MGZrSy1RZUd2VFgxTW9YS1J6TkxHd2ROdG12VWVjTE9hSEZnNC1WMUROd0MyOXVXc0hUcEhEbW9kZDFyMEVqbnlXTFNmTVpvRE85VzVOdnZHRlMwX2FNM1BvZXhJUzlHMW1rTGRQRVRPWEdselZF?oc=5"
+  },
+  {
+   "text": "Počet turistů v Khanh Hoa překročil roční cíl. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMie0FVX3lxTE80cXdWck9DQnI1UzZuNXE0WVJKUEZ3S0tkaUItNnh4NTVMUnZaNjJHd0NROVJwTzJBSnFXRnZBRzNWZzY1VW1xZTEtMU1EOGdGZXFydGRRUHg3cFNNWEhlOGpoNTdxTjNxckFUN3FkaVdZZVE4RlZ4ejQ0Zw?oc=5"
+  },
+  {
+   "text": "Noviny Tuoi Tre uspořádaly seminář o komunikačních strategiích pro globální pozici značky Da Nang. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMivgFBVV95cUxQY2xGX3ZtbWtqZ29IX3RJTlpJT09uNURJYXBYRkpUX2JyUVZpYmRITlRNS09nWUNEc3ZrU3lHM3FkZkxaZ0lvcGFic2RVVHpSUnhxdFFuempHWDBiY19yX3FNb1lhbGtCcmJ3TUZnV2VyeEJTeGVsVHBWOFlpa2U1QTRmdnRNQXpDTkd1ZzNWdnZQakhEcWhYVEFBdE04akt2cE5sbkpyTkZxd0c3VG9IcTJDMmhmT2xFbV91SmhR?oc=5"
+  },
+  {
+   "text": "Finále a slavnostní předávání cen prvnímu pěveckému festivalu Quang Tri - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimwFBVV95cUxQc3ZJQzZSTUk2eS03NGZIV3c0M0d0U2RSelBnRmRnNmZlbmhoOGxaYkFpalZpTUZtcm9rY19Ud0dDeUN1alh0aDc0Z1p4bnhkekVvT2tQVUV3R0d4U3p0ZzNNM1VxV2pxT3dGUmlXQU81QnY5bi1fY3BQd0RGQmJocUtPczRybV9UTjhYVS1aZERrX2VYUV9VRzFnYw?oc=5"
   }
  ],
  "last_digest_date": "2026-11-29"
