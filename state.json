@@ -38,7 +38,7 @@
     "website:7da7464fa6abab7f",
     "website:e4c99798b65f543f"
    ],
-   "last_success_at": "2026-12-02T01:59:26+00:00",
+   "last_success_at": "2026-12-03T00:11:45+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-11-30T15:27:46+00:00"
   },
@@ -117,7 +117,8 @@
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-01T05:59:46+00:00",
    "first_error_at": "2026-12-02T01:59:26+00:00",
-   "last_error": "RSS-Bridge HTTP 404: RSS-Bridge Bridge not found"
+   "last_error": "RSS-Bridge HTTP 404: RSS-Bridge Bridge not found",
+   "alerted": true
   },
   "instagram": {
    "seen": [
@@ -143,7 +144,7 @@
     "instagram:cf8539117338ab48",
     "instagram:f259d61f378c1c74"
    ],
-   "last_success_at": "2026-12-02T01:59:26+00:00",
+   "last_success_at": "2026-12-03T00:11:45+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-02T01:59:26+00:00"
   },
@@ -151,28 +152,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-02T01:59:26+00:00",
+   "last_success_at": "2026-12-03T00:11:45+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:58273428eb535db3",
-    "news:94e43473c477d19f",
-    "news:b727446ab7d0b6ad",
-    "news:65d9fec58a8d6f41",
-    "news:cc13c34cf5bbd71f",
-    "news:26f157dfdb2d8ed4",
-    "news:64a4bc46275e1a7f",
-    "news:b55cdbbfeca11530",
-    "news:5ae25095ce0ba9b4",
-    "news:13cc3491f1f2ebb5",
-    "news:a91718f6279ba258",
-    "news:482cf66c4c9f4087",
-    "news:ada2b01acc9f018d",
-    "news:28461f4aadc29bda",
-    "news:83691f92f8491425",
     "news:867a797a7d3c8a0a",
     "news:5dc9d7efaeae719b",
     "news:dff845629e04dc1b",
@@ -657,11 +643,26 @@
     "news:9c5cef2b74db1d9e",
     "news:58128bbc24b85f06",
     "news:fd0398444bb5dc86",
-    "news:5e23309230e34d60"
+    "news:5e23309230e34d60",
+    "news:200e316756d09d0d",
+    "news:ac306f089553820e",
+    "news:2e850f794ed038bc",
+    "news:32791c01ed6f77cf",
+    "news:86b464d5fe581af2",
+    "news:4bc7b18cc78e3a5a",
+    "news:f2797c82abc7fb54",
+    "news:89b9bd7d9afb338e",
+    "news:f7de02a9a266b080",
+    "news:4c212c568d26c171",
+    "news:a8bb40c3183cb784",
+    "news:12c4d0e82aa34606",
+    "news:aea2bd2c5244bae5",
+    "news:71e4373c2c498f09",
+    "news:48bc147cb436538a"
    ],
-   "last_success_at": "2026-12-02T01:59:26+00:00",
+   "last_success_at": "2026-12-03T00:11:45+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-02T01:59:26+00:00"
+   "last_new_item_at": "2026-12-03T00:11:45+00:00"
   }
  },
  "digest_queue": [
@@ -826,6 +827,39 @@
   },
   {
    "text": "Finále a slavnostní předávání cen prvnímu pěveckému festivalu Quang Tri - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimwFBVV95cUxQc3ZJQzZSTUk2eS03NGZIV3c0M0d0U2RSelBnRmRnNmZlbmhoOGxaYkFpalZpTUZtcm9rY19Ud0dDeUN1alh0aDc0Z1p4bnhkekVvT2tQVUV3R0d4U3p0ZzNNM1VxV2pxT3dGUmlXQU81QnY5bi1fY3BQd0RGQmJocUtPczRybV9UTjhYVS1aZERrX2VYUV9VRzFnYw?oc=5"
+  },
+  {
+   "text": "Desetimilionové škody po požáru v Museu Kampa: Zůstává zavřené, ministerstvo kultury mu přidá miliony - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi7AFBVV95cUxOdXVNTkJXeENmWlNySF85aEZuMHBTZXBfNmdybjF4VE83cXBmdEZhQjlScHBpT2thaExKTmZCbGFJdk9tQ1pEdUhfY2xLQXlKZmhGUFZ3RlMwNmtHQ1cxd0ZBRnFXMi1zc0JuLUdNa1ZMZWpKdXVycDc1ZGpqdnhKMEpqV2pHb19TMnYxcW8yZkhEOFBPMWlzWDNUUXl3TExveURueklaeHFEbGFBdFh2bERDb2NNQ0RFOGRRNWU3YWloWGFCYlNBNnJQVy1Xa3BnNUFDdE13QS1zRC1BbFQ0akhrcC1mbkJYbU9Iaw?oc=5"
+  },
+  {
+   "text": "GALERIE: Vary jako obří covid party: Maďar si kvůli respirátorům rýpl do hvězd i politiků | FOTO 42 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi1AFBVV95cUxQdnZaNmE5UnhOTTVvTVh3dzFWbUdtUlR4VE4zQkE0WEJqZlZ2Um1fcm9naU94eEx2dUc3V2g5RktPV2EzY1hsN1VjdENmWVE4NjB2U2VlQ1o1T3J5eVBwM3hnRmlwY2d2X1lwVkhxMVpiaHZSVHZmeXp5Vk1XdGQwMURoOTBjRzA5ZmlDTC1qZ3BCeWVYQzRXOWotREIzdXZvczl3ZzB5OFhiTFFSZ242U2I2WlZGSS1DbkkzV05JYzY3OHdzN1VoalR3bzR0RDNsWF8yNg?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury, sportu a cestovního ruchu vyzývá veřejnost k hlasování o 10 nejvýznamnějších akcích roku 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilAFBVV95cUxPYkZ4VlZHWnNOUXJPLXljRWR4Wi1Cc0tXMWZselg5MGJBeV9ReE0wTnI1QlJ1dFVtb3lRRVVKSXVZNkh3OUZMSnhGRTlGdHZCZzI4ZnZ6TVhodDJ3cVFHWE96eURMUWFGVTFSNlR0VzAwaUNJbVNKX2Y2OTdYWVZPLXpTdkhZaWNFM3FraXdyRjJNNmV4?oc=5"
+  },
+  {
+   "text": "GALERIE: Do Juditiny věže na Karlově mostě zatéká. Její opravy ale ministerstvo kultury odkládá | FOTO 2 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2gFBVV95cUxOV1JVMmtlOUk4Yk5hSU9Hd3hvamtnVzJhcDk0Qkx1eTIxUG4tdVBwN1RLUHpJd1dhVlJtVzMxMnJiLXhucXVsdWkybmZlemJWQlNCYjFhdjU3SXJWU0FBUFdfS0RNajNzdUhxMHpnTVMwUzNSOFRhT0xLQW92Y3N5aC1mVlhpVWg5VWhqa3ktb1I4My1XQXpuQUJ5NVFZQzQ0eEVIVHdzeDNzeV9ySWFON2R6UVNCVWFYdGZUY3dGX3gwdjFGSG1ZOHlmQVFpUjVSVFNlRFN1UGpGZw?oc=5"
+  },
+  {
+   "text": "GALERIE: Stamiliony pro filmaře, videohry i Netflix. Zaorálek chystá velkou změnu na pomoc tvůrcům | FOTO 21 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3wFBVV95cUxNcDdLZkFtRFJnZXltbkROTUdZTGxXVHVXd2RLemFYc0ZHR3dpRzB6Wi1tV2F5cjBYb2lhbEU0SFV3N3Bza2ZvZlBfWVlQVzNTdHVmX0pwRmpQNk5NTnRIVVl1UzhvYklJU0gxOEJjYzItWGdhOUJDTkhxMUFrT2NreGVEeDBzc1k4S3RqTUZveTJlUjJEMG5UOVJFOEZKWEU2Z3l3SVJuYVF1UXZNMU83dVN0S2ZLR3pRUE1VdW5vd3FXc295NnQzTDROOFEwTmlVWW84QmJzN1dxNFRIZjdB?oc=5"
+  },
+  {
+   "text": "Musíme vytvářet nové způsoby práce, abychom si zajistili dlouhodobou konkurenceschopnost. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMihwFBVV95cUxNb2UxbF9LalQ0b0lJb3pCUWZ4RGtPYjhxUFpaZDMyeEVGUDZzVzExTWlnd2QxT1RPMjk4RnI2R0FYSzJ1NUpJZWlhNTdyME5JT0lPemZDN2dZQ01EUkRJU0c2Z3RmcmlLb2FTZGRMQkI3SV9lTEVoclZJQzA5a2dBRUFhVi0xTDA?oc=5"
+  },
+  {
+   "text": "Cenu za nejlepší celovečerní film získal film „Sloni v mlze“ z nepálské a francouzské kinematografie. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMisgFBVV95cUxQbW5LQnJES0pocHVaekwxaWNzUTdUVXJsY2Fjd01NcHl1WE5qc2FXUWllbzRVREZDZjhYTWthUi1RYkxmZ25CV1N0eUtIYzFvUTlWcDlkMFJoYXpBR05jS2JKOTV6cGEtSXpuaTZmVFo1RzhlY285cWQwRmNxakFKRF84SGcwZ016andVc0tEUEE0UTQzaWM5SGNHcTduTGg1YkZVdzNPZ19iWDRWdTVZSFpB?oc=5"
+  },
+  {
+   "text": "Slavnostní zakončení 8. ročníku Mezinárodního filmového festivalu v Hanoji: Filmy z Nepálu a Francie získaly dvojitou cenu - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ1M3UlVqeDR5X2NPMXBqZ1l0RkFwSDFuVVpMdXF3TDZLeXd6NFhKLWFrbnMxTFU5UGFxUVBHTjZFaFoyRHB1TnR5S3U2QzQtdjVQVHllMjlRUm1Vbjg4MHB0dElyb0ZpQl9sTy1oS1UwVlBXY3AzUi1iOWVhU1JRRXNGRHUzV1Z4QmFzSmlSdUNVTkhEbUZ1cGgwWmRDUm5PWG1UeUV1LS1oQ1NEdlRQanFEdmtERG52THoxenBlSjY?oc=5"
+  },
+  {
+   "text": "Slavnostní zakončení 8. ročníku Mezinárodního filmového festivalu v Hanoji: - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMigAFBVV95cUxQMlJPMk05N2FyalVNLWxsWi15ZDZFOE5zMWNFX1FOdHR1RDZLN1RubFZMMjhqVzgtU2pVTmx5dHhnWS00anJEOGRWRXVKaG9zTW9EbmR3VjhyN0k2Y05VRVpURDlUZlVWYW9OMTV4empkZDU0ZnowY3lRMEhZaXdRbQ?oc=5"
+  },
+  {
+   "text": "Khanh Hoa zavádí řadu řešení pro rozvoj výletní turistiky. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikwFBVV95cUxQSmxNSXZlS19vZTJGZ1JhNUpleFNGcmNRN0NpaW9OckE1TTVkck0xQTlDaUhJRjI3cXVvRXY1cnlvb2J5VUw0OVlyTllHVDB5VDZYNXZDbVJvNUdMNGtCR0ItOU4zTnJZaHVZQW56RGY2d254dWNSYmUwZkRvMy1BbktDOWg2dy03MEhsOGhHYzlkbUU?oc=5"
+  },
+  {
+   "text": "Delegace HANIFF VIII prozkoumává kulturní prostor hrnčířské vesnice Bat Trang. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMinwFBVV95cUxOakg1NXBVNUwzOWdRbTlYbldpN3U2ZWlyUWRBMXdmSDY3NVZNTW9xdVFTVW5CQ3ZOaGNSSk85Q0pTNmpDemtRbUFzazdRWjNZNzZESTNPUWh0STFjSFFYaWd6NDdiSHJHODZJR3dqSTJaaE54bEtralVyeW44MGwyR2llTlprS1BjQlBhNmhfcDQxdWw2ZUFCZ09MNjk0a3M?oc=5"
   }
  ],
  "last_digest_date": "2026-11-29"
