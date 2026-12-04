@@ -36,11 +36,14 @@
     "website:8f8d0935e188a22a",
     "website:15900bf724060928",
     "website:7da7464fa6abab7f",
-    "website:e4c99798b65f543f"
+    "website:e4c99798b65f543f",
+    "website:43d7d6f7de0252d2",
+    "website:9bd171f16312df44",
+    "website:7c24f6ce374ace21"
    ],
-   "last_success_at": "2026-12-04T01:04:52+00:00",
+   "last_success_at": "2026-12-04T13:32:25+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-11-30T15:27:46+00:00"
+   "last_new_item_at": "2026-12-04T13:32:25+00:00"
   },
   "facebook": {
    "seen": [
@@ -145,7 +148,7 @@
     "instagram:f259d61f378c1c74",
     "instagram:866f344b13b5f57c"
    ],
-   "last_success_at": "2026-12-04T01:04:52+00:00",
+   "last_success_at": "2026-12-04T13:32:25+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T01:04:52+00:00"
   },
@@ -153,46 +156,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-04T01:04:52+00:00",
+   "last_success_at": "2026-12-04T13:32:25+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:9ca3a963372c9fa7",
-    "news:9dbfe083cf7184c1",
-    "news:b243997536b8c668",
-    "news:2bc527c8119e054a",
-    "news:d3b3f0bde8b10a7f",
-    "news:04cee8b87e67c244",
-    "news:703098d2082f7205",
-    "news:77c77aff6adc6b69",
-    "news:1b537503fc9cb1f3",
-    "news:a6b25abc78c79f4d",
-    "news:fd61a9614835dea5",
-    "news:7a1e05da6ecf7ab9",
-    "news:014b2765cfb7d208",
-    "news:c91361a51d7fa510",
-    "news:aad1063a1858dc7f",
-    "news:d7dcbf099e039b28",
-    "news:9fa6c2dd319948e8",
-    "news:a8198176ed560966",
-    "news:32314d2e225473b1",
-    "news:df98f3d514867d42",
-    "news:d40305b6bcb4f694",
-    "news:706734eb0582e909",
-    "news:86893c5f3db9972c",
-    "news:30f068cb4cf51567",
-    "news:ff29430fc73ef785",
-    "news:ee52456c0bc7f44c",
-    "news:2d408966524a3ffd",
-    "news:3852e657aa3aee13",
-    "news:46eda81c6b181b94",
-    "news:cef14ca665d1b24c",
-    "news:858cc3778e61042d",
-    "news:007e877ab4019cec",
-    "news:0af3294c013597d3",
     "news:6b27c2268e53f9c0",
     "news:70360a557f96d650",
     "news:0084101dd5934cfe",
@@ -659,11 +629,44 @@
     "news:a5144c01d650f29c",
     "news:b4d1f2e449d388b9",
     "news:532df9551353476c",
-    "news:498e7ab4cad87819"
+    "news:498e7ab4cad87819",
+    "news:0258d0b2141e1afc",
+    "news:1f7de46b7bd61e56",
+    "news:ab28465d59330193",
+    "news:0eb9f7426a8d3fc2",
+    "news:e01103bc212f6772",
+    "news:3d6e60d96425e069",
+    "news:3bd3c378fb22d8cc",
+    "news:2a16a10dff9ba6e6",
+    "news:141fa3dc811fe5ff",
+    "news:eba75f307b6086f4",
+    "news:12d0ff5ef2366f1f",
+    "news:0b3b5271524fb9af",
+    "news:3b48aadb2809dfa5",
+    "news:c3d46820523d7c12",
+    "news:7b807e98b8038cc0",
+    "news:743e9e705bf7a29c",
+    "news:05657647eb9aef64",
+    "news:935ce0fcc70c7e56",
+    "news:034cd60022932b8b",
+    "news:17ce3d4c7169c1ef",
+    "news:ea4287fba0aba080",
+    "news:3f9ee98a52ac95f9",
+    "news:5a87b9f61d631642",
+    "news:f0209875e1e5ea1e",
+    "news:b45be4cf15454ae0",
+    "news:65284968a56d4d0d",
+    "news:33123e8a03a85bb7",
+    "news:36d1abe4f8e9a338",
+    "news:603d866d39df254a",
+    "news:b8965c7a350a7955",
+    "news:82f012f31f3d7c8f",
+    "news:ec87c304fb37f098",
+    "news:535d2f74cda90cbe"
    ],
-   "last_success_at": "2026-12-04T01:04:52+00:00",
+   "last_success_at": "2026-12-04T13:32:25+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-04T01:04:52+00:00"
+   "last_new_item_at": "2026-12-04T13:32:25+00:00"
   }
  },
  "digest_queue": [
@@ -876,6 +879,111 @@
   },
   {
    "text": "Závěrečný ceremoniál HANIFF VIII: Otevírání nových tvůrčích cest pro kinematografii - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimAFBVV95cUxPN205S0lfZUdMTVFOLWMzZlV5aXZDaThMYl9TTU5TLUNIMmJWYlNidmlLN3YzaEV1UGhMcmxGYURxbTJjcEtLcGNKanptYV9FQUlGVF9LcTV0ZVRPd1hEUzlVUGpteGRPMGh3TFc2RHo4bm5PTVZzVmVrOEVzZjM5bU1rclhORmNZWUY3X1I1cUZpR3dCelZQSw?oc=5"
+  },
+  {
+   "text": "Registrace do národní expozice na knižním veletrhu v Londýně 2027 byla zahájena\n(MK ČR website)\nhttps://mk.gov.cz/novinky-a-media-cs-4/6630cs-registrace-do-narodni-expozice-na-kniznim-veletrhu-v-londyne-2027-byla-zahajena"
+  },
+  {
+   "text": "Registrace do národní expozice na knižním veletrhu v Boloni 2027 byla zahájena\n(MK ČR website)\nhttps://mk.gov.cz/novinky-a-media-cs-4/6629cs-registrace-do-narodni-expozice-na-kniznim-veletrhu-v-boloni-2027-byla-zahajena"
+  },
+  {
+   "text": "Registrace do národní expozice na knižním veletrhu v Lipsku 2027 byla zahájena\n(MK ČR website)\nhttps://mk.gov.cz/novinky-a-media-cs-4/6628cs-registrace-do-narodni-expozice-na-kniznim-veletrhu-v-lipsku-2027-byla-zahajena"
+  },
+  {
+   "text": "Ministerstvo kultury zvažuje sjednotit vedení památníků Lidice a Terezín - Litoměřický deník\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMioAFBVV95cUxON2hwbkU4SUhjTE13cktkUXdXQlBxeGhFMUhpVXNlNzVELVJMM0ZzdjdHcXJBeXdGV2hEOE41b0IxT2tVbl9UeFo4dzN2VFlvaFFCdGZJVndCdHBTUjc0Y3ZNeGxYSzR5aGxqTnZWYVZFUThmTDVTMktrNTMtb1VzX3hTM0UyVlFUN3hlY0kyYXh4aWF4MV9TdWIzcnVDM2ZN?oc=5"
+  },
+  {
+   "text": "Audiovizuální fond nepřijímá nové filmové pobídky. Není totiž jisté, kolik dostane peněz od státu - iROZHLAS\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizAFBVV95cUxQTnJpdkRUdVRkRWJIMk1peERZZzVzUGFtdHdyUDV2Y1B4U0dhY0xYYlV0U3I4aGZzeWI0b0FwNWp6TVM2d0k1S2pUVUVEMzU3X3EyX2lrcnVzRExnVUhpeFZYbTItZVVJR2pVczdSbVR3WC1mZXBjMmM3MzdQbFlIWmJoWloxakpSb2lxRHBvOU5xei1fS2lPZG5KZnU2SWs5aWppVnFFaFJyWDdkaExtdnFlajlMcXhmd2E4WmxiQ003RDRlc3k1UVpIYS0?oc=5"
+  },
+  {
+   "text": "Hočiminovo městské ministerstvo kultury vyšetřuje případ Codyho Nam Võa. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiggFBVV95cUxOeGwzT3BOVjQtZW1NSXNJQXFiZnE5aVE3NmNkYmVpN29CRzFhODJBajFHb0EyX2M1ZzBWT2VkWVVwUlYyOGowS1dxZkExbjlkTlZkMGtxQ21RMUVDUFU4QXhKX3MwcmZIMHQxUi1lbEpJYTJLT25oU1BNbTZKTnV0NDVB?oc=5"
+  },
+  {
+   "text": "Divadla, nebo agroholdingy? Sněmovna dnes rozhodne, kam půjde 200 milionů - Reflex.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2AFBVV95cUxQSm52QmFTUXNCbjk5S1ljWVlKMW4wbkhDTVlMRXJpRElKQTM2YlV4eFd3cHJrVzY4RzM5cF9IMHNVakEyT3hyVTFtN3VDODFmWEZwTlZqMEluRkR2WHNyNDZ3S2luTUpWallGa0hCRXhhTUtocWhjRl85cThmbVFpYy0tUjVhWjFxNXQzcFNTQVlPNWFzWmRFWENfdDMwWm1lZ3RTZENIZDhYZ3ZfUXdBbVlBaG52aGZEeXRJRWFKOXJlVkN6T05SanM3aFU3OXBiU0hTaXJ4Tlc?oc=5"
+  },
+  {
+   "text": "GALERIE: Zeman přeživšímu holocaustu medaili nedá. Vynahradí mu to olomoucká univerzita? | FOTO 14 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi0AFBVV95cUxQVzF4RzdHMWV4SllWYXN3cDNnUEJrV1otRDB0WkhRZVNUTUljd2ZCQjlBYkkxWDFndnJYR0pxXzZSZFI1MXA1UEZESHd4Ui04R3d6V19TbzJ2RlFvS3VRclAtNVNJSnYyMGVjMHNjZklQLTNiSlVNWmhyTFRlWTJqTmR4OGc5ZUlIbHgtaDVMcXA2WlZJaXdBOHR6MEZhWDFoX1V0X1IzcVZjT0RFUHJ1Q0Y1S2RKUWtWbUxZVnVUb096bmdFandMN0NwYWtaZmQ3?oc=5"
+  },
+  {
+   "text": "Hledání literárních a uměleckých děl, která „žijí v čase“. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijgFBVV95cUxOQndlZzNydnltVkx1MzdXV3FuWFdYcVlIV29wc0wyQ05iZ1lIdmYwSWFCLUxpSzdGMmNXWjRvbWVFaTRQdE8yMkF1cUxzUEFLWThTdGtxbTc3Y1NjR095RUFIanlzYVJjektvdjZPZlY3Y3ZuQUZqM1hHR2hVS1dENHRZSDM0TkFScW1NM09R?oc=5"
+  },
+  {
+   "text": "Vzhledem k tomu, že do digitální reklamy investováno více než 43,5 bilionu dongů, jak můžeme zajistit, aby se tyto peníze vrátily k domácím podnikům? - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMivgFBVV95cUxNQS1BRVZRSnVlcTFCYUljLVpQWEJJbjZ2cUJYYlNKZzBHdngzNG4tTVRTb19lYzJQQTZUWjZRMmY1MXRMbjhsRzlITUZlZkl1WVBVbFY5emhRME5yQnFPMmlUMGhXQTNHSzRaNFExdTZ1NG1uNTAwSkI2WHExQUxCSzNVX2VEVlZfNzd4Tk5aTDkzSzVwRTR0SFJuMWQ0UUdwNVhub2p5MkpTNlBxRDA4RGNtMVNabGM3TFUySEpB?oc=5"
+  },
+  {
+   "text": "V roce 2026 zablokovat 26 pirátských filmových aplikací a 494 domén porušujících předpisy o reklamě. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMingFBVV95cUxQYlktYnpHcW5XSFZDZkZOVnJvVldBbzc1VnJoN0RCUXV6Vi1SQkxUQ1V0YXNkTHJabk9LX3pUOWdiUWt4Uk1yVm4tTWNfQjBNX3ZkZkV0RGFsaTNQR01QdkdQZWhNa25yQjM2WUVhTzU0Z0lhNnlvQTRYd3hpWUNRQ0ZuUVY0N2FpRVV2SG1xUXZ4VnZPU24tWkFsWFk4dw?oc=5"
+  },
+  {
+   "text": "Předplatitelé internetové televize převyšují počet předplatitelů tradiční televize. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijgFBVV95cUxQRWw4eTlrd293N0d0N1pBal9PY1pXbEliZ1k3MEl0TFNsZGpKNV9xTVhMel9sN1cyQS1MZ1BtRG0ybkFuS2hSVXBOOWh5bnJaT0J6bkt0Sk93NERBZFZNZHBkUkdjN05EZFF2aXcwOXlXeEk1TW1PVVhHMElOQzNDbGFpN29CMDMtZ19kdnlB?oc=5"
+  },
+  {
+   "text": "Týden kultury, sportu a cestovního ruchu přilákal statisíce lidí a nabídl mnoho praktických výhod. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0VBbmswbzN4OFpTN0FDUlYzN3hESURuVGtaOFdIQ3FwOUpsN1JXcGphQTVleWlLT0dPLUkxZXVHcWdhYms2cEVuc2NXVHFMay04WDJJMkNSOHR2eU9jVk5kOUNyNTI1WDg1Zm03cGQyMnlJa3ExVUNNb2pyd056SVlZeWp6SDdsTHhiRkd3QXhmS2lseDE5T2VuRnh4SFdhRWVtczN6NmJESnJtU2FCZkNlcjBWRWc?oc=5"
+  },
+  {
+   "text": "GALERIE: 601 let od justiční vraždy: Bohoslužba v Betlémské kapli připomněla Jana Husa | FOTO 9 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizgFBVV95cUxOdWxjd1duazBBcWR3RkNWS2VpeWZESkw4ZVMzTVRZd29wODJBYmpNTnZUdWFuamR1WTl1NEg2Mm95Q2lIZzFkQThpS2szTjEzdXA5UndwR0lSWE82ZjZkM3FGVjlKY0FvSDBtdkdOMWdXVXNDZkdfM3pXS0oyclhRRXpKSlZ0YWZmTTFST1gtOWt6UlE5R3ZQbHdidmpJel8yZko2aS13cXh0dEtET3Z4Z21PelhYS1lVUzNFMkI1Q0daaVYxcWtmdUJ3VHVEUQ?oc=5"
+  },
+  {
+   "text": "Ochrana kulturního dědictví a muzea: Od ochrany hodnot k propagaci národních kulturních statků. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ2tnVkxkMFc5QVQ2R3BvQ21vdlVDbkNidzJCT0lxOWpFOHVjRUF5TVM4Y3BDRlNfQTF4U0FtdGZrRjdTbW9OOC1XQWxXclFkLWVVMG1aN2hQT1dYeTA2bnhGSHpIME9ha0ZybFFndzFZank3aXppMUExRThuV196a3NGbk5wSHdoUmFUZkstMFFCdFRSVzg3NnhDRDZNdk14YlJXdlZLY3Q3QQ?oc=5"
+  },
+  {
+   "text": "Shledání tří mužů a bronzový buben „ztracený“ 32 let. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimwFBVV95cUxOTFJoTDVoaTlFQTA1VmVwYV9lTmF1U3RsUUx5ZmNUYWlwQW5RVW14ejF4RE84cnJoWklVQk9qb3U2SDZ6UGZFMy1LY2I5S2RjY2dJc2h2LV9zQkZxamJjWmJhYzU0Z0ltclhDeU9QbzZMWWNDTEg1TDdyM3dFbC1aY1dsU2pmMUpzUE5HMVlqVnpuUFBSQnJuOEhfbw?oc=5"
+  },
+  {
+   "text": "Hledání literárních a uměleckých děl, která „přežijí čas“ - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiogFBVV95cUxQcXVNOWplRXZIbVRQRU05Y0JGWll4RnBnTk1hWWdVT0Q2YU5nX2lXcTVlSEgxTmFqOHJWTFExcXV1Q2lOQTFEMlFCQURacWtYUVdCSXJIRURFMEgwUnVCcFVPamFBbnJEa3VzM2JPUFBNckpNTG00dV9CRW9zZnRJcFF1WjZSVU81RV9tRTNQaGhVZjNveFc4N1FyV0VPRUM1UlE?oc=5"
+  },
+  {
+   "text": "„Sny jsou jako šneci“ získává cenu za krátký film, „Strážce duchů“ se vrací domů - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilgFBVV95cUxOdWRXeUpmYlBxNVppZHZKZVlNWXV3QkJQTGE3VFQ3ZWZaRWs4TnFIdXQ5TXloYS1tQVpHVEo3akdjSnNmQU15RXVVbHo5MWg5OURfZWNBdUY3T0ZrTi1HSjRSU3FLT1ZIdkMxSE9OeVlMaDJPLXozbUNRX19VR2pydTB3YmRGMnE0WmNfbmxEbDd4NWR2WVE?oc=5"
+  },
+  {
+   "text": "Domácí i zahraniční umělci se sešli na červeném koberci na slavnostním zakončení 8. ročníku Mezinárodního filmového festivalu v Hanoji 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2AFBVV95cUxNcmJIejlZeGMtVU8yMlRBWHE4M3dpSUlYVlVrVGhXSGVFU0Q1NW0zZkQ1cWxyX09weHhtQnc2NGp6bmRMTWtrc3Jfa0Q4VVlfYlBHdGl1VHB6UWJfaEdPc3hId1BXUy1HQzdfUmFKdHdSR2ItS0NtdmlKMUVwdU1feHVPaXd1WmlybmZLbEZRYU5aV01CcGxnbndGdnkteW9kTEg1QzRydnYzbWk4ZnptRjlnZVRrbE9oOWJPU2xXaWRZdHZCM005UDdoTHhMN2dwUlZZczZvOWQ?oc=5"
+  },
+  {
+   "text": "Minh Hang, hvězda seriálu \"Mother Min\", nečekaně získal nejoblíbenější cenu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiiAFBVV95cUxNcE5CX0Q3MmZXZUQxdy0wVUxvMXlxQVZaUVBhakxlekp1MzlYeXllRnBNQ0tFQ2NYUGpPMm5GUVNLZmJ0dnVvWnRxTVNYVWNnZlVxWEc4cUYwXzBMbHpDRDdDOG1takEyNnBKSzNPZVA0QUhvbGEyaEpKdzZ2SDJWUXVTOXlucTVF?oc=5"
+  },
+  {
+   "text": "Identifikace 6 směrů rozvoje cestovního ruchu ve Vietnamu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMigAFBVV95cUxQZHM3WVB5LVJwZ3BMc1pJOW4zeExXLWpjeElLOEVOdUVfVXZJNFFmeldLNDlsT1o0SjZyY010N0tKMGp2aUQ2U2NqcXVjZ00zTkJLbU1uaUlhM3RQUlZCR2dFUzJyU1cxMU5wLTVvaEFCV0pYd1V1N0lSN2dvTFZfVQ?oc=5"
+  },
+  {
+   "text": "Nepálský film vyhrál „Nejlepší hraný film“ na HANIFF 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiigFBVV95cUxNeUVfelJ6MW5FZ3g1dG9FV3hWZ3ozY3dnM3M1WDhLRlRPeURvSG5PT1R6Yno3LXo3Y0ZHNjRfQUFZemVGS3BkRGJZOE1UY3ZiQ1VuU05zYVN5eFgxbll1MmVzX0sxQmJHbjJ4ak83Zm9TdlRWLUtTVUwwdzdKLTVVRGEyNWNpeUNDR0E?oc=5"
+  },
+  {
+   "text": "Vietnamský film získal cenu za nejlepší krátký film na Mezinárodním filmovém festivalu v Hanoji 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqgFBVV95cUxOSHZzNExoWU5iVkdid1J2VV9VWmlwMnpPWXloWUpCWUVOa3JYQTJKbjZXZW1NSkxIMHVDZUxOelN1dzRnV2RqOXpQVEhhWXZDMlBhSVk2NWhpR0YtWXpGa0dPRjRXbFFGN0pLSWJzdlNIVUJGZHF0SkxVeE1XREdvdWEwRFFIR19LbjlyQnVXV0dUZ1p3cVdwa2dxU2dmbU9vT3BENzhtaXR1QQ?oc=5"
+  },
+  {
+   "text": "Vietnamský film získal cenu za nejlepší krátký film na HANIFF VIII. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilAFBVV95cUxQUUpROXVOOWtId2Ntd0RNblM2ZEI3TW5nc2JKQXJMY08wT3NuUkZUUlRNVnNEUzRhZHR2OUFqX1A5OXV2Z2FVOXpJNlppZnM1dEJWU3E2S2dCc2tRUmRtaENlRDBFbGhFMGZlOWRBeHdxY0R0R1YzQTFUcE9FNmZOV0c0ZEVFS1lvSVB6b0loaEtqc2tJ?oc=5"
+  },
+  {
+   "text": "HANIFF VIII: Mladé talenty jsou posíleny, příležitosti ke spolupráci se stávají realitou. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMioAFBVV95cUxQR1gtT1doOWJVSDhhYjdmc2NaVnp4V0JjREx3QmRRZFdqZGZ1Tk1TaVF1NXFhdVNKWkdMU0s4ZzU0bkI1ZjJzT1AzY0t2b3gzOFdsTEJpWkRESWFWTFozTHQyNGluQi1lVEdPMEpoUFV5U1lDT3AwMW9lcEhJMndpdnhnaHRlTTBMN1ZtQ091OThZcXhhb1VZYThhRnZKckF1?oc=5"
+  },
+  {
+   "text": "Hội diễn ‘Tiếng hát từ trái tim’ tôn vinh tài năng nghệ thuật người khiếm thị - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiowFBVV95cUxPVmFnRXBVY3l3Sl93X1B6aEUzXzFZMlhpMnNjdGwxOWIteWVZa2Rmbmppb1ZnbDJBLTcwTXBLNjdjakZDbVJwd1NTblJUT1lkMC1FWEctRTk4UXhMQUVkTVlyQjZRS0FVMXZBY2R5V0ROeUhWXzVwNk9mS05LSGpfei11TTcyMklNTHUzMy04ZDJCaE51MUEwZE5zcExaR1JMaGow?oc=5"
+  },
+  {
+   "text": "Hudba, film a kulturní dědictví jsou ústředním bodem vietnamsko-bulharské kulturní spolupráce. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMioAFBVV95cUxQcHdlYVU1VXVZU3laQnJYSlVSRlpETEpOZmFSb29SMGU0X1BIY3hnS25WVE9SVVEwLWM0NmhrREJfdnAzREl6YnBtYlJZNlgxeHhxNEdETFh3SXFuUEY0ZXZIOC1sc0lQSDJXR19YOFVRZEkwZjRxUTFYRWdERXlIc3ZTSUU5ZTd3aG9LYmQ0SWotR3hiTGphbnRxeS1EaTRv?oc=5"
+  },
+  {
+   "text": "Slavnostní zakončení a předávání cen 8. ročníku mezinárodního filmového festivalu v Hanoji. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilwFBVV95cUxNd3hTSHcyejQzN1JhaWRFa1hTY201R0RWb0szNER3d1gtX25TaTZOVy01M3ZqcTZnaEtoaTZNT1drejN3X2xtdWE4Yk1oNEkweVpBOHBXVEpvUExDdnpiS2hRSXlXYU1SaDVBNk4wSWNOR182dzF5THF6ZUtKc2E0cnZBal9tNlZmYXhlUTZsNTMyM1U3U084?oc=5"
+  },
+  {
+   "text": "Vietnamský film získal cenu na filmovém festivalu hned po svém uvedení. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiggFBVV95cUxQV2VfQ2NmdnVORmNDTVpfMmtXVnAyZGh1cXh5NENWZUp2cllmWkNlOEdCV3lrLWk0WTliWjkxTEJtelhGU2pyWU5jUWQzQkZVN2hGV1g5MEI1WGMtZG5sTk11TXFCYjFUWWs3UDhJY1UycVhkTm9LZGdtNFg4RjZZTGZn?oc=5"
+  },
+  {
+   "text": "Most spojující dědictví Kinh Bac a ekologické zemědělství. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiiwFBVV95cUxPOWJCeW02SUZYWGJhN1o4bjFybTZqNENqZWVqRHpyS1pLeHhnTDJ4bkFaR2ItMG8weHh5V0ZqNkd3SURMRkZtV1JZLW5LYzBpYXlGMHMydkZUNzVxNktYcjVmRlpOU2NERVNOeWRaRUVFSDNGbDEzUE5ZVGJDYXEyOEFJWmt0NjVGNXpv?oc=5"
+  },
+  {
+   "text": "Bac Ninh posiluje během festivalové sezóny 2027 opatření proti požárům a výbuchům. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMinwFBVV95cUxPSnZubTJPVDI2X1JWZmd3RDVKck96YnFrRW9NVGhBcG1TVHZldDc5bm1OYk13cEFrTXJFZTdrUnNZQ2k2NlNHeG16WE56UEdSM0s1Z2VKY0g5UDB4eWNZdkpoYnRLemhWR0VBVG5UNURNa2Z0ZC00a2k5dFU2RF82NTd1SW9YRmFJaTJuYWt0VTg4LTBxVFpfWGpBdGczTjQ?oc=5"
+  },
+  {
+   "text": "HANIFF VIII: Tôn vinh sáng tạo, nối dài những khát vọng - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMihgFBVV95cUxPcmlXRHhiUUdTQk9vVHREcUVZTHZIYXFtbDBRVGc5QmdqQjRwamhiZkpSMHYtNklFM0lzaUtUeHdZMzRLSF9YWkQzbUNaWXhSUmhudS0tZHlqM0F6aTdtNjZBZFVBUlpraVRnSHdUTmE5ODFaOHhmeUJBeHNYSk84YUVvemRsQQ?oc=5"
+  },
+  {
+   "text": "Provincie Quang Tri zvažuje návrh na výstavbu Památníku vítězství na místě starobylé citadely. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimwFBVV95cUxNeTBiME8tUUJpSU1tZVZOUG9zUU5WSnBVbl9NVG1xdmxIVWVnWXNRYmtnZ0tPMVVueG53bGN0cGZOanktdTIzZy1oYzJoNkRwd3RPV2hoZ3phZktPS2ZabEt0MnJZVHFCakhIVEN4LWZMOWhyTlM2OUJteVZWS1lDa3RwbkNNc2RZSEZQMFVpNkE5Q2NtOVM4bFpuNA?oc=5"
+  },
+  {
+   "text": "Co říká provincie Quang Tri na návrh postavit Památník vítězství na starobylé citadele? - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilAFBVV95cUxPNC1sMUZvQjYwN1Z0NWRzclI4Q3J3eXNuWXppWllGcGZpVmtFYndsQ0Nrc1ktS0dpWHFFS1VYR09nUVhfVm9sanU2OWd3QXFrSUZHdllFdGFWQ1VlN0dYLW1DZFZib0lDTG9EajNROXdNTUstYUMwYmhjeV9TeHhaa0xLamJ3RjJaaWxITEhJcDNyNmNJ?oc=5"
+  },
+  {
+   "text": "Na Volyni má zmizet pomník sovětského partyzána, který chránil Poláky. Jeho jméno ale z Volyně mizí už od roku 2011 - ArmádníZpravodaj.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiswFBVV95cUxQR3VuQk05dmZPYVl2SEtQNnd4MEptZmxuNk9SUlpnZkNSb1J6V0h4c2tTQkhMQTBFcnFUQUwtLUZqcnBnWFhoVU5pMjVWckVBWFNTcmQ1YXFxU09Oc0FXcEtoRS1JcjYtTEdxeVIwb1BUM21zVWlfTFcxczJIYk5YN19SSFppM21iVEtmc1E2QzEtNElmMW5lSXYxaU1JeER5UkNaNmNPS1VKeHRlTGloa0Yydw?oc=5"
   }
  ],
  "last_digest_date": "2026-11-29"
