@@ -41,7 +41,7 @@
     "website:9bd171f16312df44",
     "website:7c24f6ce374ace21"
    ],
-   "last_success_at": "2026-12-05T03:05:15+00:00",
+   "last_success_at": "2026-12-05T11:53:02+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T13:32:25+00:00"
   },
@@ -149,7 +149,7 @@
     "instagram:866f344b13b5f57c",
     "instagram:2b714160db6dac78"
    ],
-   "last_success_at": "2026-12-05T03:05:15+00:00",
+   "last_success_at": "2026-12-05T11:53:02+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T21:38:58+00:00"
   },
@@ -157,24 +157,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-05T03:05:15+00:00",
+   "last_success_at": "2026-12-05T11:53:02+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:0225973f8250482d",
-    "news:d90ac4843c4c77c8",
-    "news:939011a9e4a827cc",
-    "news:14b4fe6d3754000c",
-    "news:6003862a7450fc7d",
-    "news:5ea7c9fa2edf9624",
-    "news:f7e5456841a1fa40",
-    "news:57b0d467d5fcaba7",
-    "news:2dc16b3e4f6c6d7d",
-    "news:23eb53d1a3ed3b78",
-    "news:c14c8010aa366a4d",
     "news:11eeeb2fb9de1141",
     "news:330525e7701b8d11",
     "news:34325cb016d6c0c9",
@@ -663,11 +652,22 @@
     "news:0799d7ce27093147",
     "news:59a4c09070f885ac",
     "news:7a3e3a00c87b7707",
-    "news:e7b560c1bd2d1776"
+    "news:e7b560c1bd2d1776",
+    "news:3fdcfa0832376196",
+    "news:a95fca8dffb6e9fc",
+    "news:699b540fdfebf219",
+    "news:d07560da27a34054",
+    "news:ddc55ee55e2879a5",
+    "news:7d58b84db8b8b2a1",
+    "news:df38736508e9389d",
+    "news:b80dca10bf5ac7c2",
+    "news:9a2c3967d0111cd9",
+    "news:77a8649b94c5cfe3",
+    "news:2a3170fd1025a0ea"
    ],
-   "last_success_at": "2026-12-05T03:05:15+00:00",
+   "last_success_at": "2026-12-05T11:53:02+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-05T03:05:15+00:00"
+   "last_new_item_at": "2026-12-05T11:53:02+00:00"
   }
  },
  "digest_queue": [
@@ -691,6 +691,21 @@
   },
   {
    "text": "GALERIE: Politici míří na sudetský sjezd: Přijede Bělobrádek i Herman | FOTO 17 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuAFBVV95cUxPOE9WLVJ2UmNIb3RaZGVQSWN0WTg2bFdKSUt1ckhnUXBpOHJVVnVqaFhibFR2dFRXOWJHSXJ0QkpZbnBlSTFYeU01SXZiaWxxU2dMM3hXZEpGMTdQOEhwaUpCb2Z2RVprUTExYl9keGNhdGtQZnhfaTVrU3B2RGFHZWdNZDN5UFBhT08tNmVDN3FqQU1oN1N6bWhnTmkzQ0NmNExNOU5vZ2NqaUo2Rm5kMFV1QUtzTWdY?oc=5"
+  },
+  {
+   "text": "„23. října jsem pokyn nedostala.“ Šéfka fondu se ohradila proti Klempířovu tvrzení - iDNES.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMivgFBVV95cUxOa0VTVHFISDlfWG53UkVLZ0hteVpuQzdTWHV3NkFZN2gzY1NMR21DOWlxUk5zWXU2OVJyRFhUY0EwUXd0NDNuSFhMOUNrYVhCdmUyc3hYbHJwVURrUmJMZmROM2JBd3FfR0pkdGNXZzRkX2s2MmlfenlCYUZNR1RXYklhX2x3VHVYenNxWWhaY21nWGE4SDUwR0pmcmVmS2xpRzdMNFVyc1otQTcwM2VWX2tVU3VuNjlTQU13amx3?oc=5"
+  },
+  {
+   "text": "Desetimilionové škody po požáru v Museu Kampa: Zůstává zavřené, ministerstvo kultury mu přidá miliony - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi7gFBVV95cUxOQzZmSjJqSzRpTXZOYU1ub3FlRk1Wa2NKZ1dna2xKcGpTRkd3UklVaUh4S2VwS0JnLVpIN0dRdnF2bzBhODh6SDJnMmNfaS1QRFoyekRQTFlad0g4Z2hHdXg3X2lVTFg4bUhJNjJhRkZyM2NmQS1kUWRjRTBvVDNlT3RrTVZTdVYtWkhadXp1Y2JZUWtkZXpuUWVNMGRqNmw2N25TXzZhMTVuQ1lfd3JGcTVHWnc4RzJGcTE2Z0VqSlY1TjVXVnlGR2lQNGRkMXBZSVhOeTRFVVRpNzBHRU1QRFFFN0dQYlIxLTdJaTBB?oc=5"
+  },
+  {
+   "text": "GALERIE: Ložisko koronaviru na Vysočině a Zaorálek v karanténě: Lidé znovu nasadili roušky | FOTO 12 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi1AFBVV95cUxPMmhHemo2cEE2UWRuWl9aN1VhUFg1THhCVTdvRlJYQ013WVNROGt4RlZERk02MlBMd0VTTGtyUGpidEtLdTB0elZxTEJ4VjRuOGlHSTNPUTYxZnRqaHpCaXNnQWpScGdZeWJtUUhudmsyZ0t6TGE1aXV2WTRrenl1OVNoVk1BMTA4WnlUM3hKZHdHR3l5RlU5c24wbG1JZmY3ckNrM0NUWk1GUjJZR2EwRFZyVkJPdDVROFN2djM3SUdYY1F0cHZqbHM3NnFvaE5Na1p1Yw?oc=5"
+  },
+  {
+   "text": "GALERIE: Ministerstvo kultury zamítlo přestavbu paláce Savarin! Měla v něm být Muchova Epopej | FOTO 9 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2AFBVV95cUxQN3hveXg1YVRIUWRIeHhrc255WlBkaHIyNkFMbG1wNE1KTFgybWR3MlIwZUY2RmZOdFU4LVdDYTlTR0k0YmFZa2J4dFZOa0VTcHQ3bDR5aS12Zm9SVFZTNTNRc3dlSHRfV2JSRjYtVEVZdTczcGFOWUZabWFocnZZWk03MV9VRWFTUnVOemxxdU5KVmlYODZwZFN1cWhfLVFnMldnNDl6NVFIblgxaU9IMkZCUjROSnBfcXM1T2RLRm5JX2k0VTEwS2FzdDN5cndsTk5vX2h1a2E?oc=5"
+  },
+  {
+   "text": "GALERIE: Vary jako obří covid party: Maďar si kvůli respirátorům rýpl do hvězd i politiků | FOTO 24 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi1AFBVV95cUxQemE3NkZkTlotcmZmZ3pfXzNzYjQ0ZmxQRjNxdzhXZ0VOMFJEQ0hfMUFpMy1rQWgycktiNHBIRVJ3WmxySTVOMXFFblNKUDBEMy1lMVRwYVUyRkw1eVMtVjVoOGlkdDVUWm1nNGlNTTN2OVRMdVY4bEZkNzc1N0M4ZmI3VFBPa3E3U1BCamlOenNaWTFsRWNFSk5RQUVEc3U3WVUwdmpXTXlXRTYxX1FUSDVmUkUxRHVTUDRZOHZFNnVfbzZOX1VvZEVDelI3YVZTMHRwRw?oc=5"
   }
  ],
  "last_digest_date": "2026-12-04"
