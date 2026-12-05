@@ -41,7 +41,7 @@
     "website:9bd171f16312df44",
     "website:7c24f6ce374ace21"
    ],
-   "last_success_at": "2026-12-04T21:38:58+00:00",
+   "last_success_at": "2026-12-05T03:05:15+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T13:32:25+00:00"
   },
@@ -149,7 +149,7 @@
     "instagram:866f344b13b5f57c",
     "instagram:2b714160db6dac78"
    ],
-   "last_success_at": "2026-12-04T21:38:58+00:00",
+   "last_success_at": "2026-12-05T03:05:15+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T21:38:58+00:00"
   },
@@ -157,21 +157,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-04T21:38:58+00:00",
+   "last_success_at": "2026-12-05T03:05:15+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:0bc9d82e3e49e068",
-    "news:d64e1ecae080523f",
-    "news:8917ec2ccfffaf31",
-    "news:12cd9f8c588f91de",
-    "news:4c93c1c57588682e",
-    "news:357147a76062c613",
-    "news:390319d09a3269c4",
-    "news:d0b601e56be119f8",
     "news:0225973f8250482d",
     "news:d90ac4843c4c77c8",
     "news:939011a9e4a827cc",
@@ -663,13 +655,43 @@
     "news:b7301cb783644eb8",
     "news:dd16191f008d06ce",
     "news:1c890e9afac1095d",
-    "news:8e1b4e642b5f1fc9"
+    "news:8e1b4e642b5f1fc9",
+    "news:0fdad0f4b747c899",
+    "news:09bfca7785de7fbc",
+    "news:2b2acef8b7bb0723",
+    "news:c58dc3bfbe499dc0",
+    "news:0799d7ce27093147",
+    "news:59a4c09070f885ac",
+    "news:7a3e3a00c87b7707",
+    "news:e7b560c1bd2d1776"
    ],
-   "last_success_at": "2026-12-04T21:38:58+00:00",
+   "last_success_at": "2026-12-05T03:05:15+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-04T21:38:58+00:00"
+   "last_new_item_at": "2026-12-05T03:05:15+00:00"
   }
  },
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "text": "Desetimilionové škody po požáru v Museu Kampa: Zůstává zavřené, ministerstvo kultury mu přidá miliony - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi7gFBVV95cUxQUFl1cGpIeEtUQjNkZXo0U195cE11LXN5Mk5Ocnl4QmVpZjRjdktzRlNtQ3EtcUFzYk1PUk5adHhYNk5PalAyZFhRRXBlODZyNXF3ZU1NUzFCZHBYdWgwWVpSRm02MlAyREJDbE1OeHF5WjRoeUdmb3h4MFNQMklyb0piWlhYeFo0VUs4YWt1Q3RRUWZWS0c3R0Yzd21CLW1GcGlZamt5WUhidnhZRVZXM2VBZUdYaGRQd2U3STdlbE1zR1piMVc2NXFkWGMwNVVUUVJYS1E1Tm1jbzV3cGJuSlJTZmR1aGw2bzNFQm9B?oc=5"
+  },
+  {
+   "text": "Galerie: Ministr Klempíř si předvolal šéfku Státního fondu audiovize. Filmové pobídky měla zastavit už v říjnu - Fotka 1 - Echo24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2gFBVV95cUxQaDI2S2FJcXQtUFlBa0hZUDlOMjUwdGZ2bVRYdFZ5VUZyZEE0SzBBR3p6eS0wc2RFcnhkSGJqRjhPeGY3WXpQc0prZFVzazhYOXlSeHkzcUkxY3hsQm4wcVdfTUk2cDh0RmszV0RGc1pzV3RLS2lRV3dyVEhxYnExazROZWNxa25YNFlCa3NFdl94TFRCZ1J6Z1htM0YtbGVqdXFMUkFwSGc4UVN1S0t1dWZKbk1vb1hnbWdrcl93Y0g2RGI5LWxJaEZ4OVZIM0t4b3VkT1dQR1QtZw?oc=5"
+  },
+  {
+   "text": "GALERIE: Ministerstvo kultury zamítlo přestavbu paláce Savarin! Měla v něm být Muchova Epopej | FOTO 12 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2gFBVV95cUxNNWlBendNNndidUNxc0VpQTVSb1J2WUprc3FiRTB4Q1FqRVlxTXRERXVrc2F4V3VDd2UtdVFYZG5VejdOaGJ4ZEtKNDNqb2JvMDlQNWxiYzhxQl8xTlo2Wk1zNkhIdjU0aHdiOVFCcFZPd3ZuaFNJekhQeTRzbGc2Q1FuVkVqTEZxQkFuTC1OaDZrb01KMzgwcTlNWlVoSDladEl6ci1oRFh6S2hFRm15ZWtfT0RtaDcyTU55UEdOaUFWZkhlVE9XbVRBVi04SUViZzBFNkFJa2VHZw?oc=5"
+  },
+  {
+   "text": "GALERIE: Ložisko koronaviru na Vysočině a Zaorálek v karanténě: Lidé znovu nasadili roušky | FOTO 11 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi1AFBVV95cUxQU05UUl91cU4tMGRud1AzSW5UYzBsbm4xb0oyYi1KLVUyaEkzWF9jYXRhbXAzQXV2Y2xBaVFnaUhhUF9SVS1Qb1ZaSlhGaEtXSF9qYWZDV0l0NU9aLUVRdzhUT0xrNnNKaGh5RXZoUDVmbUU2RzBVazlrNDcxbkxrUVZzX2hqQ1AyM0t5Y3VGdHNPS0ZOOWw3Qk00SHFDZ2JLLVlzMnFCY2dCdjVzMi1QRVZiNmMzRzNnc0NRMkktTFpTaEUwcl95aFNqNDVEZDRqVVVvcg?oc=5"
+  },
+  {
+   "text": "GALERIE: Vary jako obří covid party: Maďar si kvůli respirátorům rýpl do hvězd i politiků | FOTO 50 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi1AFBVV95cUxNN1VpbUtjVEIwLXJoMEh1WEo4VWtPSDNUVURMTmVWS2tHTV9WVmlzZlBULWhteGhvMUR1OFZ2WjJHenZTblV3Z3F0Z2NFeGNpWTJCa3lHTHVDQkpJWXhLRjdRYVM4UkdJek9jNEpzMzZYUjRtQnVUX1JQcVU1eXFpVmh4OExsQ1IwTmNGZnlGd2Q5M1BVY3lqR0gzU3p5U3F3bG5OWkVIQTZIbEFZMWVxMkhOaUtfNnZmLVVOYTV1bS1lSGRnNEE3VXJRc1M1cV9yZ2Fhbg?oc=5"
+  },
+  {
+   "text": "GALERIE: Vyhořelá Kampa se o víkendu opět otevře. Opravy muzea ale potrvají několik měsíců | FOTO 37 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi1AFBVV95cUxNRmN5LXd1a3gxWi1qQ2dyLUVBUDkzb3hsQmx2SC03VnZKcmE5NW8yTmVGU3lqUUthai10Z09jZzJrUUZGMTU2YnM4OWNfRTVTZ0dvYWl5Ml9lRTVZaU5wWEp6azNPZEJPTHZhUzdmZkozSENZX3ByNTNTOVl2TGEtNDF6X05qWExrMHIteS1SaF9IM05DRkZsVUhHZ1dqaHEtYkpqZjBYTHF0NHRXZ0F6X2QwTTdFR2Jwc2NsUEFrZTJvR3BuVGlEb1BtX1AwT0EtVFR6cA?oc=5"
+  },
+  {
+   "text": "GALERIE: Politici míří na sudetský sjezd: Přijede Bělobrádek i Herman | FOTO 17 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuAFBVV95cUxPOE9WLVJ2UmNIb3RaZGVQSWN0WTg2bFdKSUt1ckhnUXBpOHJVVnVqaFhibFR2dFRXOWJHSXJ0QkpZbnBlSTFYeU01SXZiaWxxU2dMM3hXZEpGMTdQOEhwaUpCb2Z2RVprUTExYl9keGNhdGtQZnhfaTVrU3B2RGFHZWdNZDN5UFBhT08tNmVDN3FqQU1oN1N6bWhnTmkzQ0NmNExNOU5vZ2NqaUo2Rm5kMFV1QUtzTWdY?oc=5"
+  }
+ ],
  "last_digest_date": "2026-12-04"
 }
