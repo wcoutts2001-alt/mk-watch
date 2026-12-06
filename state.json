@@ -41,7 +41,7 @@
     "website:9bd171f16312df44",
     "website:7c24f6ce374ace21"
    ],
-   "last_success_at": "2026-12-05T19:48:55+00:00",
+   "last_success_at": "2026-12-06T01:25:47+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T13:32:25+00:00"
   },
@@ -149,7 +149,7 @@
     "instagram:866f344b13b5f57c",
     "instagram:2b714160db6dac78"
    ],
-   "last_success_at": "2026-12-05T19:48:55+00:00",
+   "last_success_at": "2026-12-06T01:25:47+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T21:38:58+00:00"
   },
@@ -157,20 +157,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-05T19:48:55+00:00",
+   "last_success_at": "2026-12-06T01:25:47+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:6ee1b88dcb8d6255",
-    "news:11664b817d7177d6",
-    "news:ddf610dc49307606",
-    "news:8c977fec0639cf31",
-    "news:3c38e62f6b7047c7",
-    "news:accb0e583ea338fb",
-    "news:0ecaee6da0152cbe",
     "news:e6aa593593952505",
     "news:68b6ea3b68c17601",
     "news:b34d1e4b2b051ecf",
@@ -663,13 +656,36 @@
     "news:3c4d6456d627154e",
     "news:b34b6f16c56a6889",
     "news:5db31d0708151e53",
-    "news:ddb825fca5a6be17"
+    "news:ddb825fca5a6be17",
+    "news:a1627ed8f619a804",
+    "news:98bb1d0133d7c97a",
+    "news:0c3e0d1cd444071e",
+    "news:a39a9ad7a1a22ead",
+    "news:c84c3bc39232d216",
+    "news:fa3bbc0723730632",
+    "news:ad415412ebe8ae7e"
    ],
-   "last_success_at": "2026-12-05T19:48:55+00:00",
+   "last_success_at": "2026-12-06T01:25:47+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-05T19:48:55+00:00"
+   "last_new_item_at": "2026-12-06T01:25:47+00:00"
   }
  },
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "text": "Není to útok na kulturu, stát musí šetřit, hájí Klempíř zastavení pobídek pro filmaře - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiVEFVX3lxTE8yYzItd19Qb1pMMnRFSENmN19TblJvaHZ4cmktX3RVZlhSNDlRSjBsbktXUzExRzZiTkFlRUxVVmNfd3FTVkNxUDhLaXlpcmpiM2lROQ?oc=5"
+  },
+  {
+   "text": "Pokyn resortu zastavit pobídky jsem 23. října neobdržela, prohlásila Slámová - ČT24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizwFBVV95cUxQSXdSV0JDeGRIYjN5emtXVGNXTzJYcUZTd1NRdFVzREV6dXJKWWZGWmNQSjBuQUV6bU14LTZRTjdFQ0ZyNnd3bUJwNG5FTFFMYTd6MTBYSkhEM00wVl9iQ0kyX0NPYkZBaFhYMUVldHQxTHFZX1BaOU1RMWI0eDRaODI2Tkk2c0pWUno4OElRVlRySlo1NXBOSVhlSHlhazg2Qm1wMjRqSmY0RnVTd3c1ZW9peUg1TXlIaTlDY3VPb3FGOGZtLTNra0lYNURfVVk?oc=5"
+  },
+  {
+   "text": "Desetimilionové škody po požáru v Museu Kampa: Zůstává zavřené, ministerstvo kultury mu přidá miliony - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi7gFBVV95cUxNSHNrS29rQUdPSnpQUDNNR01DNzN0YlNXVTFCeHZyTm13cHFaa0ZfaVp5S2ZHRGMtUjJfdUgzZVRZdGwzal9GNnV4cnJmZGRyTDhtZGsxbTdnMHdORHVCWHpuWWZEWE9VcTZRM3piSG4yaTdSLWdwWXBpbjlla0NwUkRKQ3ZXT2ZpSmttaXc5bkxXLTVrVG9EcG9MdVFvMFZxSGxRNFFMMDFxQ0FGLU1KVFNHZFg4cGt3RU55ekxMMVVtbTV1Q0RUQlZCbXhsbThrdHpBVnNDRmVpSV9IejZBc1VSZXZjU0QySDNOTkp3?oc=5"
+  },
+  {
+   "text": "GALERIE: Ložisko koronaviru na Vysočině a Zaorálek v karanténě: Lidé znovu nasadili roušky | FOTO 16 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi1AFBVV95cUxNQkk0b0RTYWpqVDZ3RzJWa1ZYdHJPRFBZdXlyNW1iYkVSQ3R5ci12cEc0T2xrdExjekI0eUNqQnVJN2l2LTlwVXdJYUFJSmlvSDE4RmI3OTBsRVUwY0ZQcXk5UTFkUjNDMzRpeTBhNkRtMHI5YmI3X09MRkZ6ZnJaQk01bURsZUk4QXNkcXoxXzlKNDJPZTNPNzFGM3A0d0hvMDVRSTEyekFDaXprdWh3Q3JVbXV0cmpVYW9td0dhUzVKd1FOdkJONUxPcXNPaVRCMEJKTA?oc=5"
+  },
+  {
+   "text": "GALERIE: Ministerstvo kultury zamítlo přestavbu paláce Savarin! Měla v něm být Muchova Epopej | FOTO 4 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2AFBVV95cUxNRXBsUW51RjlTTXdrd1F4ckR3ZExlTTdnaWNhTXdxcF9YNHV1NWpaZWxRMlI5WUZKTkJNNllkUTM2WlVYTlZobUNiY2VDWkk0WF9oX2JUb1doZmtqMkRwRUIzeEdKQVYwczcxcms2RElqSmExdVJQUzltaGZDLWp4d2EyYWFfZ1pLQWhyMkhOcW5wTnZjWlY1ZGVEdmZGeEFjR2FzWDFwcnl0bmhDWXdDbzEtbUFIcjd5RFU2b3hqU0RsaWh6U3JwdDRWOUpRcWFIOTkxR3psWUE?oc=5"
+  }
+ ],
  "last_digest_date": "2026-12-05"
 }
