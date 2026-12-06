@@ -41,7 +41,7 @@
     "website:9bd171f16312df44",
     "website:7c24f6ce374ace21"
    ],
-   "last_success_at": "2026-12-06T17:52:03+00:00",
+   "last_success_at": "2026-12-06T23:51:28+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T13:32:25+00:00"
   },
@@ -149,7 +149,7 @@
     "instagram:866f344b13b5f57c",
     "instagram:2b714160db6dac78"
    ],
-   "last_success_at": "2026-12-06T17:52:03+00:00",
+   "last_success_at": "2026-12-06T23:51:28+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T21:38:58+00:00"
   },
@@ -157,26 +157,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-06T17:52:03+00:00",
+   "last_success_at": "2026-12-06T23:51:28+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:6fd1cbb71890e85a",
-    "news:0dad050020d99a33",
-    "news:ac0e3d43d36444d7",
-    "news:cdbdd3bda7f27f9e",
-    "news:417676592d2f8ec1",
-    "news:065a5edd0de2506d",
-    "news:1a49a3070607f1b6",
-    "news:485ec8b0e1319257",
-    "news:4c18bd8e621bb6f3",
-    "news:7b70d9a14f66cdd8",
-    "news:758a9499b180a620",
-    "news:42b2845eec1791fc",
-    "news:6cc72195e9ef3063",
     "news:ecaa5e128c22d70f",
     "news:9045e7d2652eebae",
     "news:095d73ed27364fe9",
@@ -663,13 +650,57 @@
     "news:3a365bb27487dbed",
     "news:6da34ad293e4f99d",
     "news:746c71eef58ad08a",
-    "news:ea65d8de744bc855"
+    "news:ea65d8de744bc855",
+    "news:2d71cc1dbf1993ae",
+    "news:e9ec273d17b4e672",
+    "news:64fbaf42ad28cc0d",
+    "news:d15e4ee752a0eb20",
+    "news:6f1493e3017464c2",
+    "news:00fbb1889bdd8257",
+    "news:be4314e838e0fc2c",
+    "news:627c109fa5bd04ea",
+    "news:6f713288517ffafc",
+    "news:f427907ddeaeb463",
+    "news:0d078be4b8699cb4",
+    "news:9ed93fb8e17ce3d4",
+    "news:3ba1fa5de98de3b2"
    ],
-   "last_success_at": "2026-12-06T17:52:03+00:00",
+   "last_success_at": "2026-12-06T23:51:28+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-06T17:52:03+00:00"
+   "last_new_item_at": "2026-12-06T23:51:28+00:00"
   }
  },
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "text": "Nejhorší ministři? Klempíř, Zůna a Červený. Voliči vládních stran hodnotili členy kabinetu - Seznam\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiyAFBVV95cUxOdFc2dFNGdGRjQWc5d0d2dTdEOHdTSVhRUFB4MUcwclJyTDI4b05zUmxfZFJWeUVRQzYzVWc0ZXh3ZEhJYmtVclh2Mm5ibTVHb1Z4VHd1V1hudnA4TTV2MFhnaFJJZl9ySFdIMnpaNFRyRHhxR3I5bFRXdDVEUE9OTUdsU2gzWGpfRGVXWjFUV1F1SzVtSVdiWWxFeFNYVk12NWVLUTdsU3otSzRfSGFadk9zaEJwM0trTGJaZ0ZMTmk3SXprUWtsMg?oc=5"
+  },
+  {
+   "text": "Ohrožujete miliardový byznys. Jednejte s námi, vyzývají Klempíře odborníci z filmového průmyslu - Novinky\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi6AFBVV95cUxPWXgxQ1FnbGNNLVhseHJvV3R3U0VZWkl1UE5WNFF3RGFBcWhGVU0xUEZuNDZDZVpvMUs2ci1od0JmYWEwSWJVdG54bnFWNFRUaW5TVVdlTU9JNGVGcWlyX25rYjR3UFBUVVdBUXUyckRhT0xNaE5jWGFjN01YNHc4cnpTc2lWdzM2dGZTLWRuWUI5clVhNE81WG0yVExNSlJRWjFONFBzTjJPWlRTWnFEeXhYT3RJalFIb0VSWWFYYXBBbmRfNnlieGNIMnpreWtReUFnT3lwMXB5VmN0aTQ5a2dSb2FzWmNn?oc=5"
+  },
+  {
+   "text": "ANO by podle průzkumu vyhrálo volby, vládní Motoristé by ale ze Sněmovny vypadli - Aktuálně.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4wFBVV95cUxNUjJqa1ctYmt3X0EwdUY5bGh0bER2eXNCbEdDR0NtRjJ6eV9SS3d2Z1VObHlWSlVOdW1HSmJESmdHQmEwV2NocE5OMHlST0VsTkE4WmdZUmd1WnUwSmFsLS0zeUlzVV9qRmRxNWJuMHNPTE56N1RPUk00VUFkZTlyaVp5UTh0aTF3R2ljMEhHYVdNdUo2R2w5Zm80QzdIMFRaOEp5bjYydHhhQ19ZUGhlZUtvRF9NUlNUMjMyOXFqaXBpVWtpLUdBVjdSbWNVR2xSVmRhRmowTmlUaUJ6YUtUcHRDcw?oc=5"
+  },
+  {
+   "text": "Hollywoodské hvězdy v Praze budou možná minulostí. Kvůli Klempířovi hrozí odliv miliard ze zahraničí - Refresher.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizAFBVV95cUxPQXByXzVDV3BKT3J2Y3ZMYnh4UVhvXzk2cVk0VnFjbGFBQjhVQnAxSzhpeTNSbm1XUDJSTm5pRzZuU1pseTF1UDBXOXRDNGRFU050bjhCaDFCRC1Uc0M4VGVsRnNnYW5aTTgwMFNQa1hGQm04TTRKTl9kaUNMMXRubERnbV9vZDhscWlGaU1Eem5vTkZTZkQ0bkFpOVBpOFFiaDQzQVlCYzdKUDVwenFZNVIyRkNJLWRLbUdiQVE0MnVUREliaWotSldCYmg?oc=5"
+  },
+  {
+   "text": "Online reklama: Směrem k transparentnímu a zdravému trhu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijwFBVV95cUxPcHJ6NUZUaUIzNmtqWko0dVUxTkVMTkxXcW14bTNIcjgzNTFZNkFyVElPUTVwakxScHhQdDJyYkNLdWc5dmJZS191alRoZF9Gby1YOENOUEVweTFYa1FMa3EtLVFBQXBuZjdqUElmVmVnOWl5R090TF9HbWEtdGEtM0JiYWxLZndRcXM1dzhKNA?oc=5"
+  },
+  {
+   "text": "GALERIE: Vyhořelá Kampa se o víkendu opět otevře. Opravy muzea ale potrvají několik měsíců | FOTO 42 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi1AFBVV95cUxPMDRvWXZVREtvYXRoMkFFZmh4Rl9CVjFDczc4LWtTWDNLVVZMY09SWWoyWGdrU1JleTJGUmdqRWlpVTNZZ0o5eHM4emFJX3B3Nkt3NVRoelQyMEI2bVhkTDRXQ3liZF9IMnc2Tk5QbzhLVG5lOUNWbFp4TWZoNG9PVTJ0QlZGZXAzZ0M1Qjh6dklOSnVScjF2N3l5SV9LRWZNZ0pTdXQ2UTZ2SG53MUJiTElpMTVZSzBvVjB6MktZeWRreXJNcnFVRThBVkVXZmtrMWlQLQ?oc=5"
+  },
+  {
+   "text": "GALERIE: Zeman přeživšímu holocaustu medaili nedá. Vynahradí mu to olomoucká univerzita? | FOTO 8 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizwFBVV95cUxPQThMYnJOR2lqcXV2ZEZPNEQ4YlhPd254d0JyZ0RJQ19rYVh0TVlIQ0NpcDczXzNUVXpwMW1SWGFZLW5aUEtIa0IyNlFLZGtFUzlRdTk4b1R0SE9ybm9SWkc3aEZjRnI1V3RtQmNzbC1pcHkxRV96Q2RiMmRvdUVNVjBRYTEyNXRRZnIwa2xEdFhHUkYxNEMtSF9rc3BrRFNMLXpwMjRWbWg1UFVjVWxkWVp2SklGb0hOcEVGVjlEZW50U3I1dkF5UXhFLXhtZDA?oc=5"
+  },
+  {
+   "text": "GALERIE: Hrad Pernštejn: Dostane 120milionovou injekci! Opraví se zahrada a bude jako za Napoleona! | FOTO 17 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3AFBVV95cUxNakJhUGNzT0VLbUdPU2tsWHhNNVlTWS1lS0taS1RwU3dFdGR6Y0xYcHd3V01WUTViQ2RxckgzLXlOSW1oYnA2TWxJeTAtLUlyVGdYZVl5U0d1LTZFWTBLNDRNblE5dHduZWVWX0NBSU8wODdWQnNYVXhxVV93dnl4UmE1MEkycFhRM0JaeGZOSXM0dUF4UnNobDNzSWdrWnJWMEV4VXZCYUI4SlR2SVYwd3A0RXFpTW4tMVBYcWU3ZnBpR2dYcVlVY01nOTAyZFhKY0w4X01GWE1UMVpZ?oc=5"
+  },
+  {
+   "text": "GALERIE: Politici míří na sudetský sjezd: Přijede Bělobrádek i Herman | FOTO 20 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuAFBVV95cUxNWG1uN1gzSmk3blduTC1TdU9mOGQwcjA0QWZpaEpTVEJ0RTRpa3pFVmZkX0VjS19wbzJKN25XMDNTNEpNM1RLcXRqVUtWODBsT0xUdjN6cnozaVJMQTNqMnUwbDJhTG9yU0JWS3RmUTRsRHBHWlFkaUhrdk5oZkFTOXh1MTdvYmlyV1hUNnVvcnpMVHBoMlVZbXBZMkFQX2thelgyVzFtUGZQeXFWeHBZNXZFYk1Jd0VQ?oc=5"
+  },
+  {
+   "text": "„Komunisti jsou ostuda Česka.“ Herman a spol. uctili hrdiny, co jim vzdorovali - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiywFBVV95cUxQOHFfQ2M3S1VoS19ZS181SXZwRXItcG0yLUc1Z2R2UGY2Z2QxZWRQT3pCMWhRM08xUk1ETjlXaDBTa2hHRlNnSHJNclNhOUZMaURKM3NwdzBkQU4xWlRFMWQ1QjVKTXIyU295ZzUyczFjMHd4WTRIM1NBSEJpLUd1d1Zqb1k0YUtaZDlXVm1fa3R2X2tUcVdZek45YzR0cnlzYUVQdHdFY3VoRy1TeHFpZjBzR3VSMERyVDM2TUt2RWQ0cktlQ21LMkhMMA?oc=5"
+  }
+ ],
  "last_digest_date": "2026-12-06"
 }
