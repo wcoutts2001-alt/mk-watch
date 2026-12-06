@@ -41,7 +41,7 @@
     "website:9bd171f16312df44",
     "website:7c24f6ce374ace21"
    ],
-   "last_success_at": "2026-12-06T01:25:47+00:00",
+   "last_success_at": "2026-12-06T09:11:13+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T13:32:25+00:00"
   },
@@ -149,7 +149,7 @@
     "instagram:866f344b13b5f57c",
     "instagram:2b714160db6dac78"
    ],
-   "last_success_at": "2026-12-06T01:25:47+00:00",
+   "last_success_at": "2026-12-06T09:11:13+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T21:38:58+00:00"
   },
@@ -157,16 +157,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-06T01:25:47+00:00",
+   "last_success_at": "2026-12-06T09:11:13+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:e6aa593593952505",
-    "news:68b6ea3b68c17601",
-    "news:b34d1e4b2b051ecf",
     "news:92b3d9d2933b6da8",
     "news:7892c2b70bb029bc",
     "news:1eadf20e5deacc99",
@@ -663,11 +660,14 @@
     "news:a39a9ad7a1a22ead",
     "news:c84c3bc39232d216",
     "news:fa3bbc0723730632",
-    "news:ad415412ebe8ae7e"
+    "news:ad415412ebe8ae7e",
+    "news:58e8a3947480372a",
+    "news:b1ab6a3a10d0aefb",
+    "news:15782718a27e2348"
    ],
-   "last_success_at": "2026-12-06T01:25:47+00:00",
+   "last_success_at": "2026-12-06T09:11:13+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-06T01:25:47+00:00"
+   "last_new_item_at": "2026-12-06T09:11:13+00:00"
   }
  },
  "digest_queue": [
@@ -685,6 +685,12 @@
   },
   {
    "text": "GALERIE: Ministerstvo kultury zamítlo přestavbu paláce Savarin! Měla v něm být Muchova Epopej | FOTO 4 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2AFBVV95cUxNRXBsUW51RjlTTXdrd1F4ckR3ZExlTTdnaWNhTXdxcF9YNHV1NWpaZWxRMlI5WUZKTkJNNllkUTM2WlVYTlZobUNiY2VDWkk0WF9oX2JUb1doZmtqMkRwRUIzeEdKQVYwczcxcms2RElqSmExdVJQUzltaGZDLWp4d2EyYWFfZ1pLQWhyMkhOcW5wTnZjWlY1ZGVEdmZGeEFjR2FzWDFwcnl0bmhDWXdDbzEtbUFIcjd5RFU2b3hqU0RsaWh6U3JwdDRWOUpRcWFIOTkxR3psWUE?oc=5"
+  },
+  {
+   "text": "Desetimilionové škody po požáru v Museu Kampa: Zůstává zavřené, ministerstvo kultury mu přidá miliony - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi7gFBVV95cUxPQ0ZWR2l5ZTdGOV9zd3ozbW9EWDFkQUVxZWtRdW5QREYzc1lOdWl4Q18za3JEcEoxd1o2bDYzVW1aTjhnaGpWTmV6RzVNVDlaSm41LXhyeU5QbXAzVnBDc3JXSElobnY5R1pLSVdOV3hLb0lEZmh5TTI3blhkZ28xZTNJMkx3ODJiSVNtNjF3MzdLRmlpa2FLaVRnTHRFMVdVT0MxaEtGVU5DeGh1clVWaTBJMlprZUtwRWdJeHNGUjBLbjhxNmk5alFXbVVUUF84bzJMOFdMYjRlZHNQa3pBVlEteFpqV0ZMcVI5U0ZB?oc=5"
+  },
+  {
+   "text": "GALERIE: Ministerstvo kultury zamítlo přestavbu paláce Savarin! Měla v něm být Muchova Epopej | FOTO 5 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2AFBVV95cUxNcExHd3VZWGlDcl9NTDVNZVpyUlFRM3NKSXgyUXpsZURkck1BU1B0OFl4Qksyb2NlYWFwY3VTQXZRcDh1WjNzczhoY3RIMjhfRy1UaWlsaGx3MGNLcWswNzFrYTIxRDREQUU3OHk3Y2Fwbk54LV83bHJNRUwxdXBzaDNTQTFWNVg3VlZLdHkyaWZkcUlwcG9IY3pHa1B2VFYyZ0JreUxCLVAyX1dMSE1LaWJveGUycGZ4dmJsQzlTNFNFNUxvRzh2SXlFSVZyUi1WS0U0SEw0Rmk?oc=5"
   }
  ],
  "last_digest_date": "2026-12-05"
