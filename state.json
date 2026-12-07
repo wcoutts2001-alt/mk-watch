@@ -41,7 +41,7 @@
     "website:9bd171f16312df44",
     "website:7c24f6ce374ace21"
    ],
-   "last_success_at": "2026-12-06T23:51:28+00:00",
+   "last_success_at": "2026-12-07T05:54:26+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T13:32:25+00:00"
   },
@@ -149,7 +149,7 @@
     "instagram:866f344b13b5f57c",
     "instagram:2b714160db6dac78"
    ],
-   "last_success_at": "2026-12-06T23:51:28+00:00",
+   "last_success_at": "2026-12-07T05:54:26+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T21:38:58+00:00"
   },
@@ -157,21 +157,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-06T23:51:28+00:00",
+   "last_success_at": "2026-12-07T05:54:26+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:ecaa5e128c22d70f",
-    "news:9045e7d2652eebae",
-    "news:095d73ed27364fe9",
-    "news:cce4eb9f88cbe0f5",
-    "news:b48eb177a6181332",
-    "news:88c65bca89f13cb6",
-    "news:86b88df1836a3255",
-    "news:b7b7ee87cf8a8a0e",
     "news:319fc220df8ae8ae",
     "news:5a0ee29882e23467",
     "news:1400449100137172",
@@ -663,11 +655,19 @@
     "news:f427907ddeaeb463",
     "news:0d078be4b8699cb4",
     "news:9ed93fb8e17ce3d4",
-    "news:3ba1fa5de98de3b2"
+    "news:3ba1fa5de98de3b2",
+    "news:4739b332dfae20a4",
+    "news:3ce3a929d7f43f06",
+    "news:5f30945fb1f862a2",
+    "news:5a9c46c26b5e044a",
+    "news:e62d64df62a1b735",
+    "news:79a518a13f6a8d0e",
+    "news:2d638bdc5fe10929",
+    "news:0cfcf5ee3b947243"
    ],
-   "last_success_at": "2026-12-06T23:51:28+00:00",
+   "last_success_at": "2026-12-07T05:54:26+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-06T23:51:28+00:00"
+   "last_new_item_at": "2026-12-07T05:54:26+00:00"
   }
  },
  "digest_queue": [
@@ -700,6 +700,24 @@
   },
   {
    "text": "„Komunisti jsou ostuda Česka.“ Herman a spol. uctili hrdiny, co jim vzdorovali - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiywFBVV95cUxQOHFfQ2M3S1VoS19ZS181SXZwRXItcG0yLUc1Z2R2UGY2Z2QxZWRQT3pCMWhRM08xUk1ETjlXaDBTa2hHRlNnSHJNclNhOUZMaURKM3NwdzBkQU4xWlRFMWQ1QjVKTXIyU295ZzUyczFjMHd4WTRIM1NBSEJpLUd1d1Zqb1k0YUtaZDlXVm1fa3R2X2tUcVdZek45YzR0cnlzYUVQdHdFY3VoRy1TeHFpZjBzR3VSMERyVDM2TUt2RWQ0cktlQ21LMkhMMA?oc=5"
+  },
+  {
+   "text": "Klempíř zasahuje do něčeho, co nepotřebuje reformu. Stát na filmařích vydělává - Seznam Zprávy\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMinAFBVV95cUxQT0tfVUY3OTRwVlhFd0ZoZTQyUWc2TFYzZmQ5SDZucldpUFFLR0VNMUVXNlIxdDJXanJHU3h6TUtTbFQ5RzRlTlJSLUVpdFNQUVN6VDd0T2duU21mRDVfNWFyazllQXNvVGI1NnNHbWlfT1dMRjA1cjlNRGk0c0l3dEJhMGctdFdJNEpfNmVieEl5X2lSc1NCS01SVzU?oc=5"
+  },
+  {
+   "text": "Klempíř probere se Slámovou pobídky, ministr žádá vysvětlení dosavadního postupu - Tiscali.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMisgFBVV95cUxOZzlWRGlHR1YxUk5NVW5vZ0tLWGdMNmNLeGZvZGkyNFZJRkd1eUd0c0k5SDBBaXlqUnJrdm5FcHJmbWhHS0tZU3JvR2QtMi1qNzZVRjUtSFFGUUtJWnN1dXJWdjd3MTNYVGNVRGgzRl95QTNlS0xkVlJjYmxxM0dYZzdyS24wUnZvVnhEZFBnWVl5UGd3c1Z0azJVVTlsQ2dCMXA0bGpmcU8wY3BKQUJ1OEZn?oc=5"
+  },
+  {
+   "text": "„Mé největší přání je být uvnitř tvé hlavy.“ Hrdiny strhujících nových českých filmů jsou ďábel a kámen - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiXEFVX3lxTFBUbWpPWkV0Yzh0MkhxdW8zWVl0eHExSFAzWGN4LS1meFlFcUV2Zko3VU9VOWE4N2FVYWo2dXZLNDYzNjE0WjVaaXQ3b2lRSWh6eXZuNzVpRUFyaWg0?oc=5"
+  },
+  {
+   "text": "GALERIE: Zůstane zbytek uprchlíků v Česku? Nedá se jim věřit, ví člověk z Generace 21 | FOTO 14 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiywFBVV95cUxQVmdjQ1FQVlAtQzRqbS16clNhSWxKVTJwc0ctb2h1eGp3cms0RDFFVmRiWGJLempjd0xkclNvRGxTRFRaSERoY2RqbWNZZW1maGJHTEZHUUotXzBkZnhYRFdTeC1JeHhTU0Fsc1FabmxXdWtDWDJWdXJKNURIeWVuT1Jrb0YyVGR0UVNUZE40T0lKb0p1a25NVXJMV2hkeWRHekxiR1FvajdQSVliM1hWMXU4cmc0Z1p1U1U2V2gwTGxNV1AwQWxMNlc0cw?oc=5"
+  },
+  {
+   "text": "Během Národního roku cestovního ruchu 2026 přivítá Gia Lai přes 16 milionů návštěvníků. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimgFBVV95cUxPV2EtN3Y1cExwMUxxVjVOZkJmN0tXTEJGS25kQll2X0s4R1QxY3MwSm84eWphT01saVlhb3lyXzBick5CeHQtQXdsajZqLWRDWUFFazJKcEZLRmxWV3U3bExBWmdiSTYxMEpHM1hsWF9UblBsZ29ydFhrT2o1eEZaekRZbzhfcVp3Q3JzQ214dTVrZFhKckloYzZR?oc=5"
+  },
+  {
+   "text": "Peníze Člověku v tísni, v komisi jeho lidé. Kulturní dotační hody utnuty - ParlamentniListy.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwAFBVV95cUxNejZrcjBmaElqRkVjY2NTYlJaMm9qSW1VQTZidGU1M01ROGJHWEhiZEN0UFVNcm1Md2RMVlNLQk5PRzhTWjREdzZ2bkp1eFE2MUdZRng2NXBCUC1ZdTZ5MHVOWjd5TFlhR3oxU094bjZvVUY0d1NLUWZNSG55V19MeU0td1NCQU02WFlQSWxnd25OVFgzQlpLSHBiQ2VSbTJNSW1OOEs0UGQxR2hXakRPRUp3RXFWV3IwLW1pMjR6NWs?oc=5"
   }
  ],
  "last_digest_date": "2026-12-06"
