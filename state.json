@@ -41,7 +41,7 @@
     "website:9bd171f16312df44",
     "website:7c24f6ce374ace21"
    ],
-   "last_success_at": "2026-12-07T05:54:26+00:00",
+   "last_success_at": "2026-12-07T18:17:17+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T13:32:25+00:00"
   },
@@ -149,7 +149,7 @@
     "instagram:866f344b13b5f57c",
     "instagram:2b714160db6dac78"
    ],
-   "last_success_at": "2026-12-07T05:54:26+00:00",
+   "last_success_at": "2026-12-07T18:17:17+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T21:38:58+00:00"
   },
@@ -157,7 +157,7 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-07T05:54:26+00:00",
+   "last_success_at": "2026-12-07T18:17:17+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
@@ -667,58 +667,11 @@
    ],
    "last_success_at": "2026-12-07T05:54:26+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-07T05:54:26+00:00"
+   "last_new_item_at": "2026-12-07T05:54:26+00:00",
+   "first_error_at": "2026-12-07T18:17:17+00:00",
+   "last_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Ministerstvo+kultury%22+OR+%22ministr+kultury%22+OR+Klemp%C3%AD%C5%99+when:2d&hl=cs&gl=CZ&ceid=CZ:cs"
   }
  },
- "digest_queue": [
-  {
-   "text": "Nejhorší ministři? Klempíř, Zůna a Červený. Voliči vládních stran hodnotili členy kabinetu - Seznam\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiyAFBVV95cUxOdFc2dFNGdGRjQWc5d0d2dTdEOHdTSVhRUFB4MUcwclJyTDI4b05zUmxfZFJWeUVRQzYzVWc0ZXh3ZEhJYmtVclh2Mm5ibTVHb1Z4VHd1V1hudnA4TTV2MFhnaFJJZl9ySFdIMnpaNFRyRHhxR3I5bFRXdDVEUE9OTUdsU2gzWGpfRGVXWjFUV1F1SzVtSVdiWWxFeFNYVk12NWVLUTdsU3otSzRfSGFadk9zaEJwM0trTGJaZ0ZMTmk3SXprUWtsMg?oc=5"
-  },
-  {
-   "text": "Ohrožujete miliardový byznys. Jednejte s námi, vyzývají Klempíře odborníci z filmového průmyslu - Novinky\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi6AFBVV95cUxPWXgxQ1FnbGNNLVhseHJvV3R3U0VZWkl1UE5WNFF3RGFBcWhGVU0xUEZuNDZDZVpvMUs2ci1od0JmYWEwSWJVdG54bnFWNFRUaW5TVVdlTU9JNGVGcWlyX25rYjR3UFBUVVdBUXUyckRhT0xNaE5jWGFjN01YNHc4cnpTc2lWdzM2dGZTLWRuWUI5clVhNE81WG0yVExNSlJRWjFONFBzTjJPWlRTWnFEeXhYT3RJalFIb0VSWWFYYXBBbmRfNnlieGNIMnpreWtReUFnT3lwMXB5VmN0aTQ5a2dSb2FzWmNn?oc=5"
-  },
-  {
-   "text": "ANO by podle průzkumu vyhrálo volby, vládní Motoristé by ale ze Sněmovny vypadli - Aktuálně.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4wFBVV95cUxNUjJqa1ctYmt3X0EwdUY5bGh0bER2eXNCbEdDR0NtRjJ6eV9SS3d2Z1VObHlWSlVOdW1HSmJESmdHQmEwV2NocE5OMHlST0VsTkE4WmdZUmd1WnUwSmFsLS0zeUlzVV9qRmRxNWJuMHNPTE56N1RPUk00VUFkZTlyaVp5UTh0aTF3R2ljMEhHYVdNdUo2R2w5Zm80QzdIMFRaOEp5bjYydHhhQ19ZUGhlZUtvRF9NUlNUMjMyOXFqaXBpVWtpLUdBVjdSbWNVR2xSVmRhRmowTmlUaUJ6YUtUcHRDcw?oc=5"
-  },
-  {
-   "text": "Hollywoodské hvězdy v Praze budou možná minulostí. Kvůli Klempířovi hrozí odliv miliard ze zahraničí - Refresher.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizAFBVV95cUxPQXByXzVDV3BKT3J2Y3ZMYnh4UVhvXzk2cVk0VnFjbGFBQjhVQnAxSzhpeTNSbm1XUDJSTm5pRzZuU1pseTF1UDBXOXRDNGRFU050bjhCaDFCRC1Uc0M4VGVsRnNnYW5aTTgwMFNQa1hGQm04TTRKTl9kaUNMMXRubERnbV9vZDhscWlGaU1Eem5vTkZTZkQ0bkFpOVBpOFFiaDQzQVlCYzdKUDVwenFZNVIyRkNJLWRLbUdiQVE0MnVUREliaWotSldCYmg?oc=5"
-  },
-  {
-   "text": "Online reklama: Směrem k transparentnímu a zdravému trhu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijwFBVV95cUxPcHJ6NUZUaUIzNmtqWko0dVUxTkVMTkxXcW14bTNIcjgzNTFZNkFyVElPUTVwakxScHhQdDJyYkNLdWc5dmJZS191alRoZF9Gby1YOENOUEVweTFYa1FMa3EtLVFBQXBuZjdqUElmVmVnOWl5R090TF9HbWEtdGEtM0JiYWxLZndRcXM1dzhKNA?oc=5"
-  },
-  {
-   "text": "GALERIE: Vyhořelá Kampa se o víkendu opět otevře. Opravy muzea ale potrvají několik měsíců | FOTO 42 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi1AFBVV95cUxPMDRvWXZVREtvYXRoMkFFZmh4Rl9CVjFDczc4LWtTWDNLVVZMY09SWWoyWGdrU1JleTJGUmdqRWlpVTNZZ0o5eHM4emFJX3B3Nkt3NVRoelQyMEI2bVhkTDRXQ3liZF9IMnc2Tk5QbzhLVG5lOUNWbFp4TWZoNG9PVTJ0QlZGZXAzZ0M1Qjh6dklOSnVScjF2N3l5SV9LRWZNZ0pTdXQ2UTZ2SG53MUJiTElpMTVZSzBvVjB6MktZeWRreXJNcnFVRThBVkVXZmtrMWlQLQ?oc=5"
-  },
-  {
-   "text": "GALERIE: Zeman přeživšímu holocaustu medaili nedá. Vynahradí mu to olomoucká univerzita? | FOTO 8 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizwFBVV95cUxPQThMYnJOR2lqcXV2ZEZPNEQ4YlhPd254d0JyZ0RJQ19rYVh0TVlIQ0NpcDczXzNUVXpwMW1SWGFZLW5aUEtIa0IyNlFLZGtFUzlRdTk4b1R0SE9ybm9SWkc3aEZjRnI1V3RtQmNzbC1pcHkxRV96Q2RiMmRvdUVNVjBRYTEyNXRRZnIwa2xEdFhHUkYxNEMtSF9rc3BrRFNMLXpwMjRWbWg1UFVjVWxkWVp2SklGb0hOcEVGVjlEZW50U3I1dkF5UXhFLXhtZDA?oc=5"
-  },
-  {
-   "text": "GALERIE: Hrad Pernštejn: Dostane 120milionovou injekci! Opraví se zahrada a bude jako za Napoleona! | FOTO 17 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3AFBVV95cUxNakJhUGNzT0VLbUdPU2tsWHhNNVlTWS1lS0taS1RwU3dFdGR6Y0xYcHd3V01WUTViQ2RxckgzLXlOSW1oYnA2TWxJeTAtLUlyVGdYZVl5U0d1LTZFWTBLNDRNblE5dHduZWVWX0NBSU8wODdWQnNYVXhxVV93dnl4UmE1MEkycFhRM0JaeGZOSXM0dUF4UnNobDNzSWdrWnJWMEV4VXZCYUI4SlR2SVYwd3A0RXFpTW4tMVBYcWU3ZnBpR2dYcVlVY01nOTAyZFhKY0w4X01GWE1UMVpZ?oc=5"
-  },
-  {
-   "text": "GALERIE: Politici míří na sudetský sjezd: Přijede Bělobrádek i Herman | FOTO 20 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuAFBVV95cUxNWG1uN1gzSmk3blduTC1TdU9mOGQwcjA0QWZpaEpTVEJ0RTRpa3pFVmZkX0VjS19wbzJKN25XMDNTNEpNM1RLcXRqVUtWODBsT0xUdjN6cnozaVJMQTNqMnUwbDJhTG9yU0JWS3RmUTRsRHBHWlFkaUhrdk5oZkFTOXh1MTdvYmlyV1hUNnVvcnpMVHBoMlVZbXBZMkFQX2thelgyVzFtUGZQeXFWeHBZNXZFYk1Jd0VQ?oc=5"
-  },
-  {
-   "text": "„Komunisti jsou ostuda Česka.“ Herman a spol. uctili hrdiny, co jim vzdorovali - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiywFBVV95cUxQOHFfQ2M3S1VoS19ZS181SXZwRXItcG0yLUc1Z2R2UGY2Z2QxZWRQT3pCMWhRM08xUk1ETjlXaDBTa2hHRlNnSHJNclNhOUZMaURKM3NwdzBkQU4xWlRFMWQ1QjVKTXIyU295ZzUyczFjMHd4WTRIM1NBSEJpLUd1d1Zqb1k0YUtaZDlXVm1fa3R2X2tUcVdZek45YzR0cnlzYUVQdHdFY3VoRy1TeHFpZjBzR3VSMERyVDM2TUt2RWQ0cktlQ21LMkhMMA?oc=5"
-  },
-  {
-   "text": "Klempíř zasahuje do něčeho, co nepotřebuje reformu. Stát na filmařích vydělává - Seznam Zprávy\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMinAFBVV95cUxQT0tfVUY3OTRwVlhFd0ZoZTQyUWc2TFYzZmQ5SDZucldpUFFLR0VNMUVXNlIxdDJXanJHU3h6TUtTbFQ5RzRlTlJSLUVpdFNQUVN6VDd0T2duU21mRDVfNWFyazllQXNvVGI1NnNHbWlfT1dMRjA1cjlNRGk0c0l3dEJhMGctdFdJNEpfNmVieEl5X2lSc1NCS01SVzU?oc=5"
-  },
-  {
-   "text": "Klempíř probere se Slámovou pobídky, ministr žádá vysvětlení dosavadního postupu - Tiscali.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMisgFBVV95cUxOZzlWRGlHR1YxUk5NVW5vZ0tLWGdMNmNLeGZvZGkyNFZJRkd1eUd0c0k5SDBBaXlqUnJrdm5FcHJmbWhHS0tZU3JvR2QtMi1qNzZVRjUtSFFGUUtJWnN1dXJWdjd3MTNYVGNVRGgzRl95QTNlS0xkVlJjYmxxM0dYZzdyS24wUnZvVnhEZFBnWVl5UGd3c1Z0azJVVTlsQ2dCMXA0bGpmcU8wY3BKQUJ1OEZn?oc=5"
-  },
-  {
-   "text": "„Mé největší přání je být uvnitř tvé hlavy.“ Hrdiny strhujících nových českých filmů jsou ďábel a kámen - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiXEFVX3lxTFBUbWpPWkV0Yzh0MkhxdW8zWVl0eHExSFAzWGN4LS1meFlFcUV2Zko3VU9VOWE4N2FVYWo2dXZLNDYzNjE0WjVaaXQ3b2lRSWh6eXZuNzVpRUFyaWg0?oc=5"
-  },
-  {
-   "text": "GALERIE: Zůstane zbytek uprchlíků v Česku? Nedá se jim věřit, ví člověk z Generace 21 | FOTO 14 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiywFBVV95cUxQVmdjQ1FQVlAtQzRqbS16clNhSWxKVTJwc0ctb2h1eGp3cms0RDFFVmRiWGJLempjd0xkclNvRGxTRFRaSERoY2RqbWNZZW1maGJHTEZHUUotXzBkZnhYRFdTeC1JeHhTU0Fsc1FabmxXdWtDWDJWdXJKNURIeWVuT1Jrb0YyVGR0UVNUZE40T0lKb0p1a25NVXJMV2hkeWRHekxiR1FvajdQSVliM1hWMXU4cmc0Z1p1U1U2V2gwTGxNV1AwQWxMNlc0cw?oc=5"
-  },
-  {
-   "text": "Během Národního roku cestovního ruchu 2026 přivítá Gia Lai přes 16 milionů návštěvníků. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimgFBVV95cUxPV2EtN3Y1cExwMUxxVjVOZkJmN0tXTEJGS25kQll2X0s4R1QxY3MwSm84eWphT01saVlhb3lyXzBick5CeHQtQXdsajZqLWRDWUFFazJKcEZLRmxWV3U3bExBWmdiSTYxMEpHM1hsWF9UblBsZ29ydFhrT2o1eEZaekRZbzhfcVp3Q3JzQ214dTVrZFhKckloYzZR?oc=5"
-  },
-  {
-   "text": "Peníze Člověku v tísni, v komisi jeho lidé. Kulturní dotační hody utnuty - ParlamentniListy.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwAFBVV95cUxNejZrcjBmaElqRkVjY2NTYlJaMm9qSW1VQTZidGU1M01ROGJHWEhiZEN0UFVNcm1Md2RMVlNLQk5PRzhTWjREdzZ2bkp1eFE2MUdZRng2NXBCUC1ZdTZ5MHVOWjd5TFlhR3oxU094bjZvVUY0d1NLUWZNSG55V19MeU0td1NCQU02WFlQSWxnd25OVFgzQlpLSHBiQ2VSbTJNSW1OOEs0UGQxR2hXakRPRUp3RXFWV3IwLW1pMjR6NWs?oc=5"
-  }
- ],
- "last_digest_date": "2026-12-06"
+ "digest_queue": [],
+ "last_digest_date": "2026-12-07"
 }
