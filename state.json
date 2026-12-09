@@ -41,7 +41,7 @@
     "website:9bd171f16312df44",
     "website:7c24f6ce374ace21"
    ],
-   "last_success_at": "2026-12-08T18:24:52+00:00",
+   "last_success_at": "2026-12-09T03:51:57+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T13:32:25+00:00"
   },
@@ -150,7 +150,7 @@
     "instagram:2b714160db6dac78",
     "instagram:4116c72d1eb6a14c"
    ],
-   "last_success_at": "2026-12-08T18:24:52+00:00",
+   "last_success_at": "2026-12-09T03:51:57+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-08T18:24:52+00:00"
   },
@@ -158,34 +158,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-08T18:24:52+00:00",
+   "last_success_at": "2026-12-09T03:51:57+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:2de3ba417954c4e9",
-    "news:a2ab442990581bda",
-    "news:0f7baf80d034352b",
-    "news:12cc2f9952f26ad3",
-    "news:ee34e382eb2f06ce",
-    "news:3cbd12eab55d907f",
-    "news:04aa34cd70d37601",
-    "news:3c3e8397af1b057e",
-    "news:0be90c91be8e7dfd",
-    "news:81f66060f0d904ce",
-    "news:8a1fcc39fdd75f2b",
-    "news:22306f5f8b479e9a",
-    "news:2b76d05483d1f64f",
-    "news:bbc75130bdc2429d",
-    "news:8a3d597aa9dd6cf4",
-    "news:cd8aac1013ad3358",
-    "news:9bd35f151f87493d",
-    "news:ca5e72abb124563d",
-    "news:da035aae5a1b0c9a",
-    "news:7dd501562c682a2f",
-    "news:c97833b2477b5e55",
     "news:e2b4cf78531b0476",
     "news:097003cc03e37680",
     "news:4cc44b70e4585ca9",
@@ -664,13 +643,53 @@
     "news:e0d92853a10de1da",
     "news:d7c0a4dd1dee53d2",
     "news:2bc7b0b987b01359",
-    "news:a9904bb599388aad"
+    "news:a9904bb599388aad",
+    "news:0e01757df11a95d5",
+    "news:011acd007eedc7de",
+    "news:264dfd3e38d4e7f2",
+    "news:8cbe5167fc313bdd",
+    "news:752b039e0f30b967",
+    "news:808c4b89a5bb3e0e",
+    "news:a71d3f5264508caf",
+    "news:e0f88c8faf35ebeb",
+    "news:2db3459e548d3008",
+    "news:7bed9d9d404e8de8",
+    "news:e0ebd73eab7754e5",
+    "news:6612267483ec812f",
+    "news:896181caa92ca5a8",
+    "news:8e93cdab21836c9a",
+    "news:a8c3d93a795e5186",
+    "news:f5169d7308d7527d",
+    "news:3e2a171d07c0095b",
+    "news:2f21908c3c8f1202",
+    "news:6e80de9926a544a6",
+    "news:c2e5bbff57c7b6a9",
+    "news:c380ba2a73ef772a"
    ],
-   "last_success_at": "2026-12-08T18:24:52+00:00",
+   "last_success_at": "2026-12-09T03:51:57+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-08T18:24:52+00:00"
+   "last_new_item_at": "2026-12-09T03:51:57+00:00"
   }
  },
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "text": "Oto Klempíř je podle lidí nejhorší ministr. Co tomu říká? Sledujte dnes debatu - Deník.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMigAFBVV95cUxPX3FfTU40dGthRmJTSGJpMTdMZGR4YTQ0ay01OFIzY1czTkZoZXVycEdsQ3ZxVmVLYm9SUGtDVjFYcTV4RXphV1M1MFVKV24yS2ZXNER4dEdkd21pbm1COTdmeFNhWUoyME1NSmlaOHU5dlJYbVdjdzQ1Q0Z5LUlfZw?oc=5"
+  },
+  {
+   "text": "NÁZOR: Kauza Stehlík? Promluvíš a letíš. Dříve stejně jako dnes, v době ministra Klempíře - Lidovky.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiugFBVV95cUxNajEtVXkyWksxVzBsRFR0WGV2Mi1HQnhJRVduRTQ2SFZ4V3NiS1Q1cDhnRkhDckpXXzlZVVR4TnlvRlUzdHZ0YTJBNm9scW9IN3hVdnItUlQ1cjZEWFlQXzRKQzU3S0ptTjFOcktKdDltb3ZXai03S0d3T1J3R2NnbklVcVZpMkRNbmV5N2VLa3RXbGd3VXlTWFF6RXRXOGVOVnYxU0pXRER4dXctM21EWnV2cVBlWnFySWc?oc=5"
+  },
+  {
+   "text": "Oktagon české demokracie: Stehlík vs. Klempíř - Médium.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiogFBVV95cUxNTUpJQXhzams3RmpTZjZvX2NoeURrQmotYUVFbHJLZ0p4aG95SWw4TnlINU1lbEtFdklkeHJ3aHlJSU1hcG9mN1V5dHNoRThtX2ZVbHNlTk02TXBYZ3ZIMUFlbkNXcEtWamw0VVRTT3lSb0Fjb2Q3Qk4tRW90YjVnbXIzWGQ4bmxEYzdZOUxURC1jZEt6NTh1TGJNOXk2V0hWcmc?oc=5"
+  },
+  {
+   "text": "Pavel kritizuje vyhazov historika Stehlíka. Klempíř se spíš zbavil názorového oponenta, míní - Newstream\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwgFBVV95cUxNS2s5RUNLSnBHVHhxWExJSE45a2diT1BwWDRacWpmQ2N3cXZjRWZ3RWs3QW4tbUhQQ0hDVG9xc0ZzeEdNNEpmZXN6X3ZsbHItbDd4c3ZmSlNhdVdEVjhHaXltM0llUFRka1RRRHBLeVRVTUhONlluajhtVkpOUVRNMWx2ZmhzTTRWa1hGVS1hdTB4dTQ3M18xazZXdzVNb2xmZnpjX1hUTzlRZG9NcURvcWVEWVFZNm8yVmhoTmFUX0NmUQ?oc=5"
+  },
+  {
+   "text": "Na férovku: Klempíř vyhazuje z práce jako za komunismu. Všechny kritiky dění na obraně Motoristé odvahu vyhodit nemají - Seznam\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi7wFBVV95cUxNYUNhMHUyMlRYM0Q1ZEx6T1gzdEEyVGJhSlg2V1Zpd3ZEM3ZXVWk3ejIzUjNYc2xvbmExUWNIYzVjMWZwaHJxOFNDRzhHQi1sbk1JZW03ckhndlNNMXNfQ1g0c1pxYmZvQzhaYlNrVWMxODBuSHpyaGpPWEJuUmRBdUdub0NxaDNVandNREc4LXE0OUlLam50SFZiWm9XRVBncUFWZGFwYkc2cDFQSFkwaDFoRkY3NmlqcHVYcm5HT2g5NnRlSFBtUUppUjJMRmhnVjNTY2J1UTlqcFhzcXZWVXhFUnA5NWdQRXBpOElLSQ?oc=5"
+  },
+  {
+   "text": "Galerie: Klempířova čistka má dohru. Suchánek si s ministrem nebral servítky, poslal mu drsný vzkaz i výhrůžku - Extra.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiugFBVV95cUxONmhQRkpOOHhpdXdLVjkwcVdGUGxfblVseExuM0VhdmFOQVZ4RDB0d09zTXgxSzVnazJwMEZpNHJDN21DU0U1UjBNZERZTFJ5NVJvVDdDakp1WW1oYlNMUngwVnd0VnduMVhmb0RjNnRXd2pkb0ZTX3F6eV9MQWl2S2VVbVd3d2xwaDBJV0hQaDZ4NDdhWi1FR2FPY21BVnE5STJUUFVjMGRXWFJmT09fazhrdkVPMVJxT0E?oc=5"
+  }
+ ],
  "last_digest_date": "2026-12-08"
 }
