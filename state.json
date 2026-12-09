@@ -41,7 +41,7 @@
     "website:9bd171f16312df44",
     "website:7c24f6ce374ace21"
    ],
-   "last_success_at": "2026-12-09T03:51:57+00:00",
+   "last_success_at": "2026-12-09T17:35:42+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T13:32:25+00:00"
   },
@@ -150,7 +150,7 @@
     "instagram:2b714160db6dac78",
     "instagram:4116c72d1eb6a14c"
    ],
-   "last_success_at": "2026-12-09T03:51:57+00:00",
+   "last_success_at": "2026-12-09T17:35:42+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-08T18:24:52+00:00"
   },
@@ -158,46 +158,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-09T03:51:57+00:00",
+   "last_success_at": "2026-12-09T17:35:42+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:e2b4cf78531b0476",
-    "news:097003cc03e37680",
-    "news:4cc44b70e4585ca9",
-    "news:391723dd040a85bf",
-    "news:af4f52f6d2daabd7",
-    "news:f4d1d1db6fd6bbcf",
-    "news:9c9d20b7fefe53c1",
-    "news:2a42c7090aa87bca",
-    "news:9a83868ad6bf10eb",
-    "news:0a95c715c6dff0d1",
-    "news:a4a709117f9abef4",
-    "news:bd47df06d76c2903",
-    "news:3d4223ff5b220e8b",
-    "news:6e9984a4ccd6d541",
-    "news:f0aae574994efbd3",
-    "news:88b6827ae289ef38",
-    "news:e6b1262f1e969ef2",
-    "news:5dddca75e594543e",
-    "news:bd2cf00b94740558",
-    "news:f6e00e499aa6ae3f",
-    "news:be3806079f1c8a4a",
-    "news:b973ebd426cf29ba",
-    "news:66f407b83352c89a",
-    "news:2465fe3d43e48890",
-    "news:dc259fd712606801",
-    "news:930340859aa3fe88",
-    "news:34bdc14d635e47eb",
-    "news:9ae10456b0f1ec60",
-    "news:dbf2f36eadb22abc",
-    "news:6d5cbb7ec37497ef",
-    "news:fb1cab84d10224e9",
-    "news:30ef49fc777e21ad",
-    "news:43a9f0b7a4eae094",
     "news:32393287fbbf319d",
     "news:423c391e6181237f",
     "news:9a2ceecd7cc349e4",
@@ -664,32 +631,46 @@
     "news:2f21908c3c8f1202",
     "news:6e80de9926a544a6",
     "news:c2e5bbff57c7b6a9",
-    "news:c380ba2a73ef772a"
+    "news:c380ba2a73ef772a",
+    "news:60d81ac5c85c4118",
+    "news:8b4e6ce239a4fb24",
+    "news:c5ebbb333a274f07",
+    "news:2a649f238eab67bd",
+    "news:7ecf664476a7f187",
+    "news:249ebf581e08b97b",
+    "news:bf917507f5711b7c",
+    "news:4f1c385b16dbd8f9",
+    "news:54fbfae9c4c6081f",
+    "news:3caf4c16d2289b7e",
+    "news:d353aedeae06f48b",
+    "news:e365e37db63318ea",
+    "news:897e500c5c2a4731",
+    "news:16995e5d339af51e",
+    "news:de5f2fe82c4dbeec",
+    "news:073cca8859355be6",
+    "news:2eaded6cc3bb07f4",
+    "news:e7cf1b563274a292",
+    "news:143be0147adaa44f",
+    "news:c5ba6bce03255286",
+    "news:17a3c82ca47ebfd8",
+    "news:8bdb1d26987b0e74",
+    "news:a4b69bb3207264c8",
+    "news:e9371a428058e656",
+    "news:4bc3887ca7303db7",
+    "news:991cf070a4830f81",
+    "news:412b9ec68c172e43",
+    "news:36b1cd97961b6705",
+    "news:eab4f33dcc7b2d55",
+    "news:6e2059d8167a0716",
+    "news:e12f91c2cff80d1f",
+    "news:52f63c4ed6986dea",
+    "news:aed59e46214a5221"
    ],
-   "last_success_at": "2026-12-09T03:51:57+00:00",
+   "last_success_at": "2026-12-09T17:35:42+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-09T03:51:57+00:00"
+   "last_new_item_at": "2026-12-09T17:35:42+00:00"
   }
  },
- "digest_queue": [
-  {
-   "text": "Oto Klempíř je podle lidí nejhorší ministr. Co tomu říká? Sledujte dnes debatu - Deník.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMigAFBVV95cUxPX3FfTU40dGthRmJTSGJpMTdMZGR4YTQ0ay01OFIzY1czTkZoZXVycEdsQ3ZxVmVLYm9SUGtDVjFYcTV4RXphV1M1MFVKV24yS2ZXNER4dEdkd21pbm1COTdmeFNhWUoyME1NSmlaOHU5dlJYbVdjdzQ1Q0Z5LUlfZw?oc=5"
-  },
-  {
-   "text": "NÁZOR: Kauza Stehlík? Promluvíš a letíš. Dříve stejně jako dnes, v době ministra Klempíře - Lidovky.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiugFBVV95cUxNajEtVXkyWksxVzBsRFR0WGV2Mi1HQnhJRVduRTQ2SFZ4V3NiS1Q1cDhnRkhDckpXXzlZVVR4TnlvRlUzdHZ0YTJBNm9scW9IN3hVdnItUlQ1cjZEWFlQXzRKQzU3S0ptTjFOcktKdDltb3ZXai03S0d3T1J3R2NnbklVcVZpMkRNbmV5N2VLa3RXbGd3VXlTWFF6RXRXOGVOVnYxU0pXRER4dXctM21EWnV2cVBlWnFySWc?oc=5"
-  },
-  {
-   "text": "Oktagon české demokracie: Stehlík vs. Klempíř - Médium.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiogFBVV95cUxNTUpJQXhzams3RmpTZjZvX2NoeURrQmotYUVFbHJLZ0p4aG95SWw4TnlINU1lbEtFdklkeHJ3aHlJSU1hcG9mN1V5dHNoRThtX2ZVbHNlTk02TXBYZ3ZIMUFlbkNXcEtWamw0VVRTT3lSb0Fjb2Q3Qk4tRW90YjVnbXIzWGQ4bmxEYzdZOUxURC1jZEt6NTh1TGJNOXk2V0hWcmc?oc=5"
-  },
-  {
-   "text": "Pavel kritizuje vyhazov historika Stehlíka. Klempíř se spíš zbavil názorového oponenta, míní - Newstream\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwgFBVV95cUxNS2s5RUNLSnBHVHhxWExJSE45a2diT1BwWDRacWpmQ2N3cXZjRWZ3RWs3QW4tbUhQQ0hDVG9xc0ZzeEdNNEpmZXN6X3ZsbHItbDd4c3ZmSlNhdVdEVjhHaXltM0llUFRka1RRRHBLeVRVTUhONlluajhtVkpOUVRNMWx2ZmhzTTRWa1hGVS1hdTB4dTQ3M18xazZXdzVNb2xmZnpjX1hUTzlRZG9NcURvcWVEWVFZNm8yVmhoTmFUX0NmUQ?oc=5"
-  },
-  {
-   "text": "Na férovku: Klempíř vyhazuje z práce jako za komunismu. Všechny kritiky dění na obraně Motoristé odvahu vyhodit nemají - Seznam\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi7wFBVV95cUxNYUNhMHUyMlRYM0Q1ZEx6T1gzdEEyVGJhSlg2V1Zpd3ZEM3ZXVWk3ejIzUjNYc2xvbmExUWNIYzVjMWZwaHJxOFNDRzhHQi1sbk1JZW03ckhndlNNMXNfQ1g0c1pxYmZvQzhaYlNrVWMxODBuSHpyaGpPWEJuUmRBdUdub0NxaDNVandNREc4LXE0OUlLam50SFZiWm9XRVBncUFWZGFwYkc2cDFQSFkwaDFoRkY3NmlqcHVYcm5HT2g5NnRlSFBtUUppUjJMRmhnVjNTY2J1UTlqcFhzcXZWVXhFUnA5NWdQRXBpOElLSQ?oc=5"
-  },
-  {
-   "text": "Galerie: Klempířova čistka má dohru. Suchánek si s ministrem nebral servítky, poslal mu drsný vzkaz i výhrůžku - Extra.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiugFBVV95cUxONmhQRkpOOHhpdXdLVjkwcVdGUGxfblVseExuM0VhdmFOQVZ4RDB0d09zTXgxSzVnazJwMEZpNHJDN21DU0U1UjBNZERZTFJ5NVJvVDdDakp1WW1oYlNMUngwVnd0VnduMVhmb0RjNnRXd2pkb0ZTX3F6eV9MQWl2S2VVbVd3d2xwaDBJV0hQaDZ4NDdhWi1FR2FPY21BVnE5STJUUFVjMGRXWFJmT09fazhrdkVPMVJxT0E?oc=5"
-  }
- ],
- "last_digest_date": "2026-12-08"
+ "digest_queue": [],
+ "last_digest_date": "2026-12-09"
 }
