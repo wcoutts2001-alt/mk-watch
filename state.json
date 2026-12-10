@@ -41,7 +41,7 @@
     "website:9bd171f16312df44",
     "website:7c24f6ce374ace21"
    ],
-   "last_success_at": "2026-12-09T17:35:42+00:00",
+   "last_success_at": "2026-12-10T07:07:16+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T13:32:25+00:00"
   },
@@ -148,33 +148,24 @@
     "instagram:f259d61f378c1c74",
     "instagram:866f344b13b5f57c",
     "instagram:2b714160db6dac78",
-    "instagram:4116c72d1eb6a14c"
+    "instagram:4116c72d1eb6a14c",
+    "instagram:ff1ffcb3e8cdd632"
    ],
-   "last_success_at": "2026-12-09T17:35:42+00:00",
+   "last_success_at": "2026-12-10T07:07:16+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-08T18:24:52+00:00"
+   "last_new_item_at": "2026-12-10T07:07:16+00:00"
   },
   "x": {
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-09T17:35:42+00:00",
+   "last_success_at": "2026-12-10T07:07:16+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:32393287fbbf319d",
-    "news:423c391e6181237f",
-    "news:9a2ceecd7cc349e4",
-    "news:445b4d23cecd0d40",
-    "news:0fe3d78c10ab8b03",
-    "news:49931e359643701f",
-    "news:5f9793296211b1bb",
-    "news:86a35ae185a6afcf",
-    "news:431b5b451a3a6f0e",
-    "news:056aff06e199fc1b",
     "news:46793496cda95d61",
     "news:3374f71dfd5837d6",
     "news:f25f6646778e72e6",
@@ -664,13 +655,45 @@
     "news:6e2059d8167a0716",
     "news:e12f91c2cff80d1f",
     "news:52f63c4ed6986dea",
-    "news:aed59e46214a5221"
+    "news:aed59e46214a5221",
+    "news:07e03c478c35b76e",
+    "news:20db16e2a0c3ab2b",
+    "news:f01384cd61a038be",
+    "news:e47164f3b21c252a",
+    "news:d77b6526b6e2ce3f",
+    "news:77402db2a09f4447",
+    "news:4c6e5f1a26c61259",
+    "news:57b15219de4cec3c",
+    "news:8019a28575879473",
+    "news:7f2b57ca6c2edea7"
    ],
-   "last_success_at": "2026-12-09T17:35:42+00:00",
+   "last_success_at": "2026-12-10T07:07:16+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-09T17:35:42+00:00"
+   "last_new_item_at": "2026-12-10T07:07:16+00:00"
   }
  },
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "text": "Nejsem žádná smrtka s kosou, čistky nedělám, řekl ministr Oto Klempíř - Deník.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilgFBVV95cUxPRlphV2l0RERqSkhqYmRNRXBtSFZoa0RVZmpGUHVFZkRWLUMxQnd3UGVqMDNTRHBZdnd4N0ZuVk5GVzluVUd6S2pVa3F5d25KTjZyX1JtS2pmandJTWxLd0FNMXp4WW5CVnI3cXA2QVFIVXlJVURrQU8tc2JvRHNZUmxhZnR6eGVPdTVZTS1xU1FQcFlVYWc?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury přislíbilo pomoc moravskoslezským divadlům a orchestrům - Opera PLUS\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMinwFBVV95cUxNNGRJeFczaHdqRndENnlXVlVmUk83VGJCYVNUczMxeUlNejdRX3hLbk9JQ0JqNTBrN1pzeWpyVHEzQm1POXI4RmpHMEdjN05mS21BTkNnRDM2TGlNQXhCM3ItODEwX2ZOZkpJT281WUV3bEtyTXlWOTJXSjdCb2xuN0R0dHBGeUxRczYzWkQ0dVV6T2FQbTlmVURwRTh6akk?oc=5"
+  },
+  {
+   "text": "Galerie: Nejsem žádná smrtka s kosou, čistky nedělám, řekl ministr Oto Klempíř (foto: 1) - Deník.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiowFBVV95cUxPMDUwOHNZa2RESHBQaEhlbTBHYl85TFJIa3BhTzVQek44TWlkRFRnTGJTSlNEc2ptYXIzLVRpb3NfMEhKbWVQdHJLeXlhQUtJcE03bGFHZkpJRE9aLTdNUk1KbGRVX043V1hYOElxa1o4bkFObkdhaTU0YnlvaHZLRnpiakJXSGdHLXh2RHJvUWJEMTRQanRXeDRqcVZkdW43Qm1Z?oc=5"
+  },
+  {
+   "text": "Diskuse: Nejsem žádná smrtka s kosou, čistky nedělám, řekl ministr Oto Klempíř - Deník.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuAFBVV95cUxPZE5TNFVXb21XV0UtQWJkMmx1d3pWNDVPWFVGREhodGRlWG9TM1MtZFFWcGRCUUdtR1IzRGZXd2x0NmlLQkFhN0R6YnQ0a244NnV4VFZqbHhCRFFHZTNaeThxRGQzOGYwZzVwSTFnNnp6a2Z6RUgxd21pRmdwZHBESmFvMllweDRPMGtVcHFFRlpLakFoaEJIanFibUFQV2w5X0NvZ2FjdW1Ua1VkdGs2ZVJhNnduVHhW?oc=5"
+  },
+  {
+   "text": "Vyhazov Stehlíka: Měl skončit sám, Klempíř z něj udělal mučedníka a rozpoutal kulturní džihád - Echo24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMivgFBVV95cUxQVmFZaHVzNHBNc01ZTkRFS1JzN0xaMU9aODExV3dXbG5tVVhhVHlyTTF2Q3lLV0FfQllvYlU5T18xTzBWdUFRdGphR3Y4MjlpR3JFZ1dUcHN1S0tvaHlnVURNazRkVUlJb2tHb0t0UlJFWXM2Y29EcnZGbW0wN0Q2TUdBVERDMnZldlM0Mzd5VWthVTJzbjBIZUtTdzE5U194T0QxMlNTd1d5Wm9JemdUaTNxVVBQZHVXbXJLdjdn?oc=5"
+  },
+  {
+   "text": "Babiš ztrácí dech. Už nestačí ani na tragédii s názvem Klempíř - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijAFBVV95cUxQVHRuNzN4dW1yMXFybkJCa0FXRks4V3JRaGJ3bjlTdExXMmhsSmUxc0pWX3BvbVlVd2lXazZidHJYQW1HV1JrbU1xYi1rdlh5WlVTXzYybmdRanhDZEJhZ0NMdzc3a3dhdGRNZXNoeVNXSTdhbWFKV19xMVJRNlNSMGlmdExQdmJPWXN1Wg?oc=5"
+  },
+  {
+   "text": "Babišisté vyhazují z práce za názory. Starého prás... - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMioAFBVV95cUxOSXAtajl2Sk5xek1rRkNqVjAxUkpoTzZYOWhuQ1J3TGxWYmU0WklicnZJQzdQTHpDNUZ2UHFvSlR1UHdyaXBVT0hzWUM4OXNseU1ackRVdU0ycFQyZ1liR3IybXgzZ3gwTE0xd1BPZ01XMEdoV3hxUXpGSkxIZWd4cFU2cy1MdUktU1FadWhwVkFPRzdWR0pEUVo0OWVCd3da?oc=5"
+  }
+ ],
  "last_digest_date": "2026-12-09"
 }
