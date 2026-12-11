@@ -41,7 +41,7 @@
     "website:9bd171f16312df44",
     "website:7c24f6ce374ace21"
    ],
-   "last_success_at": "2026-12-11T00:07:09+00:00",
+   "last_success_at": "2026-12-11T14:59:57+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T13:32:25+00:00"
   },
@@ -149,68 +149,25 @@
     "instagram:866f344b13b5f57c",
     "instagram:2b714160db6dac78",
     "instagram:4116c72d1eb6a14c",
-    "instagram:ff1ffcb3e8cdd632"
+    "instagram:ff1ffcb3e8cdd632",
+    "instagram:5f1f15d002abb161",
+    "instagram:9dc0e9bdd03c8b84"
    ],
-   "last_success_at": "2026-12-11T00:07:09+00:00",
+   "last_success_at": "2026-12-11T14:59:57+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-10T07:07:16+00:00"
+   "last_new_item_at": "2026-12-11T14:59:57+00:00"
   },
   "x": {
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-11T00:07:09+00:00",
+   "last_success_at": "2026-12-11T14:59:57+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:46793496cda95d61",
-    "news:3374f71dfd5837d6",
-    "news:f25f6646778e72e6",
-    "news:325d6b08ded2afdc",
-    "news:6000887b045e0f34",
-    "news:8a1119e4bc88a215",
-    "news:4b173b48e5aa7f11",
-    "news:bbde89cec0851ae9",
-    "news:5561f0fc58f22fe9",
-    "news:05dcde8c3211cf0f",
-    "news:90c395db984db90b",
-    "news:afee4f7810e038cf",
-    "news:5b29d927cee2254b",
-    "news:492870678efe3175",
-    "news:c41025b7fa60125f",
-    "news:e4b3d223fcf9ba38",
-    "news:75febbd50da0c3f3",
-    "news:bfc7e4a8bbf57bf6",
-    "news:d87fbedf88c61a65",
-    "news:0c1751c02310e389",
-    "news:17108c39eddb54a9",
-    "news:401541f5a14e6718",
-    "news:90fc5311dd8395e1",
-    "news:e0292ce36319c6b7",
-    "news:b674964f93f64a03",
-    "news:626f8e438bf5ac47",
-    "news:0f5e7ac3aedc640b",
-    "news:976e6e1e38e7d64d",
-    "news:191be0077eb5def1",
-    "news:e1dec106314425ef",
-    "news:3974f4209acde222",
-    "news:8baeba3aa7422b95",
-    "news:112beb1341b987fe",
-    "news:82ad2e2846e107ae",
-    "news:857b46b508527987",
-    "news:67c362d1bf2a09a1",
-    "news:3a81aee7ace55054",
-    "news:4b67c089bf11b411",
-    "news:c85014d1746ea3d3",
-    "news:b70a83d8b9771bbd",
-    "news:2c47fe8282ae3831",
-    "news:7b1ebb273530654f",
-    "news:e43d6eb4604d9e60",
-    "news:ba4866b716c33fc0",
-    "news:91d07e3d5b83f9ab",
     "news:fa99f47129b3613f",
     "news:92511eceaca1a4da",
     "news:8a7f38d03d002496",
@@ -665,13 +622,56 @@
     "news:4c6e5f1a26c61259",
     "news:57b15219de4cec3c",
     "news:8019a28575879473",
-    "news:7f2b57ca6c2edea7"
+    "news:7f2b57ca6c2edea7",
+    "news:602889763c2a1154",
+    "news:83398caf03d9b7ab",
+    "news:10725dca1f356c88",
+    "news:04e341af2d5b0766",
+    "news:7faea89c9133b892",
+    "news:b53ebe653ebf9bc1",
+    "news:bb2d3766cfbffccb",
+    "news:213f0f4a75f27436",
+    "news:24ad8817141b00af",
+    "news:6b77b7d2c55757ad",
+    "news:c3046253781d14ad",
+    "news:0beb64fe38c0a3b9",
+    "news:9545fcc65fbbf807",
+    "news:9cdd4d427f299416",
+    "news:2b971aa601dacf50",
+    "news:2f2b30aa080b12d2",
+    "news:764eb8732d7634d7",
+    "news:dc9355ac93004a3e",
+    "news:4de94c0e8849da14",
+    "news:a6fb8fba58115c0d",
+    "news:cf83acc642cd6552",
+    "news:8847c158bca376f7",
+    "news:3da5b47643332492",
+    "news:7b6976a23ad4a780",
+    "news:1efd719e29435cb4",
+    "news:1a4e9916bc1394f6",
+    "news:76dd610f6b6ad874",
+    "news:73d0fa1ed946edf6",
+    "news:f34e612ec1736f45",
+    "news:8a48f9735669453d",
+    "news:9197d8b2136e8852",
+    "news:2ef8be725942e9bf",
+    "news:b160e5046adf70e1",
+    "news:c61c77ef56a3fc1b",
+    "news:ea25e9edf7b2fcb8",
+    "news:40ec3f86e7487412",
+    "news:997ff01e0e97309a",
+    "news:7ae55687e91af1b2",
+    "news:93a24ed2f6885321",
+    "news:b8d3b0c98a5c0d30",
+    "news:b82ea27971896893",
+    "news:31dce4beebb2b479",
+    "news:997b867c2a8e00c5",
+    "news:773ac7dfa9787674",
+    "news:288eb6806d341178"
    ],
-   "last_success_at": "2026-12-10T07:07:16+00:00",
+   "last_success_at": "2026-12-11T14:59:57+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-10T07:07:16+00:00",
-   "first_error_at": "2026-12-11T00:07:09+00:00",
-   "last_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Ministerstvo+kultury%22+OR+%22ministr+kultury%22+OR+Klemp%C3%AD%C5%99+when:2d&hl=cs&gl=CZ&ceid=CZ:cs"
+   "last_new_item_at": "2026-12-11T14:59:57+00:00"
   }
  },
  "digest_queue": [
@@ -695,6 +695,99 @@
   },
   {
    "text": "Babišisté vyhazují z práce za názory. Starého prás... - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMioAFBVV95cUxOSXAtajl2Sk5xek1rRkNqVjAxUkpoTzZYOWhuQ1J3TGxWYmU0WklicnZJQzdQTHpDNUZ2UHFvSlR1UHdyaXBVT0hzWUM4OXNseU1ackRVdU0ycFQyZ1liR3IybXgzZ3gwTE0xd1BPZ01XMEdoV3hxUXpGSkxIZWd4cFU2cy1MdUktU1FadWhwVkFPRzdWR0pEUVo0OWVCd3da?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury navýšilo podporu živého umění o více než 4,6 milionu korun....\n(Instagram)\nhttps://www.instagram.com/p/DgzU0iDo94Y/"
+  },
+  {
+   "text": "Klempíř vyzval k účasti v dotační výzvě - Novinky\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijwFBVV95cUxQbTVWcUQ3OVJwa3pNbjM3bUE0bGFvZ2NERVlrc3R0RkRsVENuOTFvVVBSZXpCaWtsRVNJZ0ViemIwWVp0ZExuMFVQY1d4WXl1ZjRNT2M5VjBoYUZTYU1fS3JDLUJTZ1M0TVdTSUNyZEc4UVJlM21iRnlTbTk1NkpzS1cwZ2NmMFBPUlNGNWxuUQ?oc=5"
+  },
+  {
+   "text": "Mohl Klempíř vyhodit Stehlíka za názor? Střetávají se principy, míní právníci - Seznam Zprávy\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi1AFBVV95cUxQZVEwaEUzYjFhRUpyYzhWRDdadzh6ZmFEWVd0VjNESGVDYm0xVlhGVzhkYzJzWV9TcHpQcGFCN0gyN1VWdlJaN1cwVWdoMjI3U1BWY3FHcWx0eW1PWmV5QkpxLTJOeG9EMzhzV01mOTF4d0k3QjVUV0ZyTlJTZjcwQ0J0ZUx0VGxLbnhCaUstaV9iTVprUmxMQ0pDeGkwOG1ZdzQzOTI3SkN5MVMxSnU1ZW44ZTFQWmM5UC03VHlmM1NFZF9EOUc1WnE0cTZYRk04WlhQYw?oc=5"
+  },
+  {
+   "text": "Ministr Klempíř vede džihád. Ale jeho minulost mu bude komplikovat život - Echo24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ0NFaFNtN3VBTTFSSlRXQnZYTVc3RDBISk5KbmluZ2Jqd2REMFBoVTdJaGNzc2JldmdMdW5pMGhpaVZPOTdwR0FJNGNDYjV2RlR4ZjJZOTlxR19UbFd1ZkRycmNpRmQ4dzAzWmhoZFBud01QSmlZZmpJbjVpWFZNN3RQMzVCMkJ2aEFJMnVRRHdwYjdva1g3a1YweUdYbXNGTmVoRDN1VmJYNGdpTTVMb2VFaVZRTHhCeHBydDdlTTU?oc=5"
+  },
+  {
+   "text": "‚Na hraně zneužití úřadu.‘ Komentátor tepe Klempíře, Stehlíkův výrok prý ale standardní nebyl - iROZHLAS\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwgFBVV95cUxObk1KcEs2VlRZTW5KbVNzVEREZWRCMm9DYWJLQ2ptWkc0eEJzajUyUVhGc010TGR0N0M4ZU5ncWo1WGtyTFdUMFZGTjhpajV5allmRTZvU3NtUlNveThnQUF1MkNyNGUzcHdpWktRSFBxV2ZsY1pJNWdYd3FseVdHb0JTS1ZCZm0yMnE2Q1oyN1ptUTNWZDN2ZzJqeElFVUJaanVOcldaMlpyUVNUd1dCbnc3Mm9aeUVoZHBiV0pPNlpxUQ?oc=5"
+  },
+  {
+   "text": "Papajanovský: Klempíř předvádí absolutní chaos a nekompetenci. Rajchl by vyměnil dva ministry - Stream.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ0JkMEtaUW80dkVRRDhHMzU0dF9xd283dUVXNkowLXpVRDM4YlhnQzBETmNEbHY0Zndha2g4U1ZTVHZNMFlDZS0zeUUzNUhVVEV1c3RUQzZsWnpyRDVLLWphdE1Ma2hTcmtQanNtV0luWHBVRWhiNjRKLUt3aXFaR3lQWFJlR2tIRUhVc2t4YVZOMEtKQWhpZlJ4ay1NV1lSMzVmNE0xN0JMaGZXY19fZVIxamNQSUh3RksxTmlEVFNjNXd5d3FqcDFjN1llblJxMnc0?oc=5"
+  },
+  {
+   "text": "Tečka: Co by měl udělat Klempíř se Stehlíkem. A jak by měl Babiš reagovat na novináře - Aktuálně.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3wFBVV95cUxOUzF4bnoydTJuX05seU81MnJBaEJ2Q19JczZNWjRBMDRfbVBnU1B5N0VrUkliTVU3NDJVRlkyci1mM3dhWkFwdGNVNE53djQyWElmUUhPNVpNQVBkaUJNNGtSdk1PY2sySHBhSTdkcU1tVDViMDFrZXEyZ1phWUw4bEcxZmFTSGtvaTNrM2JidG9Pa1RjbXVHc1MzTEhpY2pPd1hRSHZ1b2ttUVNyVVFvdUd3Ui1oWnZIajA0N3FBOWVmeldhb3QzOXJkT3hZZlhvY0dhNHl1bWI5M0JUMEgw?oc=5"
+  },
+  {
+   "text": "Seifert nastoupí do čela Národní galerie Praha v únoru, oznámil Klempíř - ČT24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitgFBVV95cUxPclZPQUoxcW41NkZ2cVVGZHBiWUNkZUlaUFpJMVlNOWVoQWVwdW4td3FkN09nNUVxSzF1OC12TUVOVXpHanpxQkhIUVhNMFFFWUVBVVBURktrR3FxUVJHdkQwSzk5c3RpNGpMWENlLUpCYmI4S2hVbTB1dzU0c0NGQ3dWLXhJa3ZKekYwRzRoemotU3JTR2hCV3BfWU1lWWxEYk50V3hEYUxucE1jX3dMc0pWemhyQQ?oc=5"
+  },
+  {
+   "text": "Glosa: Klempíř se už kromě novinářů bojí i poslanců ANO. Drsně to schytal! - Super.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxQZFRrVFNvOTdERkRFNExucVBhTkpXdXZ3SGt5aEI0U2JmdmFhLWVrNHRCZHNWeTdJV1lfdjJxRDBUSXExX0pVQmFWbXVZLURPSWV0VzRvTzQzQ1JhbHRlUFJaZ2ttWE9MT2luZFV5VEdUTnktWndMa0xnYnY1QVhHZ19Jd3lxUzRzVFRlWHl4Q0NOS0xSdE9YU1laUXVVYWgxenpwNmJzU1J3SkFsQWJ5OFowV0JqblU?oc=5"
+  },
+  {
+   "text": "Kvůli vyhazovu Stehlíka i obraně. V Praze se odpoledne protestuje proti ministrům - Rádio Impuls\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMingFBVV95cUxOdzBsb0VvLXpud3R5TEhpX1lreTgxTUxoaGctaURfbmxqVmtlUnBhbFlTQjg5eFdxQVY0Uy04TTIwcFdvRklES0pDZi1aam96dl9LMWJtMHliaUZ3emttbkx6WGk5OXUtU1NwRTREZDFuS2ppT3VKTS1abkZzX0dLeGZZTzkwd3FEVTdpVG1NODcxYTVUSldsXzRQRVRPQQ?oc=5"
+  },
+  {
+   "text": "Klempíř se vyhnul otázkám poslanců. Kolovratník ml... - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMihAFBVV95cUxOWUE5WXJLWTFNWTA1SXJWVkwyMEZYTjJRUHFrMXhudDhrdUIyTXVrMGIxYVdrRmFLUVdwYmtudnJnU0F5bVhjMThoYU9IQUxKSXhIYU1QVTVFMlRLOWNnNHNZXzJ3VXdVbW9CWGNuWDY4ZElhdkFZaWNORDVrTDlsMGVZbGg?oc=5"
+  },
+  {
+   "text": "TMBK: Česko má filmového Oscara. Získal ho Klempíř - Seznam Zprávy\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimwFBVV95cUxNYUNULW5HOURJZTd2UFBOMnBGb0k5enJkUXd6dXZHS1NnOGNEUFlKU0FIenVER3QxaHJHX2JZdmN3dXZwc0NDcTRSOWlZOXFjcWNEVlBWeDgyZnJDUlZNeGczNEFlMmFoX04zVlNwRy1la0VvR0R1bWllMm9fbTlQXzFtVWZzNVZFYmNtdEExbHpfS2VmMzlKOUxlYw?oc=5"
+  },
+  {
+   "text": "Klempíř očekává, že se víc o změně mediální legislativy dozví příští týden - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiVEFVX3lxTE4zbFlvWmRzdHRPQmxab2VEeXk5MjdfY2dydGdhSVY0Vk5iQ3RtMVltVmlDX0ktOExWczd6cy1fMGZqZmxfbk1xWnhIUnB4X2JUZ09nTw?oc=5"
+  },
+  {
+   "text": "Motoristé na brzký odstřel? Podpora klesá, Turka už zastiňuje i Klempíř a Červený - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipAFBVV95cUxNdjlhQVRFVVlkMFhvenBKemVPRnlIeTl3TWljdFA0dDVpQkNZcTh1akJXTllkUFNHVzdoaXRjT2huX251Nm5ESExvWFhTRUZIQVhKSnRWVFNrSi1xWGktUXVxb0xzeXRRemR6bTNEZjBZWnQ4X01xMklBbUpubGlfeFR1X1NmbmdTSEZwWXQ0cjAtM3BGdlM0YVRlUF91U0pEaFg5eA?oc=5"
+  },
+  {
+   "text": "Přetékající Klempíř, ministři na koberečku a blbá nálada v koalici - RESPEKT\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqgFBVV95cUxPWDF5bHV5N3o4bnZBMWt5WmF3d0FEY0IyaGluaGRVczlPNC1Lb1ltV1VzRWs3NDBQRFl6eEhVeGlKUzhFOGpTazVOR29QOXpvQzd2SUNIQV9zaF9XTTJkZGI3eExKQlpZa3dyRVRmVHdvTXRFRFRkcnZSYUNwN01IZjhWZDZpeF9yMjVYMEl5MnZ3V1N6OWstV1V2bktVN054UFFROHY1U2RnQQ?oc=5"
+  },
+  {
+   "text": "Záhada Klempířovy kontroly. Rozporuje proplácení peněz, pořadatelé akcí nechápou - Aktuálně.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4wFBVV95cUxQa3ZOTFA1Wl8tSkFIT1p4bGhpN21paV9nV09yY3hwdXAzNlNuZ1FuLUh0aExNZnJlNmNqVl9STm11MmEzdDllZnZxbFFnR3V6RnUtdFdHSk5JWXpWWGQ5cVlqSGFkanJnSmpaZ2NXWGoydzhkTWM2eGM3bjlNNzlTVFJtU2FBMTJqekF6Y2FOTmc1V3dlLURJWlJMYnBTU0NSaDNOaDRqZENnSWY0NHZfU1pVcXJWZXZqejdOb3JmOU5COEVpTEFubVVYdXZLSm1WeUpSUnZnTkVTOXdKSDBfUnVqVQ?oc=5"
+  },
+  {
+   "text": "Diskuze: Klempíř se vyhnul otázkám poslanců. Kolovratník mluví o pohrdání, Talíř o výsměchu veřejnosti - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi8wFBVV95cUxOWFUxRjZ3ZkJaYUQtTExhYmRZZUpRbDBIMjBJLTVWZFlMajFxbUlyYU1lOS1WYkRzbTVVbklvUVFaQ1I2ZVlyWjVtOWVsLU5ReU1FdzZJVU1HNVhKYzZqNFRxLW9jbXotNk1ra19pYTlUZ2RGaGJCVGpIWVdmWV9iM01icnIzNVZYeGZOS1BVbFMtVUJvZExXVURjWmRabFJBckFRcGVRR2hjTHctRnB3Z2VObG9xdGFNUDRmVEdyVjRwXzFHWHQ3aXltVWVrLUU1Yzl1MFRram45WWxUYVZyUjg3anBfamhhdEctWWs3REdLWk0?oc=5"
+  },
+  {
+   "text": "SATIRA: Agenti StB nebyli spolupracovníky komunistického režimu, ale jeho největšími oběťmi - Médium.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizAFBVV95cUxQcDNpWDVWLWFBWTl1TFpOU2x6U1JBa05mNnRDTll3c1pEMzE2bFBIMlNfYnJzNWVlcGtMRVdKQmE3ckZ1Y0lUYVRqd2x6ZkJOempxY2tOMFVUZE5DUHdnMGZKckxiSHpudm1kWHFhWG1oZk5sWkc0bkw0ekJiSkNNZTVuQlRvLVRlNEMxVUpxcFFxZElNSENwUmJEbkplaTlvNnBFODZadnZDNVIzSHRvQXJjaFpuU3lsNzQydzIxd1k5RWl4NkE2bTgzVkI?oc=5"
+  },
+  {
+   "text": "Diskuze: Nezajímá vás kultura, děláte jen show, vmetl Klempíř Talířovi. Střetli se kvůli mediálnímu výboru - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwwFBVV95cUxObHRkOU5OZDh3cnVmMWd0aG1CU19JODM4dUE3ZFk2RGtNMzhKbDk4YTVIQ1dyMGNhRjZLbDY3OGNNTGhjOExtQzYxcVdXZ01pOTNfVXBaempOd2llSXJKeWZoZzlfUWhONlpUVWQzTlpsVFNBQlAxMlk2bkJ2Q3hId0VsMHZDNW50OS1uc29oOEhpTWNDczQwTUR6QXlIVkdhR0VyQURpLXFCYTBaUVVjZ3lkQlk5dDNHLXM2eVEyRWtQNVU?oc=5"
+  },
+  {
+   "text": "Kolovratník z ANO se pustil do Klempíře: Ministr by neměl pohrdat Sněmovnou - Novinky\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMivAFBVV95cUxPcFl6WXJ2SW1tSDhlcUlHSGJ1VmJZTzU4OHRnRE1fdnFJM0JLQmVoNVlha25Kb0loWnFWeXZMX1lOZm9VbzFmcGFvSUdqSURBQXc1S3hHTzJ0cGVGR0d5VkZZMDhrSU1LT3FwNWRVQUotbDRJTHNXdjNrSmVhSUFZblo2LXN1SFFRMXFmWW50UkM2TGpfTi1KSEVNUTZ2ZEVFUnpxUDJyY2ROMXU3NXJFQlJ6LWpRZVFlRlctTw?oc=5"
+  },
+  {
+   "text": "Poslanec ANO tepe Klempíře za neúčast na jednání. Snaží se, hájí ministra Sedláčková - iDNES.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixwFBVV95cUxNOHpQdVhJM21jamd1RzFvVi1CNncySy1sS09OQUJwVzVoOGYxS2VELUt3dTliVTJVWWJSaUFqTDB1Sk5OeEYzbng2d2NHY0kxUTZvZko5ZUE0bTIwMTVQTUw1NVV5VEc2VjU4VW40VXFPX1ZKWmMwZDdrWTZQMGtadXZ5VGk3OUpiRW5mOURJT21GTFZqYVQ1cDZucEI4M1l2ak03djRrNHpyYXgxTXR3UTd6VVZyMXJjakE4Q0ozeUVqUFc3WEpJ?oc=5"
+  },
+  {
+   "text": "„Forma a způsob mi přestávají vyhovovat.“ Babišův poslanec se opřel do Klempíře - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiowFBVV95cUxOOHMtU2ptclNFRHVlUm1SamtPdFQ5ZVNiZVNKR2lHc2lKdkRzRDRiZnNoUlJDcjRxZ05MWEoyVGtUNzVBSlptTU1DR2dYZVFtLTZhYXg1Z0Z5V3ZDMUVrM19PRFNkVWhjWjZHcXpYZWVKRUtlVk4zVzN0cWI5LW4xaWZHR0RRV2pQTUpzTF9IWG05SWR1cGNmWDZ4emtIVlVFUS1V?oc=5"
+  },
+  {
+   "text": "Nezajímá vás kultura, děláte jen show, vmetl Klemp... - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuAFBVV95cUxQOEpYY3VESjFENl9JT050al9vcTNOcnhLTWRRUlRSdVVEUFZMZ0lLUW9fRlRuVDh5cGJpcDJ5enBUeFdmUWg0NG5pSTRIOHZ5eDc0Wl9NYUpwaDhlcjJ4WHUyTlVobUpOWnduSmZTV3NaXzNnRGgxNGx3YWJrMzdwZnlIcTRHekVZcGhGMHRwZ2xjR3Y3Z0U2Y0E2UEdlSGNlNERQeFozaHUtQzVVZklaQmw3SHFZcFYy?oc=5"
+  },
+  {
+   "text": "Jak dlouho ještě budeš, ó Klempíři - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMibEFVX3lxTE55WERnblRsejZFLXRyOFVxUEtXbUxBcW1SMzQ4cFdfUWh1Vmg5eE1jb3FlQVRYdVB2SERjdWhlUlViVW40cjF5ZE10NV9ZZDJRMUNjdi1QU1hfV29QZVA5WkN2cGc2c2FReGdEdg?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury, sportu a cestovního ruchu provincie Khanh Hoa shrnuje svou práci v roce 2026 a nastiňuje své úkoly pro rok 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMivwFBVV95cUxOX3FnNWNNbmNLMHRuRGdIenBPWmNKLTh0MTVGeXE0RnZoYkxDemllbHZCcXdHV25qRkJTMHlsWlFnYVpYNklCbnY2NHZlazczLVlINlBGNlpRRmVZUndOTkpvMklqYTR1eWx0djFTU29xVUFMaUN6alAyZTFnTHdGZlJ5MlRZc2JJa081WWxfVjRUZUloTjZGRHlxNjVEMW56MDgweklITXNxZHRZa2VfMDRGQzE3SDhuc2xnbTlEOA?oc=5"
+  },
+  {
+   "text": "Diskuse: Nejsem žádná smrtka s kosou, čistky nedělám, řekl ministr Oto Klempíř - Deník.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuAFBVV95cUxPVmUxcFNFVVBMWE5qTlQ0N0ttcDJZc1A3NUFobTM3elctWEpELXVmVmtjOUlGR0xpcGd5bkdteWdoS0pEaVUtaVpFMTFmN0JTbUlfRFByUjdJZFB4MldtMU5JbkprVG9yREFhejJ1czZrS0pSbC1RdG43ZnZnWEdIcFRKMnJEZ0gxUGR0NG5fczVaZTg1dmtxNjU1enJlSzJ1QUF5a1RQd3pEV3QzX2kyaHlJX2oxWE10?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury, sportu a cestovního ruchu a TikTok podporují spolupráci s cílem podpořit cestovní ruch a rozvíjet kulturní průmysl. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirwFBVV95cUxNelFjbHFpd0lkV3ZKUXA5M01rVUhNcVozLUwxYUJuVG1OTURlU2wzWFZGZko3SzVXS3hzeXBSNzgwekRDRHd6YURBTmlMQWlVcW9oVmtLYUxfcUNPOHBDSzNCbTQzNjdEdW1zZ09jZ3lwS0lRcHNsUWhSWGp4UEoyVzI3a1R2RUdMTWNFRllJdTJIS29pMkhZUDcwMUpfUWRJSm1Ba011enlEYWx2Y2ZF?oc=5"
+  },
+  {
+   "text": "Galerie | Klempíř se za hrobníka českého filmu nepovažuje. Nikdo se mu prý nemůže divit - Globe24.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMisgFBVV95cUxQaFprU054SW5VcTJBcktFOEZ2OVE5TTRIZENXMVNNRXZ4TmotQWppYWs1X0hJNWdGNlFOOGpLdmszLV9WNXVlRV91VDJUTzAybjFULWxpRktHUFlCb0lpTnp2bFdjSEw1RmtyUG9jMmFMQi1VU0NqcWhzb0tHcVRLRl9hanJOZFhnZnVIZTBrREdTdUg3b2xaZ24tZTFSdkhQeTJBLWY4bi1Lc3JwQUJMWFRR?oc=5"
+  },
+  {
+   "text": "„Ještě si mě užijete, nebojte.“ Klempíř odpálkoval Talíře - ParlamentniListy.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqwFBVV95cUxQTVdwTlJGdnRaeHljWHRmTUhENnRVUTRPWXFraGpPTE5Dcko1dFFQSXhCMnNYcjUwYWNDMjRPQmxaT0lkaEUwOUlTYTNUNUFZVG42bC1hb05uOFRwZERfQkRwdWV1X2RtaWNiSUtLcVhGOVk5cGNMcDYtT2V1d0hfNmJaX29MbHl5Vmh2SnJnQ1g1cHNkWHB6Z1dKaVNYR0V6S3dCeVpPQktVSXM?oc=5"
+  },
+  {
+   "text": "Zaorálkova bomba: Vydíral Rakušan ČT? - ParlamentniListy.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikgFBVV95cUxNMU1ETkp3T2t3OHJsS2ZUX2l2Y3k0Qm5lMDZYM0VYSTI4SHRaSzlyR0o5NHdnZi00ZnlmQnBDYXowdkV3dVkyTUJ5T3lnUllyeEVjbW5tMlVQdGxabXJNaDkyR1hvMkN5NklMMFZXZk1renlhaC16eDJZaHhZMHpqbVBGQ2VwX0wwbEtqSUpsZ0tqZw?oc=5"
+  },
+  {
+   "text": "Klempíř svérázně odrazil kritiku ohledně filmových pobídek - newsbox.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijwFBVV95cUxQMWVHSVhxVmQ2VXdjaGszV2phYTR0UXBKWHMwU0ZxVnhKVjkyeUhIVjN1NWlvbGoyT29US0dNS19wTXlwNExfcGhaY1ZORXQzdTFpQUk1OFZDYWNBTVhnNW90OHl5ck13dU1VakxCWE1HYzlmLTdYSTNvNXBuTWN4YlhZb2hBYUZyVWRkY0ROcw?oc=5"
   }
  ],
  "last_digest_date": "2026-12-09"
