@@ -41,7 +41,7 @@
     "website:9bd171f16312df44",
     "website:7c24f6ce374ace21"
    ],
-   "last_success_at": "2026-12-10T07:07:16+00:00",
+   "last_success_at": "2026-12-11T00:07:09+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T13:32:25+00:00"
   },
@@ -151,7 +151,7 @@
     "instagram:4116c72d1eb6a14c",
     "instagram:ff1ffcb3e8cdd632"
    ],
-   "last_success_at": "2026-12-10T07:07:16+00:00",
+   "last_success_at": "2026-12-11T00:07:09+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-10T07:07:16+00:00"
   },
@@ -159,7 +159,7 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-10T07:07:16+00:00",
+   "last_success_at": "2026-12-11T00:07:09+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
@@ -669,7 +669,9 @@
    ],
    "last_success_at": "2026-12-10T07:07:16+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-10T07:07:16+00:00"
+   "last_new_item_at": "2026-12-10T07:07:16+00:00",
+   "first_error_at": "2026-12-11T00:07:09+00:00",
+   "last_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Ministerstvo+kultury%22+OR+%22ministr+kultury%22+OR+Klemp%C3%AD%C5%99+when:2d&hl=cs&gl=CZ&ceid=CZ:cs"
   }
  },
  "digest_queue": [
