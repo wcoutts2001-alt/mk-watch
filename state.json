@@ -41,7 +41,7 @@
     "website:9bd171f16312df44",
     "website:7c24f6ce374ace21"
    ],
-   "last_success_at": "2026-12-12T07:34:50+00:00",
+   "last_success_at": "2026-12-12T23:22:23+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T13:32:25+00:00"
   },
@@ -153,7 +153,7 @@
     "instagram:5f1f15d002abb161",
     "instagram:9dc0e9bdd03c8b84"
    ],
-   "last_success_at": "2026-12-12T07:34:50+00:00",
+   "last_success_at": "2026-12-12T23:22:23+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-11T14:59:57+00:00"
   },
@@ -161,29 +161,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-12T07:34:50+00:00",
+   "last_success_at": "2026-12-12T23:22:23+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:477a1834a2af85aa",
-    "news:009f00a457636979",
-    "news:794faa322d582cca",
-    "news:7156cfc4a3d77748",
-    "news:aa82c4ac6838dcec",
-    "news:5df7a5424f51b668",
-    "news:5d3296d07a27b526",
-    "news:be260b6ea1e85393",
-    "news:b80d188d544d004f",
-    "news:77d3f23778db094a",
-    "news:0efb466cc3da2fa4",
-    "news:8036270be7f76025",
-    "news:fd59f439a38ee53c",
-    "news:91bd67f504708240",
-    "news:db1f758b0e7e1466",
-    "news:d2bff27b17244e7c",
     "news:4f16122dda781c83",
     "news:f19517dd5c6c64e9",
     "news:354daebed48da660",
@@ -667,11 +651,27 @@
     "news:6f058e912580ce3b",
     "news:7faeb64b05eb61c0",
     "news:d08057b9f3f1c2b1",
-    "news:7825b9910a048cb9"
+    "news:7825b9910a048cb9",
+    "news:7b6ad8638b756390",
+    "news:19b0a32ab4bf6bce",
+    "news:49f1d40a63544e44",
+    "news:6ad60f9aa729f605",
+    "news:9610aaacf441c06f",
+    "news:fa247e53a6e2dee7",
+    "news:fe71e8b88debad52",
+    "news:69837211bde3738a",
+    "news:752c3682b996d4de",
+    "news:0bf3576dd9382e6c",
+    "news:a09764bac49f69ab",
+    "news:12e77db4598e24df",
+    "news:8c64ff6de9fcc193",
+    "news:570b83912d8d87eb",
+    "news:41369fb4fd22065b",
+    "news:0632b7889c23fc57"
    ],
-   "last_success_at": "2026-12-12T07:34:50+00:00",
+   "last_success_at": "2026-12-12T23:22:23+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-12T07:34:50+00:00"
+   "last_new_item_at": "2026-12-12T23:22:23+00:00"
   }
  },
  "digest_queue": [
@@ -824,6 +824,51 @@
   },
   {
    "text": "Diskuse: Nejsem žádná smrtka s kosou, čistky nedělám, řekl ministr Oto Klempíř - Deník.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWJsbEhXUFZqbXFHRFI3NG9rT1JNbEgzRjB5X3I0S0lhanU5SHZDd0ZhaVo5dnFpa1hKaXpwY3ZXNTN3OG11NUY0ZXFZa0swdjhvQ3FvVDVUVzRSVWZuRU9wa3dfRkwtb3BNYWVaaG83WlFSRjVKa1ZicUh1S05qUmZrUmNneWRwd19hejVLV2tVVVBmVE5pSWxkOTZLakRxTXBjVTlVTU9VWVk0c2JONGVYZG5aTkpO?oc=5"
+  },
+  {
+   "text": "Dnes bývalý udavač StB Oto Klempíř umlčuje historika. Kdo bude příště na řadě? - Médium.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixAFBVV95cUxQTUFPWF9pb2xTXzNoRFREbG5fNlZmMkJhcTBWbDRsSGpsd0VxQ2ZTcndoNVJsNDBVdGVUZzZVRDY4OUhPNlFINXRGMEZVNFNrVWh3NW4tcUdfQUFWeHNUdmhPSE1VbkZNTmR4VmNPMFk1ZkxZbnR5Z0tyUUdsZXFwNS1GR1JmY0JGTEJtek9Ea2xzMnNoc1ljTkstNjg3a1dTdmVxR1lfTUpzTGxoMDhVaVNoWTJrdTRaLV8yWUNyRmR6dldK?oc=5"
+  },
+  {
+   "text": "Diskuze: Klempíř se vyhnul otázkám poslanců. Kolovratník mluví o pohrdání, Talíř o výsměchu veřejnosti - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijwFBVV95cUxQejdQS3o3SDBBelhpYU01anNaMDVtVWNUVGZ2WlJJMFR5YThoMG81SHpzS1JpWng3VmY2NkZQQnl1LUdaa0hQODVNQ0xqdEJmTi03dTlMNHlCbGNWM1RFOTB0SnZUSS1tcHMzZ1pleW0tblZEUlhGT256VktPd3FJSHEtckFCUUpDNmdvS3Vacw?oc=5"
+  },
+  {
+   "text": "„Oto, zabal to!“ Stovky lidí burcují proti „ministrovi nekultury“ - Seznam Zprávy\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiugFBVV95cUxObzEwMjdLYVRrdjljbzdKdWRfWUdUMjRJSmlaZmxrSXZnOXhSeG9LTUNUdHJLU09ZUTJyMEV6ZG45eUIyZFEteXlYTXJlOF9NYkFPS093ME90cFg0RGthaWZEN1FGQ2wxNmkzSDNlNEE2OFk4UDZHTXg4MGFLaFh2OGtwc0tqaThnTk9sVFUzb3dfakwxcU0zSkV5bHdwbC1KbE5EY29ON0xidTd2NHBEMkMxOXl5eWt3NWc?oc=5"
+  },
+  {
+   "text": "„Oto, zabal to“. Před ministerstvem kultury se demonstrovalo - Novinky\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiogFBVV95cUxONUVtRzhTYmpmWDZTYVdoMWZuQ1FrM1hOeFpoc21qaS1nUFV4T2lxUTJ3aHQtVWdTMHhoeFNqTDlFUHVZVERDUGl2Wnd0REUxQWh2ZHh2dzEybWNDZ2JubTRyTDhidEtoZTkycDhLZF94UDM0bEE1dHNWdjZfS2dtODE5S3B2YmlQSE45R01hSHFoaXBkTlRSdlYzb28tamN1Y0E?oc=5"
+  },
+  {
+   "text": "Dva známí herci proti Klempířovi. „Jste zbytečný, jste nic,“ vzkázal mu jeden z nich - Aktuálně.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4wFBVV95cUxNZHhpWGxaMXN4eEt6Vm52Q3hGcWt0OE1RblpuOE0xZjJOZGt6STNrLVhqNFlVVzQtTHg3X09HOG00THA1NUoxQ3Fza2tXZGhndkMzdzYxenZ1NmdfTk55aGpIbS1uRXc0LWxmMFhRaTE2ZWdCd2NjWmJGelpLcVdReVJtN0FNdUtNb25qbFFQR3IzTWtNeHpOMUUteV9XUFR3ajI5OWpfeHoybXVNM2l3ejN5ZEw3RFduWFNUN3dVZEFQSUF1MXBOZmVjX2pubkNQWl8tU3BtbzZDSE5JRGhKUWFUMA?oc=5"
+  },
+  {
+   "text": "Před ministerstvem demonstrovaly stovky lidí proti SPD a Zůnovi - České noviny\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiU0FVX3lxTE1Xb2xya0JPR2d1Z05uejRzbWkxMVJCajZPUUkweWFyN0VyRUlnQWM3dDhJNUlsWk9yaU9jR0pwa3dOZkduR1dUXzBMdjljdU1wdWpF?oc=5"
+  },
+  {
+   "text": "Stovky lidí protestují před ministerstvem kultury, chtějí Klempířův odchod - České noviny\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitgFBVV95cUxQdDVSNDV2WGpNdzVJSEhoaG5MZExzQ3d2azhnVWU0alh0NTdpYWtVUGVUQVV3dWt6ZHhVUUhlVkQwSFhpNF9NN0s5aTViVjl6MjJBanhzX2F1VUFxdzY2NUE4Qnk3T3NwR3kwRmNiNUNoWnNSS0c3VEVtQ1U0dmw5cWFSdFdlTVh5TXNTZERNYVAxRm52b0JBdUU4U3FGV2x3UkZlTzdjNjI4Sy1VbUpxSWxZSkhhUQ?oc=5"
+  },
+  {
+   "text": "„Vy jste ve své funkci nekonečně zbytečný.“ Známý herec nenechal na ministru Klempířovi nit suchou - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiugFBVV95cUxNNjEyVkJ2Q1N3cFQ3TXh0T1ZYME0yV0lnVlQxcGwzaWJDemJ6aHptVGZoaFFWUWFUdWhPSzFyZmZVX1lxMUhYNGQxaWo3WHJTVzRydXFLSlA0Z3lOUW9QZnYwRUszdkhGSy1YMHNZamlkeEVZdWpzVmhNdHl5ZEZxSVowVHd6d2hJbzFqRkFJQ0lQbWhjYnltWGlVSnNvQ2IyNEVJc2lHcFVwZ29iYlFMcklVRVMtZTFIdVE?oc=5"
+  },
+  {
+   "text": "Tečka: Co by měl udělat Klempíř se Stehlíkem. A jak by měl Babiš reagovat na novináře - Seznam\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwwFBVV95cUxOUWZ1TTRUSU1PRmRvRXRETUEybDVZR3lWbFJoVUNkVXJkWnUyUjVoQXMyWXJXeE11UjBFOWF5YVZHY3NlY1VtX0dNOHJDaG9KbzRiSXE4M3VfRElYSkxmZl9VRUd2QXc5ZDNIcE1KQTVqNktXQ2VBNWJwWkZzd01KV2pweWFYeDI5aWVDQ3hUdGZwRVpHV3R6MDJfcFlKTU1oRU1zMmJSOVFPUlEwWGlxaGJqNVNGaGJUamRISHJwU2Z0VmM?oc=5"
+  },
+  {
+   "text": "„Na hraně zneužití úřadu.“ Komentátor tepe Klempíře, Stehlíkův výrok prý ale standardní nebyl - mujRozhlas\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwgFBVV95cUxPU1dPNFRYME02b1BIeGVSa0ZYSmFuazN6dk9CNXREUlp0d01UUmkwbVRuUFlXZVZKUWNkMnd3TlFjbFVMT0R5Q3ZscE9DZEJYcU9HaldMblBXSF8yaXhPRkV4TjlyV1JKUnBRR2ZSbC1Yd0xTWjJTREFiZGdlVmhMVkRXWWdoQzIwTU5FWU5ZNWxZbE5Sdzkwb0xwa1I0SUhpR3JCaFpEZEtZYXNCcmZFbXFxaE9ObzkwYWEyU3h5Mk8tUQ?oc=5"
+  },
+  {
+   "text": "Kraj ruší 27,5 milionu pro divadla a orchestry. Odbory varují před dopadem na mzdy - Metro.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi_gFBVV95cUxQRDFKZFQxQVdvd1h2NWw4Qy1CeFNWSWpqYXI5NC13N0tLaGNnVEhrWGhmd1NGMTM1MFhURUJGZjJrXzJURW5odnl3SUpwVjBTc0dOYjlTZ012N0dnbWRSV0E5cDh6Y3NiVkRmNTE4OHNKZG9PTi15amM2bXdZVURWdHJCbGlxTmRhT1Z2eF9HM1B3UzlmbW9vM3ptNWhFWFFHVVd1WUI1NUoxZEt6Z01KZUJpWHI2Q2twa2lNNGdtWlJPUlppUURaQzhfYnpkZXdCaWxaeVluUGhjTUU3ZGdka3ZGRV9Tb1pXSzJocGpkWHFiMjBVWWpfcTNGbXpGQQ?oc=5"
+  },
+  {
+   "text": "„Vždyť je to buran.“ Herci a umělci dorazili pod Klempířova okna - PrahaIN\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirgFBVV95cUxPNzBFdTdCMFlwVnNjblBIQi1fdVJMaXlwcTIyR210OEFzdm1SdnFzNGFxU0xsZ19qZ05sOWlKdVlrV0JvQlRZQ3U2cU02ZE5LUUU2aG9qOFhSeW5fSDVfcnlzdEV4VFJmT2xCVEZRY1dNaGh3SHJsSjVUQ2dSUk40aUMzQ0tSRmRlaGNsUzduU3YyWS1IVnlBS1hELVhmcmFrRkVMbFNEci1Lb2Q1YkE?oc=5"
+  },
+  {
+   "text": "Oznámení o programu spolupráce „Vietnam – Víc než jen zážitek“ - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijwFBVV95cUxQSGlSczdWX1h0Mi1OSzNpaVhVWHBUMmJZWlRBN1cyandkTU9lNG9EQmEyWUxTUXBDejNnMVdaRlpJZUNLMUVtS2pDa2FfNjdFelhCSWxJTDMzcnNpUlJ1ZmpBZkt4NUJ5c2pMTGFoM0pvR2JIaDR5WnJWV2xKZkkyMmN2TklyWWVVQkFLdXpmUQ?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury, sportu a cestovního ruchu restrukturalizuje administrativní postupy na digitální datové platformě. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilwFBVV95cUxPVWZZSWQ1S0pTNG96dUdJVGpkaTVWU1JJTTNrT3RFSG52ZDFWMjN5VzY0elY0RExlSUxiamZCN1lqQzNwcE5GWVgxTHdxUWhMWkE4dENvYmZ3eEczUTFhOUpXSmQ2NDNnN0pyTVFvWDZsR0J3UEpDaEVubWQ2WDFLM3FscjE0ZjRpZ0VjbmdickNVb0JFRkk4?oc=5"
+  },
+  {
+   "text": "Předkolo 2. ročníku žebříčku „Vynikající nekuřácký hotel“ 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipAFBVV95cUxQRGw5Yzh4VnlrX19tWGUwLVhtM1VrUmVTTE1tR0VncWxKUVc3cHNFLWlrQXdGbi10cmoydk9sbzlhZldHa3k5Mkt1OTFTWG9iT1VQT3c5VVlSUFJiODg2ZWxFU0g2Z0VzQzRsS1RQdm00bjAtdzVwaG5QR09OYThIVUFSZ3MxY2taSWo2bUNDMnZGdjE0NTRNRzc3WkF5a0tpS1BvOA?oc=5"
   }
  ],
  "last_digest_date": "2026-12-09"
