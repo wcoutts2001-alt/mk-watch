@@ -41,7 +41,7 @@
     "website:9bd171f16312df44",
     "website:7c24f6ce374ace21"
    ],
-   "last_success_at": "2026-12-11T14:59:57+00:00",
+   "last_success_at": "2026-12-12T07:34:50+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T13:32:25+00:00"
   },
@@ -153,7 +153,7 @@
     "instagram:5f1f15d002abb161",
     "instagram:9dc0e9bdd03c8b84"
    ],
-   "last_success_at": "2026-12-11T14:59:57+00:00",
+   "last_success_at": "2026-12-12T07:34:50+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-11T14:59:57+00:00"
   },
@@ -161,30 +161,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-11T14:59:57+00:00",
+   "last_success_at": "2026-12-12T07:34:50+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:fa99f47129b3613f",
-    "news:92511eceaca1a4da",
-    "news:8a7f38d03d002496",
-    "news:870987afc829893d",
-    "news:c0ef749901b42db2",
-    "news:61d534ea22db383f",
-    "news:f5b1dd947e95566d",
-    "news:21d2c84fc8080a1b",
-    "news:647dae9f71adc826",
-    "news:0264810d8e094f51",
-    "news:475d56aa6e66b9ce",
-    "news:3a26a27c2c63154e",
-    "news:f5aabd235c81ac38",
-    "news:e09d78d5fda5b6fe",
-    "news:1b952e81ee62e141",
-    "news:efdcf251421f50a9",
-    "news:4ccc1d8f0da5e226",
     "news:477a1834a2af85aa",
     "news:009f00a457636979",
     "news:794faa322d582cca",
@@ -667,11 +650,28 @@
     "news:31dce4beebb2b479",
     "news:997b867c2a8e00c5",
     "news:773ac7dfa9787674",
-    "news:288eb6806d341178"
+    "news:288eb6806d341178",
+    "news:ea1515e5094ee684",
+    "news:6582a7eaf2806f17",
+    "news:995f646f2e6709fd",
+    "news:5782807d2e1dd618",
+    "news:35cbf2f80239c8ce",
+    "news:45d81d58c689c950",
+    "news:0aa294c05264f2e5",
+    "news:309f36a25cb31618",
+    "news:84b0ec7bb9865531",
+    "news:58bbf8ba3969fa0d",
+    "news:043df0611e57dd22",
+    "news:b82b459a7600b34f",
+    "news:40a20c93d2f9898a",
+    "news:6f058e912580ce3b",
+    "news:7faeb64b05eb61c0",
+    "news:d08057b9f3f1c2b1",
+    "news:7825b9910a048cb9"
    ],
-   "last_success_at": "2026-12-11T14:59:57+00:00",
+   "last_success_at": "2026-12-12T07:34:50+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-11T14:59:57+00:00"
+   "last_new_item_at": "2026-12-12T07:34:50+00:00"
   }
  },
  "digest_queue": [
@@ -788,6 +788,42 @@
   },
   {
    "text": "Klempíř svérázně odrazil kritiku ohledně filmových pobídek - newsbox.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijwFBVV95cUxQMWVHSVhxVmQ2VXdjaGszV2phYTR0UXBKWHMwU0ZxVnhKVjkyeUhIVjN1NWlvbGoyT29US0dNS19wTXlwNExfcGhaY1ZORXQzdTFpQUk1OFZDYWNBTVhnNW90OHl5ck13dU1VakxCWE1HYzlmLTdYSTNvNXBuTWN4YlhZb2hBYUZyVWRkY0ROcw?oc=5"
+  },
+  {
+   "text": "Lidé protestovali před ministerstvy kultury a obrany - ČT24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuAFBVV95cUxPMGxzOVdhUGNkMU9kWHUxMTRYMFJ2NEdNRzJuSEMtYU5WMW1rM09NMWszMFZmMFZxdFU5NGprQU9IV3hvbHlDWmN2VDJwSHNJSy1iUWR5Z1hsTXBOck9rdlp5aTNJZ3pXajVDaDEySWltaUNJVWhhNnNXelFTNUg0bk5ZZ0hOdTdxUm1mU3FZZG1EMWZHTUVlTE5HQ2hKa1lCUF9YYVp5dHI2RS11Z1Nxd2dVSlUxM2th?oc=5"
+  },
+  {
+   "text": "Mohu si vybrat, s kým budu spolupracovat, reagoval Klempíř na „Minářův byznys“ - iDNES.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixAFBVV95cUxPUWdjc1hxdGQtTXRaTDlNYzNjeXVnVzVpMWxUUzVwRldtVTN0LTRpUGQtTE9kZDk4eHJFcmFaNHZqbXMxc2lka29ReFdCSjNEVWh0UFhaNDEwMHQ2a3ZudzZCTzRyLVVaR2VfTEcza1hraHdCUmY3NU1kWU55Y3p3dXdYVkdEX09XaGhTWWdrYjR0RHhSSlN2ZWJzNVlTUE9FdC1TaTVvMjIzanE2dlFaTlBJME45Nnp3czkxV3FUMGtGRkww?oc=5"
+  },
+  {
+   "text": "„Oto, zabal to.“ Pod okny ministra Klempíře demonstroval Minář se stovkami lidí, teď míří za Zůnou - Aktuálně.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiywFBVV95cUxOaVo1OWdLeHotYXFfUG9CUzRQa0ZPUkYwTFhTRFV5WnpHcDN3aWpFLUNOd0VvWGdOSDg1TG8wckF5RmZxYi1LdENidlk4eUJrcU0wby1tUE9KTURxOVhzUzdRT3lMTG9pZ1p4X2ROc3k4X1JFdnBaeGljZ1BBSkZWN1Q5Y0JUaVA3SHE5cTRveTNSWW1MVTNTSFpGcks3a2hYazJwdHFaVHc3Yjl2eDJLdjN6czBleGdvLTNCTVJJTFoxa3I5dzZwZkZMbw?oc=5"
+  },
+  {
+   "text": "Proti Klempířovi v Praze protestovaly stovky lidí. ‚Mají právo podpořit Minářův byznys,‘ reagoval ministr - iROZHLAS\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiyAFBVV95cUxNc0w5WEJsbkhQTzVJUVJOQmRFRzhXMXExcVBVenNRLUNuUGJoZHk5cHVjWmVVTFZHQUpDaUVuMEZweFhNZzZ3LTJMdk9XNm9pbTlDbzVLa1FMVS1mUEpmZk9nbWhZTHpWSDdILW9aeHltUTk3aGpGNHlPa3k0c0lMTnUxS1h3cWZIeVcxZzNQVzJsaUVTMlc4QkNpeGdmX0RNeVBsWkZSd3FxUnlqV0NTZTNEUVNHeTRCYXhOM19CY0NiS1N1akd3Rg?oc=5"
+  },
+  {
+   "text": "Stovky lidí demonstrovaly před ministerstvem kultury. Opoziční štvanice, plísnil Klempíř - CNN Prima NEWS\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitgFBVV95cUxPbzRfNnpySElOR19tVVg0Ny1KR1hFajhyVkQ4cHFTdUJQRnp6X3d2Q3d1a0V0Ukp5RUk3WHl1V2plejdTbGJ0ZWFVUmx0OHlrVzdqcmJiQUtSNXZtTExaamJvVXlxMkF3dUJ2bHN0MUdYWE5jZGNDRkU5NkREbV9veVo0WWp6N0tJbi1pcFNoRkJWQXlzM0RkUEQzX0IwRE1YUWk0cHJGTVJFX0JZNFhsNnp2X3FjUQ?oc=5"
+  },
+  {
+   "text": "„Oto, zabal to!“ Stovky lidí protestovaly za nezávislou kulturu - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZQ01SdDRia1BEbDd6YTREdjBKQXR0alh0NXY2MHZRc3l6eGx1TFd1Z21oOTZuMVNOYWR3Z1BqUFFrZkExcE1wUUNZNTNxeHpERkFNdWhhZGpJU0pC?oc=5"
+  },
+  {
+   "text": "Oto Klempíř se pustil do rekonstrukce ptačí budky. Babiš u toho přihlíží - Médium.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiugFBVV95cUxOQ0IxVC1FRzNFODRIMFJGWVFzaDB2Qm4xQXk5ZnhJTWxMODIyXzVibVh5QUYtSnFPaVJXN1dsYmZBMWprRjJfX0J4OWZCRzl3cXRRWXF2S0xkNXd2NHRWRzBLQVdrNmNMOHBPd0pMM0RUQktZQjJwYlhWNDItODlGa1B4ZzFrbVJyQXpJSkxDd1lfbnVBbzVqMktTQ0lPV0poRExXTElyYUxLbldaQjBpSXk5SUJmRkxhbnc?oc=5"
+  },
+  {
+   "text": "V Praze lidé protestují proti krokům ministra kultury Klempíře - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiXEFVX3lxTE05UmZnLWR4MURqNExRM1dldkk2UERDcW84UjYzUmowR05CUl9JTHFFSEZyaU53cHRNc1ZDc2dCRDhZbjRxMXZOSEdIbmROZ3lQQ0luQjV1MDRfcjBE?oc=5"
+  },
+  {
+   "text": "Diskuze: Motoristé na brzký odstřel? Podpora klesá, Turka už zastiňuje i Klempíř a Červený - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirwFBVV95cUxQVDFYSHE4VnV4aGNhQjhRRjRXV3VEdmtZNjEycEc1Q3hSa1ZpOTNxSnN6akpBUG41Sm5EVkxlekNXTEViQlRoaVAyRjRxUkpSX01mQ2pVc0tJMHpLZ1J4cGNmbGJQRGlYMDRhTi1ZR0xKWFV6WGt5eG9Vc2xHbUJ0YW5BU1AtX0N0dld1RE1rTjFnQzBzX25rQ05CTWtVbWxpUDEwYVhkVHo2bjFSR3Uw?oc=5"
+  },
+  {
+   "text": "„Oto, zabal to!“ Stovky lidí protestovaly před ministerstvem kultury proti Klempířovi - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi0AFBVV95cUxNZlA1RGwwaXRHb2h0c3BXcFhscEw5a0VaOS1Sa2E3ODZ2cjJkckVqUWtlclNqTm0yajY4Mml2LWxJbDdwZEp2c3k1eF9aMlVmZzZFb2RKUEhJbUpraTFoN2ZCZFMyZDdKTXV1VkNKZDdHREpfVzdtSlNqbkViMk1xZ3huTE1FUG1wUFBiZURXVUxzQWRqZC1OMGtzX2NvbkF5YXJUQjVYNUgwN1c2eE1QTUt5VHVWZzVPVmx2VW53ZVozRjlYbzBtR3NRcmJnZF9f?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury, sportu a cestovního ruchu podepsalo program spolupráce s Velitelstvím provinční pohraniční stráže... - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwgFBVV95cUxOTFV1OVdyXzFNMFl5bnlwQkp2UXZnVU5JVTc5X2EwXzIxbEJFVmsxUkYyRzVBd1dWVHlpTUdfNTR6ZUdHa0MtSFJyb3hiblZfRFlrdXFkZ1BIR1NDd1BGLUlESzdzRy1pLUw3UzlpSndWamJwSkpYV3ctUlBMOVF5NzN1NlNZbjM5LUVWRnZTaExETERMNjFMU3lTQUNna3Z4dVRkcXlMdmU1ZGdLV016ci1hcl9ZN0h2dDZmZ2g5bzdqUQ?oc=5"
+  },
+  {
+   "text": "Diskuse: Nejsem žádná smrtka s kosou, čistky nedělám, řekl ministr Oto Klempíř - Deník.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWJsbEhXUFZqbXFHRFI3NG9rT1JNbEgzRjB5X3I0S0lhanU5SHZDd0ZhaVo5dnFpa1hKaXpwY3ZXNTN3OG11NUY0ZXFZa0swdjhvQ3FvVDVUVzRSVWZuRU9wa3dfRkwtb3BNYWVaaG83WlFSRjVKa1ZicUh1S05qUmZrUmNneWRwd19hejVLV2tVVVBmVE5pSWxkOTZLakRxTXBjVTlVTU9VWVk0c2JONGVYZG5aTkpO?oc=5"
   }
  ],
  "last_digest_date": "2026-12-09"
