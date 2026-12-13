@@ -41,7 +41,7 @@
     "website:9bd171f16312df44",
     "website:7c24f6ce374ace21"
    ],
-   "last_success_at": "2026-12-12T23:22:23+00:00",
+   "last_success_at": "2026-12-13T10:08:15+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T13:32:25+00:00"
   },
@@ -153,7 +153,7 @@
     "instagram:5f1f15d002abb161",
     "instagram:9dc0e9bdd03c8b84"
    ],
-   "last_success_at": "2026-12-12T23:22:23+00:00",
+   "last_success_at": "2026-12-13T10:08:15+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-11T14:59:57+00:00"
   },
@@ -161,26 +161,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-12T23:22:23+00:00",
+   "last_success_at": "2026-12-13T10:08:15+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:4f16122dda781c83",
-    "news:f19517dd5c6c64e9",
-    "news:354daebed48da660",
-    "news:f4ad2a2034478154",
-    "news:e1dab135cf0d7b14",
-    "news:ebbcd3c65ab16b8c",
-    "news:6bc4d35f176a89ab",
-    "news:78325c67fb95a373",
-    "news:68cb649565aa7fd0",
-    "news:f3b8b2876b973476",
-    "news:0855c9fdceb0525a",
-    "news:693084116610a87c",
-    "news:a08da367d15d5f57",
     "news:b0837a185b550913",
     "news:38106a1c38aae96b",
     "news:f370cfc3a08a4b9c",
@@ -667,11 +654,24 @@
     "news:8c64ff6de9fcc193",
     "news:570b83912d8d87eb",
     "news:41369fb4fd22065b",
-    "news:0632b7889c23fc57"
+    "news:0632b7889c23fc57",
+    "news:c768314cf8227711",
+    "news:2f4e656fb5633828",
+    "news:35574a6a5a05ffc6",
+    "news:5cd948c56e089a9f",
+    "news:501f9c342ef4b59a",
+    "news:6e3f26fe721ecc6b",
+    "news:cf4c3831c953efbc",
+    "news:2cb941c376e94c8a",
+    "news:c8d33e5b2e08f327",
+    "news:e0abf11587c3efe6",
+    "news:497d8e97bedfebc7",
+    "news:25f513b287f08cc6",
+    "news:77cb7a4f5aa5789c"
    ],
-   "last_success_at": "2026-12-12T23:22:23+00:00",
+   "last_success_at": "2026-12-13T10:08:15+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-12T23:22:23+00:00"
+   "last_new_item_at": "2026-12-13T10:08:15+00:00"
   }
  },
  "digest_queue": [
@@ -869,6 +869,42 @@
   },
   {
    "text": "Předkolo 2. ročníku žebříčku „Vynikající nekuřácký hotel“ 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipAFBVV95cUxQRGw5Yzh4VnlrX19tWGUwLVhtM1VrUmVTTE1tR0VncWxKUVc3cHNFLWlrQXdGbi10cmoydk9sbzlhZldHa3k5Mkt1OTFTWG9iT1VQT3c5VVlSUFJiODg2ZWxFU0g2Z0VzQzRsS1RQdm00bjAtdzVwaG5QR09OYThIVUFSZ3MxY2taSWo2bUNDMnZGdjE0NTRNRzc3WkF5a0tpS1BvOA?oc=5"
+  },
+  {
+   "text": "Exkluzivní průzkum: Macinka a Klempíř na dně. Občané hodnotili ministry - Novinky\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitgFBVV95cUxNWm5RMGtMblJHR01nUF9QMkh3aUpoOENWSGpYR0RVZGc5U04zUkthWElpbXFTUDRXOUhlODBaV2JPbm9XZV9OaXc4WWgzNEphcTlTa1phM1U0ckE5OVVUT01LOHFZX0dKMlRTTmJhTmF5V0tMN2xiSU1JUnMwZ09JajFhS1l1aW5EOXpWX2Jza3BoU2F3dUNfSmNWOWRnSTNKUjl5bTk1OWNjZGp5Y0dPdzNvTlhaUQ?oc=5"
+  },
+  {
+   "text": "Dudziaková: Děsí mě, jak rychle Klempíř rozbíjí, co se tu dlouho stavělo - Seznam Zprávy\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizwFBVV95cUxPNC1VY1ZyeGtjQi16WE9Xa2pjLUszY3R6dnNSbGVuXzRQTTF6UnpJNExydTNNdTZTckVrZktEaDAxZVZuLVNMOVR3cWMwMUNzeFVyV0QtZ3dFcUgtV3MtNGFlOHVLbVBPcERZczA2SndUWEp0a0I2SzJoNGM5V3M5SFF5bC1qNDZGVTJJUGRGd3Y1a2lPczBZRkM0RDE1LTNURUtQQ2NNOTIxLTBmdGo2TEVmV2duNnN3NmJXRVpCX0ZGa2piUlJ6by1VbDFoa0E?oc=5"
+  },
+  {
+   "text": "Dudziaková: Děsí mě, jak rychle Klempíř rozbíjí, co se tu dlouho stavělo - Stream.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitgFBVV95cUxQVHRrWWVwOEI2TkhuamZfTXZycXhfUUN6Q0pQUUxwcGZ4bktBel9XcnVWemhpTjQ3ck90ZVJLZUVaSFd4T0VzVGJzYW1HQ0FjRlBnU1dFVmg5ZjlYUk9WbEh4MUczNDg3ajVoSVdwRWdnTzlnM0ZaWnVfZlVSUVJvZWlxcjM2T0VybGM5U1V5dlJmVDRlc1pFRkxlaXkwb2w2ak9iU0poRG9HcllyRnJmY3RDYkJXdw?oc=5"
+  },
+  {
+   "text": "KULIDAKIS: Naši mohou všechno, ti druzí nic. Česko ovládla nemoc dvojího metru - Lidovky.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxPeV90YjYyazF4VG5OUGk0WUR4WDY3V2JsaEkzTHdBeEQ1a3lmbGdCM0R4ZnVJWWc4OHJkZzM4ZGRlS1ZMTlB4a0ppcFdvM3UtMS1VWGpZZ25SWGFWb0FETkJMN1M0YnNGZ3N5Nk9xMEtfLVNvX1VxYUZqT1RROUU5elNWYVRURVJ6VW5Pb3JydHV4TzBSc0cwODQ2MnRob0xNUlhxNjhYZjZSenh6V2tYZDlGc0EzMHc?oc=5"
+  },
+  {
+   "text": "V Praze lidé protestovali proti krokům ministra kultury Klempíře - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiSEFVX3lxTFBWSnJuRWZ3czVmLXpNYkFzbnNnVkpJVFJNdFRNYjNXeTlobXN0dFV4WnA5cy1velRSY2xvOEdrZEVKQ3YtWDlWQg?oc=5"
+  },
+  {
+   "text": "Týden očima Petra Schwarze: Útoky, pohádky a jeden zmatený prezident - mujRozhlas\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqwFBVV95cUxNSi12emtNbmUxM284LV8taFFUUXo5YkhMZmhwMnEteVl4dmxraFJiU3ZacFZwUXBOb0xCRzE1dGdlMWhmRVhLVmhSREFQVElWd3ZvVzRaOVdZUHJGY3VFeFpvZ1NFaVNLVjR4Tk5aWmdtVEtUT2R1U3pjcTFYTDBGUnZjY0pQTk1jSVo3VUZmMEJrT0ZTS192N1dzcXVIMW5iM3JIY2lIY0FlNUU?oc=5"
+  },
+  {
+   "text": "Richard Chlad má jasno, jak chce zemřít. Manželce řekl, aby ho v případě bezmoci nechala utratit - Žena.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizgFBVV95cUxNTHpBUUJiZEhmSndvMWV2RVZyaU1Cd2FFUVdDd3g3WVkxNTR3ejBfMndaMGNkdXpZRGdMcVJ3U2dRaERrQ3MwWktNNnA3a25pdWs4N19vNmtfdG55TUdPU3RmWEhvbEJZT0NmRHRnUTV6cklrTVhPNUhNTmtZTXpjSHI5bjhKYUY3Y1dkRjFLMVdRNjlJSmxtT2xjdlFYbmV0UDRheDB0WVBoU1A1cndFcm51aFZTc3BWM1JTN1ZHbmpScDgyWG54c2pnN1BGdw?oc=5"
+  },
+  {
+   "text": "GALERIE: Vyhořelá Kampa se o víkendu opět otevře. Opravy muzea ale potrvají několik měsíců | FOTO 16 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi1AFBVV95cUxNalNDUXhPRy1JVmFlNlZqb3h1VUJZWDR6Zm9DOGQydHQ4NUcxcFM3VVdSaUxHVHVBQm1fNVo5TnZxRk4waFJZY3QxczIwSXViS1Fmd1RTUjBIMXFvVkpqM3lySEQwSTdmancxZ0p5bjZrQTB4dm5EdzlUQTNURjdpZVBHd0ozOTVyNlFqVVB1enJEbWdwU3h1WFhtOHhLTDExRDd2VVhLVGpsRUJMbVZKT3RxelVXM0ZlbEdld3NvdG8tUEpBa2ZCUVI2dTg4TXd4YVBlRw?oc=5"
+  },
+  {
+   "text": "Stehlík burcoval protestující před resortem obrany. Znovu zazněla vlastizrada - PrahaIN\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwgFBVV95cUxQaHRURVNEa21nVlcyZDBuclBxT2JVcmZWUm16eUNmbF9VYTRlNXZIYjIzQmgtQ0FMcEg2WkMtM2ZVNVJ1WGNDYkJVbnl3M0EtUFByOFBkd3pYaGM1M0FPZWFCUG03ZVFRTWFlN0EtaTdoT195SktOS3pBYnV4RVU0S1ppMk9weUUyRWM0aEtVRm45dlcxLWF6UEtfNUJjczBwRDFYSkpFX3lWbmxhWWU4SDFteFAwYk1venFXSzNHWjM4dw?oc=5"
+  },
+  {
+   "text": "Podpora politické komunikace v lokalitách podél vietnamsko-laoské hranice. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirAFBVV95cUxOejVkUEJCcEFGM0FCSElydGx5NE93aTRSSEJ0T0xpSjV4RHA1SHN5VE5kVE9CU0dpd19OVHJWazRISFZjb0wzZ2FUcUk5eUFUbFZyR0VKdENTdENEOEhPVEphT3JQNVF4bVdiZEg0VnE2ZGtsSjROdHNvckNzZllxMHhyVTAtZUFVbTZ2amVzUFYxR295bG5idG1OUFFBTm1TdDl0T1V1WUFaeUR1?oc=5"
+  },
+  {
+   "text": "Ho Či Minovo Město vytváří nový impuls pro filmový průmysl po roce od vstupu do kreativní sítě UNESCO. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiyAFBVV95cUxObVFMaG0wUzZ0aVFUUjI0d0tuenB2TkJDajlKcnNXZm9QZTllaDZQWTdXUzh2TE9JNHVpWkRVWUVFUGo1OU53VzctNmJsVmgySU1HZWdtY2pjRHVSUExqeVB5YVNqcWdRMHUtSnNNSzRuMTNKcVFjS0FETlFoY1NUdHRWQWRqZ1hPb1V6LXhYZDlpQUNONjloWXprZzdfQ1MtNkJ6UmN3bkhUVUpkOUFUeHh4Q3BGNEdDbVJMaWhuWXFrNC1oQzRxSg?oc=5"
+  },
+  {
+   "text": "Ho Či Minovo Město zintenzivňuje iniciativy na rozvoj filmového průmyslu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMif0FVX3lxTE8tU1BQNXJmNklXT0JwWmhzd1JsY2pkT2RrUF80bElFNmdkbGNFazg2SUUtckhGQ3NKUVBCRDh0d2RhTndFOTU0QjRWSDRpLU9jMlpLSEoxcDVIbHR6dFV1RFJoZGwta0JnekxTS1VVWmREWjBRbWRHcDV1cmpfdk0?oc=5"
   }
  ],
  "last_digest_date": "2026-12-09"
