@@ -39,11 +39,12 @@
     "website:e4c99798b65f543f",
     "website:43d7d6f7de0252d2",
     "website:9bd171f16312df44",
-    "website:7c24f6ce374ace21"
+    "website:7c24f6ce374ace21",
+    "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-14T01:53:36+00:00",
+   "last_success_at": "2026-12-14T16:46:16+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-04T13:32:25+00:00"
+   "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
   "facebook": {
    "seen": [
@@ -152,48 +153,24 @@
     "instagram:ff1ffcb3e8cdd632",
     "instagram:5f1f15d002abb161",
     "instagram:9dc0e9bdd03c8b84",
-    "instagram:c18e83bd3f9adb9e"
+    "instagram:c18e83bd3f9adb9e",
+    "instagram:627a24067550c739"
    ],
-   "last_success_at": "2026-12-14T01:53:36+00:00",
+   "last_success_at": "2026-12-14T16:46:16+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-14T01:53:36+00:00"
+   "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
   "x": {
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-14T01:53:36+00:00",
+   "last_success_at": "2026-12-14T16:46:16+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:db6ed6b0035ef74c",
-    "news:97a4929ddead25eb",
-    "news:d5f094146809b3cd",
-    "news:69241eeead9e9c92",
-    "news:df5e40e03698dd0f",
-    "news:e964aebcd26f7305",
-    "news:c58f53aa327003f3",
-    "news:4d3fa732dd201baa",
-    "news:cd46daa428c50e95",
-    "news:a53efe41d8126d9e",
-    "news:4b6b0702855cc183",
-    "news:10d579e7080e8a42",
-    "news:0c68ed7c707a5753",
-    "news:6f3885b8ad9f2f7e",
-    "news:0dd57c605afe0891",
-    "news:93b7a5e05f5465c6",
-    "news:0bdd84b255e5dbde",
-    "news:53ce426d707e2c3c",
-    "news:6bf4ae0cecb50ae7",
-    "news:3e7e4388f488cca6",
-    "news:44c2db2dd8d8bad0",
-    "news:921a335a2f8d15f3",
-    "news:280085bad870f717",
-    "news:d5dc59cd84e97330",
-    "news:9c5cef2b74db1d9e",
     "news:58128bbc24b85f06",
     "news:fd0398444bb5dc86",
     "news:5e23309230e34d60",
@@ -668,11 +645,36 @@
     "news:f03c01ff61a0dae5",
     "news:4bcc0955094896f9",
     "news:0548ab908f45e2b5",
-    "news:988b0186ac2480b9"
+    "news:988b0186ac2480b9",
+    "news:6942d374bc0786e5",
+    "news:5c6b11dc4a44d98c",
+    "news:3b54fc9151af55ad",
+    "news:f5fd65b2eb718f73",
+    "news:9c2f21470cce12ba",
+    "news:4317cd55a4990052",
+    "news:bf84b2ff40ce440a",
+    "news:8c4e59ec0e6a9cae",
+    "news:ac4058d7f136a01c",
+    "news:e40a2e0fcc6c65a0",
+    "news:6ec1e78035535116",
+    "news:abbd0312f86b328e",
+    "news:66a5ca8e9f1a482f",
+    "news:4527c490e259ea99",
+    "news:431309cb587713d9",
+    "news:f4ccb4493d231feb",
+    "news:5c8d857be4fd2532",
+    "news:9b58a5722bd6b0a5",
+    "news:63aa046edb441155",
+    "news:5324bc9cc7f3fa4f",
+    "news:ecb47a9ec50dbe45",
+    "news:8812d3256fb6f358",
+    "news:3563c2bb9d4d82cc",
+    "news:67e7656de96ee831",
+    "news:686e071983393a4f"
    ],
-   "last_success_at": "2026-12-14T01:53:36+00:00",
+   "last_success_at": "2026-12-14T16:46:16+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-14T01:53:36+00:00"
+   "last_new_item_at": "2026-12-14T16:46:16+00:00"
   }
  },
  "digest_queue": [
@@ -993,6 +995,60 @@
   },
   {
    "text": "Sportovní tým z Ho Či Minova Města získal celkové první místo. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMidEFVX3lxTE1LcjNkTEtROGQtM2JoNlJRa01ETDlVX0tJUm11TjJucVlnUmlEVE4wZUg3YXE1czF3MHBqSFlOS2UyT3c5dTZ3U285V1Q1Q3RQY1hYZnhxaDBlbXpSU0xVVzdNUTFKVHpOTDZXbllEeHl4Ri1q?oc=5"
+  },
+  {
+   "text": "Výzva Ministerstva kultury k zapojení do oborových pracovních skupin\n(MK ČR website)\nhttps://mk.gov.cz/novinky-a-media-cs-4/6631cs-vyzva-ministerstva-kultury-k-zapojeni-do-oborovych-pracovnich-skupin"
+  },
+  {
+   "text": "Jsme rádi, že se bezplatné vstupy na státní hrady a zámky setkaly s tak velkým zájmem veřejnosti. S Národním...\n(Instagram)\nhttps://www.instagram.com/p/Dg7a28eIFJs/"
+  },
+  {
+   "text": "Dalibor Martínek: Klempíř, Zůna, Macinka, máme nejlepší vládu všech dob - Newstream\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMioAFBVV95cUxQSUxzc09xRmdXY2laY2U5NVZpLW5xUkF3OXBXeUt3Q053d3hHVDh2dlJIc08tdmp1VW1HTEs5azVlc1NzM1dDanJuNHBONkxSUFZ0VjlqVGROaHlKZHFZOXdsamJOUF9nVW9kaC0yclpNd3RYd0tURDlaUU84ZDVnUjE5aEFkX29KeG5SRlZxTEt5bzRmNGhpam9xdjFUeVFk?oc=5"
+  },
+  {
+   "text": "Oto Klempíř (Motoristé) před jednáním vlády | iROZHLAS - spolehlivé zprávy - iROZHLAS\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ETVVGS3h1NjhoSTF5SWN5RU10eVlLOEE2d3ZDekhMcHpJQnE1eUo0dG53Wm9adEV3a2hsdXFwbXBjVVNjNkVRMHJkNmRYaW0yRDhuR3Q2NnNiazdGTHpkbUFXSk8yNEE?oc=5"
+  },
+  {
+   "text": "Kyberútok odstavil část systémů vnitra. Vláda řeší i kratom - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizgFBVV95cUxPRjJNb0J5UTl3MDlCQWZyS3RxMXFKb0xYZlVHUUVzVUlGS1FQZ2VQZ1R1Njl4b3IyaVdMTU5faDdPR29KVjdLaWRETHVSTE1RWkZNcVFOVVp3ZWx5eEdLYjlOYjhQWE5VY0ZBLUQwaFNKdFc3a2xSX19wUHkwcGNqeE5TVlo1bTNDdVNfek96Mk04VXg0SmtaRlZoWE0tTk1LZmlYZXFEeVplRTV3V3ZndEpkX042cHo3UnQyNlJSdjc5WXp4bklGa1JxeFJTdw?oc=5"
+  },
+  {
+   "text": "Nejsem zločinec kultury, vy nenávistníci, říká nejhůře hodnocený ministr Klempíř - Novinky\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirAFBVV95cUxNcjBQbW55RnFZa3BScXhVR0ZtdVZLeG5pWGZGS2tKS3NjOTZ4R1VYLVpZN1BHMUxJcElJdFZGMTk3My1IQVlvb1RpRVlNbUFuLV9aV28xRGpjdDB5ZHlneGY0d1JGd2JiX29rc0tFSFk5ZXloOFFpMkdEM2ZmV3ptSFlJYkhLNjY0b3RWVlM0cE10eFlZWGdkRHY3aTRTVXVIQ1N6WDNxOXlnLWdZ?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury, sportu a cestovního ruchu poskytuje pokyny k implementaci tří modelů digitální kultury na místní úrovni. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilwFBVV95cUxPbTBCZzVocTNlTWxzUjdsVjR4U3JjMlJWWENOUVUwRUhUT1JXRTdpeE5KNFo4QTVmQ0Z6YUQ5Y21tUGZZYWFlNjBLTkxkczc0Q1NvdGJxUUJ4NUlqcUgwRE1FSnBlaWNuZm9oZkEtdXZhdFlFWjJ0a2kzYV9CZ2pJNWl2ZXNRLWV3dWhubjZBVkFVcGN1X1p3?oc=5"
+  },
+  {
+   "text": "Ozval se nám Člověk v tísni. A nechtěně potvrdil, co říkal Klempíř - ParlamentniListy.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuAFBVV95cUxNTnlEcjk4VGxUNERmZ21abGU0Wl9NWDVYSlFCRjh4d2NVb2JUZlpRcTA5Uk9pS0l5NXFuXy0xaVlkeFpMZ2c3VVNwbGpFSExRVmRCbC01NkotVWQ5RGxRN0kyYU4yV2YyYnladHViWmJVLURmeEluMDJucGFRNTNmNm9Pell2R05KLVk5QWJFNmlPdV8zTnNtTGZNM3hsdnlsMDRNY0NtM1NaVVlRZ1hwM0pHSUcxMHYy?oc=5"
+  },
+  {
+   "text": "Vláda riskuje, že jí změny financování ČT shodí Ústavní soud - Novinky\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqAFBVV95cUxQT0JTNGFVdDdQY2NVRVFHWllLTnZneVc3QndmQXZ4VGJydldBTi1Pci1HYWxuZkc4amNIcTZJbktqcHphTFp5VHM4VVA0M0VqLXp2QjV4NWloRmZyVG5IV2FXTndYTkF2WVRQRW5sY0E2aGZoclZaR19vTmNwaE0wZFlGZTBSLVlwa2x2LWt4MmRCVGxrazNxSW50WHg3T01NSDdyMlh6UWk?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury, sportu a cestovního ruchu a Lidový výbor města Hanoj ​​podepsaly plán koordinované činnosti na období 2026–2030. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4AFBVV95cUxNZU5fa0s5dmZxQzhLOVh6T29qYXBRY3dqVlF4SnlhRmlIYXRlR3AtV3FaRlU3Z0JKalUxdXpSNlhDZXRhMWlsbHZpYk1YNXRpdWZWS3NqczhkQjEzYmlYdGZfWUl0UC15RnNGUGZURzJ2TUVoVXIzYmV1bjN5WHhXLUtOVUZPbTIxa1ZtZ3VoUFR1ek82Z0ZTdlZ4OVpQWW5IS19iTkl2bDNGV1JKNXdZNlI1dnY5ZDNEVVFUX2tkelBpTG5GUEQyVXFwdi00V20ySHlQSmw0Z2E0X2Z0RGZZRw?oc=5"
+  },
+  {
+   "text": "Klempířova kultura zdarma. Památkáři stále čekají na slíbené miliony - Novinky\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiswFBVV95cUxPX1NWMWFuMVRqWEo5R1VWV0NDbGs1S2ZMbTROUXNUWTdnYmFuTnRRQ29iQUEwV2d3dV9lQkt6Wmp5R3FHR0xDUGZYMUZHaUJRMllZMjhpWDVtMk1ITUxwUTYwZmFHUTZFejFvU1hYNEtxblA1ME05dkNiM0NMQURPM1R6eWxrNndHMFVOc080VWlIUHlRbktGbnhZRW1wR1ZFcktFU1ZLNFE0Vmo4NVV6ODVraw?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury, sportu a cestovního ruchu a Ministerstvo zahraničních věcí provincie An Giang oficiálně zahájily činnost 1. ledna 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMivAFBVV95cUxQamE2WmtxOXJWTFFCb3lRUFRvWVBmMXJEYmVxZ1QxeHJnazJfM2trSEU3U2lJWmhpX2Q1c1VJT3l1cU9BczFyUzN5Y1R0WnR3YTJKb3RDcmgzQWN4TERLR1pWcWhYS1FOMXlNRDN2YVRkNWY5QTJKM0xDQ2ZLZWMxNUhzZU5NZEI0UHU1Uk01emUzNVZYbk5UWG8zNE5Cb3U5NGRfOGJvQTl0NGRMVmNMY0pfSGV2ZXBuRklEcA?oc=5"
+  },
+  {
+   "text": "Peče celá země zvedla zájem žáků o cukrařinu, obor zedník třeba ani neotevřeli - iDNES.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4wFBVV95cUxQbkVPLW50NGU0MEctZkJNeWVucjAxZ0RsTkFGMmJlaF9obzNYMzhLcE5LMnJmOWp2NkwyTGFySXZOVTRpTVhoeDJTTTNkRnpheDJOa2RwMElRVVV4OVp5YWE2QnFYc19ZTDNVaW9MR0tyYkhDWjNQQmV6Zkh1MVJidEFJNEM0Q3ViZHN4YS01NkNtd1MtSk5Wa1Jtb0VFcEx0bEREbTU5T2djYnNKQ0ZLa0FqM1VxUjA2UHdhakFCQVN0Y2VGVUZMS2txMDgtVU9wTld0N1RFZjQ0ZkhPWWFuTlQtSQ?oc=5"
+  },
+  {
+   "text": "Michala Piskačová: Aleš Seifert nástupem do čela Národní galerie kultuře spíš uškodil, než pomohl - Deník Referendum\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiugFBVV95cUxPVFZ6YzFsakNxbFVrODBxTE1rM09UUUpZV2NWQzVaaGZ5amxuaXo4WnVCSDEteC11ZXNRLWl2alRrZHY3anIwamx2WkxyYkxoRWlFaTZBS1FLeEtWekpNY1p1VERxWnZ2eXlYTDRxRjRCMldUSHJmWUR4UmJLMkRQZldHYTltdFRUWnRoQnpnTWI1cHBGT19BVXZ4cDl2eFhITThSQ2FTaHpsNTJyNmNNdURIcGNWYmNLOHc?oc=5"
+  },
+  {
+   "text": "Klempířův náměstek s přáteli mezi právníky, soudkyně prezidentkou a proč je (ne)dobře, že ČT žaluje Moravce - https://legalweb.cz/\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiygFBVV95cUxOZklCMzBpZEZyTTl0bXFjMVhLZVNTU054UW9qeHZfUnpHVEY4U0lJOE1OZUc5QXhQUXBXTERodV9iSTg3ZU9wMF91QVRscUVnQUQ5MzkxdVBSZUIyNlpLVGE4Z3Zocy1ERUs4XzktOERCTEFZM1dQVTZfX2dfZXdPYzJDRjVzbUY2VVk2bmZsYWYxdjRjRGktOG5tWG44WHF0XzlNRWZQNG5KcU1zYkFTRWtnbXN2YjFMcXlGdkQ3Vm5wTUZJZ254dzV3?oc=5"
+  },
+  {
+   "text": "GALERIE: Vyhazov Stehlíka: Babiš se čílil kvůli slovům o vlastizradě! A sám označil „vlastizrádce“ | FOTO 22 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3wFBVV95cUxPMHhIYUpfMm9TaVloOUpORkh1aWk2STBSem5RM2lwYloxYTJ4djRNbldYbnhTODVKRUNjaDE4NmZkdmJSV0FGQ1BKTGNldzZGclA1QXlQaTlTbW1TVlIwLXJ5WUZKMkptUGM5TVNfZGppMG9FZndXZUFQelVEQ0pkNmYyUm9CaklKdGFGYmY3RnpKaHZJMXNaUGtha3BRVHhxcHByS2ZaVnFhV2F6QnFDNm1PNHplMnI3di0xUDhCeExqU0F4akRENGZTZGJhZF9FWEVlc2dKYWdSeHE1Z2xr?oc=5"
+  },
+  {
+   "text": "Představujeme identitu značky pro Národní rok cestovního ruchu - Quang Tri 2027 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijgFBVV95cUxOY1FYal93UkpzbG5SNDhqdWV3Y3BGN2Z6UFhURElxaU9vZ2lyajF1WTRQdUVYaklzb3h1bFd2VVZiWk1IVldLRVRjWUZaZnhCOU5aNkRtMzF3Qjg0a2JKYkh0S0dGYUplTHdkNERpVlZaaXFJRFhrQTZ4Nm80M3RMTUM5eEh1VjFCTXlmeWdR?oc=5"
+  },
+  {
+   "text": "Lekce 1: 21 iniciativ, které připravily cestu k průlomu ve vietnamském kulturním průmyslu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimgFBVV95cUxNbk8wMktSQkp1MTBQano5WHZiU1M4TUJOV1lndlA5VExMMGRQV1RndTRQVGNRUEF4R09SVm85Smw0T205anV4YUZPTmhXX0RiTG42QkVZQ01GNGVfN29IcmYtaTRBNWdCdFgtZVZwVVRENXYzWk9DOFhnZjYzbHN5V2ZxZUVEMVg4TERBZmZ3X210UzhDQUxnWGtB?oc=5"
   }
  ],
  "last_digest_date": "2026-12-09"
