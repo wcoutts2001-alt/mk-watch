@@ -41,7 +41,7 @@
     "website:9bd171f16312df44",
     "website:7c24f6ce374ace21"
    ],
-   "last_success_at": "2026-12-13T10:08:15+00:00",
+   "last_success_at": "2026-12-14T01:53:36+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-04T13:32:25+00:00"
   },
@@ -151,57 +151,24 @@
     "instagram:4116c72d1eb6a14c",
     "instagram:ff1ffcb3e8cdd632",
     "instagram:5f1f15d002abb161",
-    "instagram:9dc0e9bdd03c8b84"
+    "instagram:9dc0e9bdd03c8b84",
+    "instagram:c18e83bd3f9adb9e"
    ],
-   "last_success_at": "2026-12-13T10:08:15+00:00",
+   "last_success_at": "2026-12-14T01:53:36+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-11T14:59:57+00:00"
+   "last_new_item_at": "2026-12-14T01:53:36+00:00"
   },
   "x": {
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-13T10:08:15+00:00",
+   "last_success_at": "2026-12-14T01:53:36+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:b0837a185b550913",
-    "news:38106a1c38aae96b",
-    "news:f370cfc3a08a4b9c",
-    "news:b166b894e5ac1614",
-    "news:3fb961750c9aaa83",
-    "news:4989a7a242e9eb82",
-    "news:9a336f46da615f07",
-    "news:d32d2d82d63baf68",
-    "news:b6a899a3db05563e",
-    "news:bafa84bcf2f0c61d",
-    "news:decaecf290b02850",
-    "news:5f20a1d4758a7c48",
-    "news:b8dbbce0c44454ac",
-    "news:c7f7c9ff3d7ec327",
-    "news:95b2f2ea752e4214",
-    "news:8788ce692d3f4d89",
-    "news:2196db6f438473cd",
-    "news:babcf823df573e27",
-    "news:4ca7a176e977e59e",
-    "news:7295372a9d62e6af",
-    "news:3f2fe584096feead",
-    "news:04b1b3e9e36607b5",
-    "news:286c157b5f8fab27",
-    "news:0d86fdccf1a2aa24",
-    "news:b22ab6c58bb67161",
-    "news:18ed078c2dcb01ab",
-    "news:da5cecb6d19f77ff",
-    "news:f1669eaa2ee632e0",
-    "news:fec4631dd42f09fc",
-    "news:2048eee95d1493e4",
-    "news:25314a7bca182c84",
-    "news:460fa9d52410f44a",
-    "news:fba824362a075d72",
-    "news:5bab136a7f35cc30",
     "news:db6ed6b0035ef74c",
     "news:97a4929ddead25eb",
     "news:d5f094146809b3cd",
@@ -667,11 +634,45 @@
     "news:e0abf11587c3efe6",
     "news:497d8e97bedfebc7",
     "news:25f513b287f08cc6",
-    "news:77cb7a4f5aa5789c"
+    "news:77cb7a4f5aa5789c",
+    "news:26eb007d022afe75",
+    "news:c0c90edf309dfc74",
+    "news:70bb4885c8d27c03",
+    "news:e8d224d0d372de39",
+    "news:668b6956b2151b9b",
+    "news:6ae8f87ea439a249",
+    "news:27fa9e77a002f7e1",
+    "news:9d3a1e9b50011885",
+    "news:badd108b2acc8e1d",
+    "news:2857d02135575ae9",
+    "news:72aacd5ecfc3ad40",
+    "news:8917225c71bca462",
+    "news:efeefbeb3a774bbf",
+    "news:ddc3bbc5c5c40f6b",
+    "news:3346199ed0cc3718",
+    "news:78600f62c81510e6",
+    "news:e4e1766fd4bbee4c",
+    "news:ec0627c8fd5a9f2c",
+    "news:bd1ff53dc06844e2",
+    "news:f678744a787c202f",
+    "news:35f9f57e4df4c4da",
+    "news:e960e68491bffecd",
+    "news:4707b72c7f1ac1da",
+    "news:a3be4e12a4a62fab",
+    "news:694cd31f18a20a97",
+    "news:e558835ce3426d89",
+    "news:56347d38118b2b18",
+    "news:df78ad37f50e9655",
+    "news:5b9730a8b2858e1e",
+    "news:467403843af10212",
+    "news:f03c01ff61a0dae5",
+    "news:4bcc0955094896f9",
+    "news:0548ab908f45e2b5",
+    "news:988b0186ac2480b9"
    ],
-   "last_success_at": "2026-12-13T10:08:15+00:00",
+   "last_success_at": "2026-12-14T01:53:36+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-13T10:08:15+00:00"
+   "last_new_item_at": "2026-12-14T01:53:36+00:00"
   }
  },
  "digest_queue": [
@@ -905,6 +906,93 @@
   },
   {
    "text": "Ho Či Minovo Město zintenzivňuje iniciativy na rozvoj filmového průmyslu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMif0FVX3lxTE8tU1BQNXJmNklXT0JwWmhzd1JsY2pkT2RrUF80bElFNmdkbGNFazg2SUUtckhGQ3NKUVBCRDh0d2RhTndFOTU0QjRWSDRpLU9jMlpLSEoxcDVIbHR6dFV1RFJoZGwta0JnekxTS1VVWmREWjBRbWRHcDV1cmpfdk0?oc=5"
+  },
+  {
+   "text": "V roce 2026 jsme zavedli bezplatné vstupy do státních muzeí a galerií každou první neděli v měsíci,...\n(Instagram)\nhttps://www.instagram.com/p/Dg5RjENCBjU/"
+  },
+  {
+   "text": "Udělali ze mě čerta, ačkoliv jsem vše udělal nejlépe, jak jsem mohl, říká ministr Klempíř - iDNES.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi0AFBVV95cUxPenhRaHNLeFNjMVNpREhTaGN6akxRTXFTWFFzUHlEbFRiSll4dnpPTThOZ25OVmpudnZHQVM5OUJzUjkzSS1uM25IWWh3TlVxV3ktUmVKSkk0LW41a3pLcHZFcFhGSGhkeWNJYnNpckNNa0U5TGRvN3lZNjZpZGRzNE1lSWRQR1hlSUdzYS00Y1JTNERUV3VSWDlZR1RMVzZROUVkYUhaNDZLRnBESHFfRFFsamhuQXRVVTNlaXBCR3hvX05ndW5HQjNnRTRqeU9u?oc=5"
+  },
+  {
+   "text": "Nejsem ořezávátko, Babiš mě pochválil. Klempíř o protestech, ČT i Stehlíkovi - Rádio Impuls\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirwFBVV95cUxNTWl4RE5aeDhkdm9sdWdNMWlrUHRUVVV6dzhyWGgxZGpYNHA3TksxRnNxeGxkNko2Y3ZyMDFUVTNaNVUtMzVsQmZKU1ozTkdhRmVjRmpBdWJWU1JnRFdNdnNNRi1ZMWVxekt2NldRdjE3SDM2aWN5V0oteUd5RjM1ZGZwdkd6VUQzZS1oNDJDcERFRUFYajlXbnMweFVBd1VLQVhIZXZrem1GUk9UMUww?oc=5"
+  },
+  {
+   "text": "„Nevyřešil by to.“ Babiš překvapil důvodem, proč Klempíř nemůže mluvit o televizi a rozhlase - Aktuálně.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijgJBVV95cUxQYlNXVklpQ2ZQdE9nVTFKaFQ3Q3UxUmx3Umhjb2lfc3lWRjR0UVJvcHI5RlQ0RkU1Y0dob3kzeGxiU2JuZlU2T29fREdmTlBYUk14Q2xIbVZmbzJiR1lUaWFPQ3UxakxWS0Q5VjlVcTR2eHVleTFTOVYxY1laRDlQN3BTWkZXS3ZySk1abEI0ckZJQWNuSTRiVGl3UnRYQ2t6eG1CamJRRTVHWDhtamx1NUZReXpvNTJyWVpydGloT0xDX3QzQllTTlVzZVlLQ3M4V1QzaXdNdkl1ekR5STZ6Qlg5SzNKTG9WRWREcE9IZGEwT2w1Z2ZBUWZWYXR1UGNvVTFud3NhUExlUG1sUUE?oc=5"
+  },
+  {
+   "text": "Motoristi ovládli hitparády neoblíbenosti a Klempíř neuhne ze své cesty ničitele - Stream.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizgFBVV95cUxPa0hXaExGS3R1WDJzOE1STFlUT3BKWHBsMGxLSjN6alVLNVdTckw1alZjeVMweDFlaGVpMDVNTjBTUG81b3h5Zm1TS3NzM3FnVDFJOE9wYmxqOTFqSnlQb0IzUGpaM01wUU1WS3dycmo4VGM5d2Uydzllc004NnJYVllPa1BwbmVCcWZrSDlhSndCaExIcUx1S2FmcVJlSmh6SGRPSk1ZODV4ZXg1YTlNeEFLU0x4R0RnX0VNRU9ueVd5TlFKdENaLTVvS2N6UQ?oc=5"
+  },
+  {
+   "text": "Jak lidé hodnotí ministry? Nejvíc podpory ztratili za uplynulý rok Klempíř a Zůna, ukazuje průzkum - iROZHLAS\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizAFBVV95cUxOMW5sMVY1emltOVRZd09FZXhnOWVSb2lWaWh4eFl1ZFhCb2pULURNTWFnWE5mdWFhbS1lM19fTDJQOTJ1dWdxM3JfRE9ua2JLa09WUjJyODc0YWFhemFEYlJITEdPRW51aVpZMlFoSC1vczlVQ2ZnSDN0SndxNEpMeVlQU3FsakRod1lpWlI1YklZTDV1YnQxRXNaVEVqMy1uTG0tWEUwMU5udDBuS1h2OXQ0OFgxMUtjbmdlRmsycW52T3lHSGlUbWlqN0Y?oc=5"
+  },
+  {
+   "text": "Ministři ztrácejí přízeň Čechů. Klempíř a Zůna čelí strmému propadu, pohoršil si i Babiš - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirgFBVV95cUxNQXhiamhPd3dwekMtSjdxWEwwamlaYXdKZ3EyRjh1TzQ0bXB3dGJWa2pJemNsSldDWWQ4Mjk1RlAzSnJrT0MyREJfamJFV21ERGFtZzZ6N3RxbWFILThEYUZXdnpnTlhyZ0ZPYlpPWWUyLVhuRl9mRWdOTG5SbEU5N2RKaGhYckQwcjlxNUNpNER3VS1QT1RKLVY5YTBhaC1rSm0tUVo2S0VaVkE5clE?oc=5"
+  },
+  {
+   "text": "Kdo je podle vás nejlepším ministrem či ministryní a proč? - RESPEKT\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiWEFVX3lxTFBTcUtMcmIzT2V1ZjBvVWMyMzVJVDFZX3Bua0VhRXZ4am1hUGZpTUxycEhrdU4tVjE2Z09PTmJrUWhZYnUxRXpVcFFjbDlCdWJSZTM3dC1YcDE?oc=5"
+  },
+  {
+   "text": "Podle iniciativy ztratil Klempíř po sérii personálních... | iROZHLAS - spolehlivé zprávy - iROZHLAS\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiZ0FVX3lxTE04a2FoQXg2d3dTRU0yMGpkM2QzaGQ5RFlCUjdOc29jLVNTeXk5VXEtaWVwek9leXg0RVh6dGRMZ1FIVlBPUVBFUEU2VlcwRjEtTWRfQ3dZeDJacnhxaEFIWHFkaW5aakU?oc=5"
+  },
+  {
+   "text": "Stehlík v Památníku Lidice nezůstane ani jako zaměstnanec, nevyloučil soud - České noviny\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitgFBVV95cUxQYmpGNHlhOFJrSVN1ZUI4ZWxhOEJnUWVZMlhfdUZkQ0FTdU1iMmtJTGpySGxVckxPcUFrWnNTTi1XRVFzYnJ1V3RBZzZQc0dIdmg3aVlKMDA1dDJZdXpJRTlpdDFfcXItVVk3amdpTUZoLU5Ea2o2MmxCVzhINjlMcXBlQ1dxMm56MngtbzlIUGNSMzVLVVdHWEdSYV9iOUlDT051b0RfUDJyaGFWV05Oal9kNDFPdw?oc=5"
+  },
+  {
+   "text": "Diskuze: Ministři ztrácejí přízeň Čechů. Klempíř a Zůna čelí strmému propadu, pohoršil si i Babiš - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuAFBVV95cUxOanlMSVZyMzFDSEJSMjZRU2FBWkR1QzN5VHVKVkpxc0Z0LUlQUU9UYkdNZW1ydk1sazJFUWpSS1VLMmNwdktGRVlfbzdrS19OR2treFRYUVFVU3ZGbzd4bmRWbllEWEFnekJ0N0RmNHJReEFiTnhJMzIwem9aYVVmalpWTmZSNXphTXJ3UzY2NXo5M1ZIQ2NYTlpMWUVBeW5GVW84cDJ0LS1PT3h3dFRBLWtQWjAxaGdR?oc=5"
+  },
+  {
+   "text": "Babiš podpořil vyhazov Stehlíka. Pak sám ukázal na dva „vlastizrádce - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2AFBVV95cUxPUER5blludXc4ZV9jdFhNYl96Yy1BR0owWnJJXzloMmt1SVBaSDBFTm05Sk1uYm1ZdTQ2WnBheEh6d241aWxaT2FxWFlicFlnd2UzYWpDd2FUTFQyVjFSS0c5MUxDVHNVRnVmYVFUTFpVSlVJYWs1R1dxRTktOWl0NDZNX1dCWEtZaElrbmctV2NhdncxT2k4M2xablFZZVVVcmFGRGw3aHNnRWNGWnBfaGhnd2VuMjdNOXpXWUJDT0NvQ2doM3JXa3pJNW9MYnF5MEJfYk9SeTQ?oc=5"
+  },
+  {
+   "text": "Kulturní organizace sdružené v iniciativě Kultura jedná společně vyzvaly otevřeným dopisem premiéra Andreje Babiše (ANO) - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiSEFVX3lxTFBIQU9TQTNBWmlVZDVZZzFLeGxHcHR2Z0ZDRHVGbzdHSzZWTEJjVThQX24tVHNVa2J0YkVqeXF0eUlsblBIbmd4UA?oc=5"
+  },
+  {
+   "text": "Junioři zakončili druhou třetinu základní části - HC VERVA Litvínov\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMihAFBVV95cUxQek1mcVFjLVVzNm5OVmpyT0dSWjMwRHUyaS02TE85WUs2R25MV1VfU3RfOHFMQTdmREdPRkxWeFh3UGhza2cwRDJ6dkh3VTZrVllkV21xOXdoUnhaeTFCYW9OMFRWSWtoM1FZb25JaUltNnRFQ1Vzdl8xeHZqTGpqUWVuMm8?oc=5"
+  },
+  {
+   "text": "Glosa: Ano, dnes na obrazovky míří už druhý díl českotelevizní Anežky, zážitek ze sledování tohoto kusu jsme vstřebávali celý týden - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiXEFVX3lxTE9MNlhzdDdHdWxWcUVLcElkQ0tDczc1NGNCeXFkYVh5NlBva1JnTDFMRzRWNUhyQjI5OG9wamZBd3dLNTd4Ti1mR09BOUVnNzI1TzdtVnhHdjNTdy1O?oc=5"
+  },
+  {
+   "text": "Nikdy nestáli za sporákem, ale hodnotí šéfkuchaře. Šéfkuchař Býček o světě influencerů - Echo24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitgFBVV95cUxNd3UtMW9zN2NhX1JXbF9EWDNkckhEWU95UkttU196V1VoaG92aVJsak9iY2NkR2hoQkU4T2lSR202MDhqajVsUGpIY3dqS3hmQld3aVl2MWwtclR1ckYwQ0ViYjQtVVQ2YmtQeGhtMzBSTGh1WXVuWVlsWW9DUHhjbUZqNHN1Sk84aEk5NWlaNEstM0IzdUI0Mm1Pd1dOYmZXZmd5X3RrNkE5b1lsbHBMSkF5MGdPUQ?oc=5"
+  },
+  {
+   "text": "Oznámeny čtyři digitální platformy: Jak se vietnamská kultura a turismus dostanou do světa? - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipwFBVV95cUxPSy02c3Q5N1hPZkdCRlpHMk1KRmdoWGFTRFAwdGtUVkNQanFTYk5NejBYZ0pVeHVuUmxZZTNZaDNWYnNzRUxjY2t3MmloWTVLdlplcVd3SnBYUWU3aWJxalZYUDgxbGQzLXV5NzFTWFpjd0JZRE9tWkhLOU5ucmlzVXZON1RmWmF4Uk5sSGpKUUR4UWhQbGtwXzhlSFNfcWpKS3pwTVlEdw?oc=5"
+  },
+  {
+   "text": "Byly oznámeny čtyři digitální platformy a iniciativy na propagaci vietnamské kultury a cestovního ruchu ve světě. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipgFBVV95cUxPRTlhd0M5THFROVhDYWh2cFVjLWxqcEdjc1hycmNiUGk3QTR6dWthdnpDNzhBNGVjcWZ0X2o4SFhvOWktNllzamhNaTZBYnBUWWhGNE9CYVppZnhRaEpPY1dWNkNWbHhCUXVzYTNQNWpieHIzRmYzSVd2b29FWFk1RHdoQWpTOXlWNFRQSVZaYm8wbU5McUQ0RXFqcUZkaWN0aHFOb29n?oc=5"
+  },
+  {
+   "text": "[Infografika] Index V-Culture: 5 pilířů, 92 ukazatelů pro hodnocení národního kulturního rozvoje - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirwFBVV95cUxPX0tCckZFQmhRcUtNalhVME5aZHlMUlB4VzVlLWpHQXZMc1dyeWtwdmg0M0pjQUJpd3RXdXJwSk9OYTJqMTZLa3hBUWRxaTdZWVNmMjlkNlp1bGZTVVNzNGJxOWlkSlJ6NVo3MGZBdVEzYkhPeVQzbjZzT09QRjFCenhRWWJ3N3NSeFhsNEliUTljWEo2ZUNkLS05UFJfRzVRcnp6SklVQlVHN2JwQTBV?oc=5"
+  },
+  {
+   "text": "Šíření podstaty národní kuchyně prostřednictvím hodnoty vietnamského pho, podpora rozvoje cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMisAFBVV95cUxQc2hTTXJaVjlQS29OMG5QUC0zZFRzVUlTRlhDN1ItSW82ZW5OT1VFS0JwbkxYOFRPbDlEaTdPSmxrWXdqVVNZekp3emlMZHBJV2x1c3BLd2M5MWZLZWxSNnNUWUhxTGppUHktYzUyaUNjZ29WUDdlMUZ4aWlqNlZRRjJnOVpRQXZHWEF1R1ZTVzg4LWJwUDNNU290WjJJMmVXVTZoS1Q0UVBSLWdfdDM4UA?oc=5"
+  },
+  {
+   "text": "Téměř 120 delegátů se zúčastnilo školení o umění tradičního jihovietnamského lidového zpěvu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiigFBVV95cUxNTHBxX2dKR2RnTldONkg3RVhQUDF5NG95ZGlVQllkaHhoQUtKM3gwLXRYTk5MLTJ3a0pDcU1iM2l6SjZZZ09CaFk4aFh5aXJCTDJDWGs0STZJLU1kMTg4RlFZTEY1elUxYzhyTkFwbEhtQ0szNk13ekxnbzR6YmdOTTBxV2F1VTNlc0E?oc=5"
+  },
+  {
+   "text": "Posilování komunikačních vazeb a podpora přátelství mezi Vietnamem a Laosem podél hranice. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqgFBVV95cUxQRk9TMjdyN2lkRWJmajRyV0l0eXcxZTB4Q1Y1MHItTGlkbmpvbk11dWpBWm80X3o5ekctRGdNTzRFV0dyWWlVQkRlYm85NkJuUjl5cDZDdktjQXJWM0s4YTZBczV5MVZNYXRRZG9lTlVNckp4Y2djSUxlejJONjM0bkVFYVI1YU1VY2RENV9PbjhmT0JhdVd0eDZ3Y1Brd3NBVllHZWgzdzVRdw?oc=5"
+  },
+  {
+   "text": "10 nejvýznamnějších kulturních, sportovních a turistických akcí roku 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikAFBVV95cUxOcVBoWGd6QU1kYWJMWGRzUDBrYWtJZHZDTnZ5LThIVjRTOEVoNFRoNnh2VzI4YmsyWDFJYzdwY25kT2M3b2doS2ZFalNSTUg5cmhGV2ZqNmRId3dLbUtUNjJSVjRBTEI4c1B6d2Vzc296SldVWVN5S1ozS1pnRnN0eFMzbGptcWVEdE1tMzB6Mm0?oc=5"
+  },
+  {
+   "text": "ASEAN podporuje spolupráci v oblasti udržitelného kulturního rozvoje. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiggFBVV95cUxPRm9uMDlLd2JkVVlXd2JvQjNrZ1lpVXVLNklCdklJWS0zaW1tYThYRGN0cGJMaXZPLVVYcjNLU3pueVhSNDgzc2VuLVd1QkZZdC1nUWFPeVR0WHJVdnBhSDU5azlabktqb1MwZzZLSkFNRE5tdnNoSUhNekh6c0J5R3pB?oc=5"
+  },
+  {
+   "text": "Univerzita tělesné výchovy a sportu Bac Ninh se i v nové éře drží učení prezidenta Ho Či Mina. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqwFBVV95cUxQZHZmX2VQTWItVnd5YlhidUtHQWc3Qlh6TEhRc3M3VkpKdVkzOUpUZkRLRk5VSzNVWGNTZHVvVFVsZGc3M3lhYnpEMnRzUDdYeEtJcGc5MWE5clcweGJlRDh3Y3VXdGgyY0RpclZ3QlQzVEpEMEZlR2ljT3B2c0RpT2JlYVFNdDAzN0F2dEY2ZFdqUGc2VXAxTEFfNXRMLVpsS1hMazl5Ml9GWFk?oc=5"
+  },
+  {
+   "text": "Slavnostní zahájení 4. ročníku rodinného turnaje v badmintonu, stolním tenisu a pickleballu v provincii Lai Chau, 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMisAFBVV95cUxPUTVZME9Bby14SmU4a2FtX3g2VEk0RFRMR0htOEtBZ1hfVzJUTUhYaUJYbmcwOVdBZ1dUZHJJT2gyN0o0VWlMZko1dkpnZFVOQngzcVV0MnViVnJRVGVCemdvYUZEa0pGRG14Y0FNRU5QZnRnM1Zwc2ZYT2hKNVZKZEdtWHdwOWp2UExPTkNwa19hc3RURjhKekM3U1g4SzNiYnRqNzg3NERpZHdBSkVvYw?oc=5"
+  },
+  {
+   "text": "Slavnostní zakončení 10. ročníku národních sportovních her: Pokračování v nastolených aspiracích, míření k novým výšinám. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuAFBVV95cUxONWFWZjRkdTVqdFhoRHVMczdpYU1DZkFKeWdGRXpseDFwLWNIVlViWUR6cVpGTTl3RmVhNXQ3TWduOUtmUThEVm9VLXhCYkNJRVRGNnJyWWhEcjN5eTNVSXpyUXFXdnZ1dzJOeHVoUnFpeElCMUg2c3BXei00M0pOdko1STVIT2hHeHFfeGx0MjFkMTZXVnUyOHA2cG1PVzVIdUduOEZsQ3hYdlVVMWVCaC1Cd2ZESVVE?oc=5"
+  },
+  {
+   "text": "Slavnostní zakončení 10. národních sportovních her 2026: Dong Nai se umístil na celkově 8. místě - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipwFBVV95cUxOSzBuMEF1aGg1bTVzb2ZqVnI1b3JWLW9qVXdoX2NyUGMtRWl6SlpkeklhcHZseXY5U0swUUt0RkhaTXhvSXdOalhlWTUwM2MydXZTejRGODliTUoyMHJYWVNDenRremNWU0lRQ0Y2aTlTY2ZFRkhZYnRmTjkwZFVCRUJNajY2Q2o1eEN4M1R5cXBXSnk4c3c0UXhpUVN2bXY1cE5DdXl0TQ?oc=5"
+  },
+  {
+   "text": "Sportovní tým z Ho Či Minova Města získal celkové první místo. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMidEFVX3lxTE1LcjNkTEtROGQtM2JoNlJRa01ETDlVX0tJUm11TjJucVlnUmlEVE4wZUg3YXE1czF3MHBqSFlOS2UyT3c5dTZ3U285V1Q1Q3RQY1hYZnhxaDBlbXpSU0xVVzdNUTFKVHpOTDZXbllEeHl4Ri1q?oc=5"
   }
  ],
  "last_digest_date": "2026-12-09"
