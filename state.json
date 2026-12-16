@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-15T13:08:37+00:00",
+   "last_success_at": "2026-12-16T06:32:19+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -155,48 +155,24 @@
     "instagram:9dc0e9bdd03c8b84",
     "instagram:c18e83bd3f9adb9e",
     "instagram:627a24067550c739",
-    "instagram:83a43f10bc39c645"
+    "instagram:83a43f10bc39c645",
+    "instagram:1e7942ac8d479cb2"
    ],
-   "last_success_at": "2026-12-15T13:08:37+00:00",
+   "last_success_at": "2026-12-16T06:32:19+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-15T13:08:37+00:00"
+   "last_new_item_at": "2026-12-16T06:32:19+00:00"
   },
   "x": {
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-15T13:08:37+00:00",
+   "last_success_at": "2026-12-16T06:32:19+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:0eb9f7426a8d3fc2",
-    "news:e01103bc212f6772",
-    "news:3d6e60d96425e069",
-    "news:3bd3c378fb22d8cc",
-    "news:2a16a10dff9ba6e6",
-    "news:141fa3dc811fe5ff",
-    "news:eba75f307b6086f4",
-    "news:12d0ff5ef2366f1f",
-    "news:0b3b5271524fb9af",
-    "news:3b48aadb2809dfa5",
-    "news:c3d46820523d7c12",
-    "news:7b807e98b8038cc0",
-    "news:743e9e705bf7a29c",
-    "news:05657647eb9aef64",
-    "news:935ce0fcc70c7e56",
-    "news:034cd60022932b8b",
-    "news:17ce3d4c7169c1ef",
-    "news:ea4287fba0aba080",
-    "news:3f9ee98a52ac95f9",
-    "news:5a87b9f61d631642",
-    "news:f0209875e1e5ea1e",
-    "news:b45be4cf15454ae0",
-    "news:65284968a56d4d0d",
-    "news:33123e8a03a85bb7",
-    "news:36d1abe4f8e9a338",
     "news:603d866d39df254a",
     "news:b8965c7a350a7955",
     "news:82f012f31f3d7c8f",
@@ -671,11 +647,36 @@
     "news:6707662a462ad24c",
     "news:8952c11e8e33d5a7",
     "news:80be2bffe6a0b65a",
-    "news:4558953f59427938"
+    "news:4558953f59427938",
+    "news:296dd5e452f958df",
+    "news:93f40cbae6031405",
+    "news:10f9131083861d79",
+    "news:3d0ea9482c5a462d",
+    "news:923cfe380eef4a77",
+    "news:00fa5a893f34503d",
+    "news:2418a16017a2f0ed",
+    "news:43cfed7108915949",
+    "news:3058feb9f04087f6",
+    "news:5929d875bd27a2e3",
+    "news:91ab9b5aea22f96d",
+    "news:33019e45d75c100a",
+    "news:97457ed2222fc750",
+    "news:0c3913bb701c1593",
+    "news:79501b66867d030e",
+    "news:48deca92de41ef19",
+    "news:ca0ee2b6237d55d6",
+    "news:ce7ff53e6a592035",
+    "news:e25e3dcb1e3c425e",
+    "news:0b2ba6663beb68e8",
+    "news:a2285b87d02bdd9d",
+    "news:2ff04a0a011d8b40",
+    "news:48d8e2e80b11fdd2",
+    "news:1f458160eb7e683e",
+    "news:e5dfc780516413a6"
    ],
-   "last_success_at": "2026-12-15T13:08:37+00:00",
+   "last_success_at": "2026-12-16T06:32:19+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-15T13:08:37+00:00"
+   "last_new_item_at": "2026-12-16T06:32:19+00:00"
   }
  },
  "digest_queue": [
@@ -1113,6 +1114,60 @@
   },
   {
    "text": "GALERIE: Vyhazov Stehlíka: Babiš se čílil kvůli slovům o vlastizradě! A sám označil „vlastizrádce“ | FOTO 29 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3wFBVV95cUxNTjZnSDhvLVpwMEpKZkg3bWFTRVZmeUNqYVhyZFd0aC1iMGFYNjdGRjVoVGFZbTBvUkpDajY4WExhNXRURzFaTFppQkQzQ21HMmMxU29ERmNXRUg4cy04dzhQbTJwX3RuaDRoSkRZd2dxdllELUlBQWIxb0N5QmxkY1lNSEFPVk5HSG5vQmtlQjdpMnAyMXBWLWQ2TEhMcmx2azF0TnJodUVRVng0ZTNUNjk4SkJ6YjFhU3BkZ0p6a01STXZQQXNWWWV5MVRWU1pZdTZRY2dINTFLOTJVNWlz?oc=5"
+  },
+  {
+   "text": "▶ ⬜️🟥🟦 Jak plní Ministerstvo kultury Programové prohlášení vlády za rok 2026?...\n(Instagram)\nhttps://www.instagram.com/p/Dg-kY9vJRc4/"
+  },
+  {
+   "text": "Klempíř radil úřadu, firma jeho ženy dodala nepoužité spoty - Odkryto.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiYkFVX3lxTE5JeS03X2hxdWZIb1FBUmppdGxYdTkxQm5reU5WTUJ6bm1BOTBPSlRtSVJncmd0SDVFZk1OYmZlOU1oMTNwZ3ZQZHc1S1RvaG0yeEwxQzJ1WGdJc3BGWms3NERB?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury podalo trestní oznámení na Stehlíka | Rusko a Ukrajina si vyměnily zajatce | Počet českých vojáků ve východním křídle NATO klesne - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikgJBVV95cUxNOFJfYTlUTzJ4RlNuMW95QlFUMlFvc2NTMTkzUTdCWVN6X1ItekFvdUl0cDNtWnJxb3JiZU5vYW1JRFF3OGJKalh3YTgtWHFwcjNKZGMyY252T1BWUi1lbDZaODJNekpjMU5xZU9vNG5WOThHMHZ6WEFxeUI3NU92X1YzcklFaWp4Y0w0Wm1vamdfcENsZ2ZOc1ZtZk45RWFxWnpLbUhUMUV3QWFjTTlpNkVXSlJxVmM5ckltQ20tOTJGLVBMUEdBS1R3REFFUlpQWUhrNmZjUmo5bFM2Y21WaXdqUHg0WDUtZlQ3SjBzb2M2YjBZOWs2V1loaU00MGVpdHphZDJNbUJhX19iWTY5TEtB?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury chce pravidelně jednat se zástupci kulturních oborů - Opera PLUS\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimgFBVV95cUxObHRJemJUNzIwQU5nRDhqN1M2N3h0TVY4M1JUanZ0V1VsMGtFVjlXWUhoNEluaW45ZnFCRTJrMEZXMHR4T2FHNnNYc1ByR0wtWHhLV0pOLXJQUndqUU1KWXk3d0Y2OTMxdFVEcUljaF9tVlhKQXJLLVlXT3h1S2dXd0NXU1hLSzJTMnFsSnY4RzRyZ3dWeHcxbjdB?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury chce od ledna jednat s kulturními obory v pravidelných pracovních skupinách - KlasikaPlus.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwgFBVV95cUxOZGpoa0tjWjcyUVBtUlp4Wmhnc0JkdkFKN1FoYXVheTF3dktLaVd1Ml9tRXJkbEhUdHRqTndHRDNMd0pwbko2c1VUVFlTbjZyeUFwazRPZGhyLWxBQUtrVEo1ZE9MNWZydnprczhEN1gzT2xEU0l4VnRIekp1SVRmTVdvTWVneXdWVDVnTGl1emdHaVVVb01VUV9PblFWOEoydHdYRThWd19TdmcwajFHM1p1MlROSXJOV09lNzAzSUc0Zw?oc=5"
+  },
+  {
+   "text": "Oto Klempíř neodstoupí. Ve čtvrtek ho čeká schůzka s kritiky - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2gFBVV95cUxOVnlDQ05mQ19Qa1VueWVkXzJYWWF4YjdTNElTT3Y5WUZEYVM0WjlvMFVmc0dzM2xqTXl3bXc4STVGZFJUU01JeEE3cWZoS2Z6b1hfZnpsRHN4VTY0dFhSTXBxc2NVbXgxTWsxRDFlQTkwSU1VZWttTFJkWWRjOUNSYjY2RmdsdTcwVEs3RmVDRmJnaW5ENHRqSWVMMWhpVUl3WFZMZXpVb1Rja0lnc0FLUy1tU2hQWVZReHRSWVlXWjUyc3lYaUJjT0V4Q1ZOLXUzQ2tHUkp6cjRZQQ?oc=5"
+  },
+  {
+   "text": "„To si připadáte tak důležitým ministrem?“ Klempíř čelil Takáčovi - ParlamentniListy.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxQYkEwdXB1VWExYjhvQzRRdEtreFlYZjdjU0RVd3hOZEJ4LUdwMWh6WnVXaFRHVXpNRDA5MFpKbE5uUXBabFgxMWU0dkhVN3UxUVZZS250aE53elpJMElGZHZWU2c5V3dzSEc5Nll3STNub3lQSkV5aEUzVXBJSk1TRmx0YzE2NWUxd0hZZ0ZxMzNtSTRuSHVwN09LMWlrZlhDX3B1WHBrRlk2LTIzQ1pCbEFXdm9yVWM?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury chce zavést setkávání se zástupci kulturních oborů - České noviny\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiU0FVX3lxTE1YYzB1REpVVG5kX0E1YU5KMXZCa3pQNmJvSjBVWWZ4TUNIQVNHTGFqOG42eXFDQ3VPZnNGTGY1aUJXbVpYWnk5S0M3NnVtZk4zUkFv?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury podalo trestní oznámení na Stehlíka. Má pochybnosti o zakázkách Památníku Lidice - Echo24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiogFBVV95cUxQOFJvNVJobUNLOUFWME8wMjhrM3RVS1BOQlhnNDF3NHFxaUxoUzRFYUZvZ1M1bUd3MjVWbHdCTzQ1ZGhFYVIzWEplLUo0UVBOS21LRDVSMENGOTJiQzNVVFpUekRYWEJ6Rkp0OW5WSVRGOU41RFI0OWk0NjMzWlVCRlV2VmwzVWhVSTNOaHNveGctTkVIMVItQm5tSl95N1owQ1E?oc=5"
+  },
+  {
+   "text": "Na Klempířův pokyn. Ministerstvo kultury podalo tr... - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipwFBVV95cUxQZ0V3NTJ6cDV1cHkwaVlELUV5UkdRYTRSTDJhS2J1WUZYZS05RGI5WTgzNXhNU2d2bDRJd05XQ2E3V011bFBKeGhKSkxiTnpxZ0NHaW5nUlBDWTNDV3d5YlRoOFNaY29jWnFKa1l1ckVDNHQtSGhQN2ZSSldINWFCVjJxRnQwWWE0anBpM1M4NWRTWFhaUkM5R1NqS1pCQjZ0NDE3MjdPMA?oc=5"
+  },
+  {
+   "text": "Štěpán Mareš: Klempíř se raduje z obrovského zájmu kulturní veřejnosti - PrahaIN\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMisgFBVV95cUxPZE9QZHhpZnRmYVlrRFB6c1N2WHR6Y2UwbndtQVVHWWF5TEwxb2Z0dDZJVnNPMV9YRDJpa1hlWVFmeE4yQXI2ZU5oR2ZSNW1yTGNYWm85RHZTaDRvMko5akJaQ3RCVG41VXdFYm9nWjlOb2lnV2FJOFpLa2g3dXh5NjVNc2I5UFN6dnItd3hENV95enF4MnhMZUttTHdUTjlWVUhwWmVmLXhfOFpHMnJHT1V3?oc=5"
+  },
+  {
+   "text": "Diskuze: Klempíř radil úřadu, firma jeho ženy dodala nepoužité spoty - Odkryto.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMibEFVX3lxTE9EY3BnbXZqa0V2aFMzdnQ1cXE1S2RaSTJKbUJ0TnA0eXBpQ2ZRM0NzQTYxTkozbUcwSU1hOHNrdmNuNDJDcWJucmQ1a20wenRZSDNTakhQbFlDTEdTTGxsWk5SMkR1THVxZmRMag?oc=5"
+  },
+  {
+   "text": "Stehlík: Firma, v níž působil syn, nám dala systém jako sponzorský dar - Novinky\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipAFBVV95cUxQOFVZQThKTlU2eUlBbmtDc2xabkVxOVBhNV80bk9WdU5TdTQ1R0xlaW5nQVk1WTlIX2ZwOUVRVmNPcWpDYzhWWkZHYklSYmN6TXVOTDNHSDdJLThEMGhHSzRReDd5QVNPN0JOLUltQW5obkVVbGtHVDBYQURXOXN1dzFsY3RNSjYxMXpOMUdDbWRTT3BwSnlCWEhwQ2gtVjhqVDhYVg?oc=5"
+  },
+  {
+   "text": "5 130 000 Kč pro manželčinu firmu, spoty k ničemu a ministr káže o morálce. Klempíř má problém! - Médium.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2gFBVV95cUxNdWJzRWJiZGxxU1FsVldkcDRkUWZoM1VSS1lLQWpTNHIwQ0FMcERFb21OYlA1T2ptSGpVZlhvQWkyOE04eXNSOTNaMW0wQTFNX0c3QWpmeENyeHhrb3F0V3d0aXRXc1FnSHJ1Q2NqOHlLNzQ0T1pULTV5TnVaQzlEdjctMlZLZFJyaFhPMENCMlE3cXhkQS1NNDhlWFBlMk52YmVIdGZkSzRzb2lDZ05qREtDVUJlTTJCRF9RTGE5Q3A2QW5JdkpBZ0VTcmRtT2xVenhrbXBUbWdwUQ?oc=5"
+  },
+  {
+   "text": "Michal Nosek: Motoristé a jejich malost. Klempíř přebil Macinku trestním oznámením - Seznam\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMivwFBVV95cUxQRzhRcjhwZXNsbzBhUjNUZEpqekh2QmQzbC1IUU5IbHNjSFF2SWZkR2QtVWM2Q3NrQnNGOVpERVZpRkpwcHV6R3I0bnVnUVdreVByNVpDYXZWbFotMi1RcTczcHJiTjNfXzB2VW1HTkgweFhBbGx6NFgwNXROdHI1UEhZay1TcDNBbzFwcEhXMmR3Mklva2ZvLXpyejVMbG4zT3dNMkpScVNFekxNQlpvTWwwVFFxTHFaeEZZOVg0WQ?oc=5"
+  },
+  {
+   "text": "Zakázky za 778 tisíc korun. Ministerstvo prověří hospodaření Lidic - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2gFBVV95cUxObktpVDIyd3Jsd3ZVQUlGMmlaQUdrQkJTN2NGTHM5ald1TmxUU3BfSXpTMld2dHB5eVJGak5zNVRPX2w3cTF5a3A5aU5RTjlvbVdyekFLQmVSWUN1LVNWSExDamVPdnhtSW9sM25WcEt3STRrLXgyQmNnOEFYNkJ1a0R0Z3dtMjF6QUZBTlQzdGlCd1FITm84QlpRNDZseFY1SzRiY1dFb21oWENUcDdPVlN0UFQ3cFlsVXAwT2dDTldydzFRTHBZX0RUampPM0dCM3pOWEtEZzlIZw?oc=5"
+  },
+  {
+   "text": "Klempířův dvojí metr: Stehlíkovým slovům o vlastizradě rozuměl dokonale. U Babiše potřeboval nápovědu - Centrum.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi0gFBVV95cUxNTExhZDZnTWY0T2tySjd4aFVRcVduaGR5NlRfT19HdG1zU3dXbzU0Q3Q5dUF3ZmtST1pYemlGNUx4R1VqVE1NbDIxYnNwQzhrREJhQUx0d2pCRTF6Z084TWVCZVk2LTdXTFVRYUlZWVVoSXRWNFJYSXc1WWVnUkVnY3JqRnU5V0pLbmtieloyMnVJa3J2NUZISzFKenFMNjFRM3JWM25RZmN4dlp0VHRWSVJ2VVJsSkVhSXNzeHdwR3VnTVQ5SjA4VmtpVjlROGVUREE?oc=5"
+  },
+  {
+   "text": "Klempíř odmítá odejít: Babiš to řeší ve čtvrtek - ProSvět.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijAFBVV95cUxPR2wyNHNGcUI5blVyVkkxbUlmWC1zWU5DbFNnQnVMdWlBZFZHY3RTV0dEVDJNRjctMnFJRzJfM1NXT1FXc21nYkptNC1qNXQ3bUJNeEZJTXRFMEYwVDYwMUo1UTNMblpIWDBrOWhSZjVUTUZubEhfT3JYaHNCWlU1bWQ5VFdHNGxpMWhPeg?oc=5"
   }
  ],
  "last_digest_date": "2026-12-09"
