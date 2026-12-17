@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-16T23:35:04+00:00",
+   "last_success_at": "2026-12-17T03:32:42+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-16T23:35:04+00:00",
+   "last_success_at": "2026-12-17T03:32:42+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,7 +167,7 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-16T23:35:04+00:00",
+   "last_success_at": "2026-12-17T03:32:42+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
@@ -675,7 +675,7 @@
     "news:fdb97451c8e4dbd3",
     "news:7bcb4baa04078af6"
    ],
-   "last_success_at": "2026-12-16T23:35:04+00:00",
+   "last_success_at": "2026-12-17T03:32:42+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T23:35:04+00:00"
   }
