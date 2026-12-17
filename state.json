@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-17T03:32:42+00:00",
+   "last_success_at": "2026-12-17T10:34:10+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-17T03:32:42+00:00",
+   "last_success_at": "2026-12-17T10:34:10+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,19 +167,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-17T03:32:42+00:00",
+   "last_success_at": "2026-12-17T10:34:10+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:8e1b4e642b5f1fc9",
-    "news:0fdad0f4b747c899",
-    "news:09bfca7785de7fbc",
-    "news:2b2acef8b7bb0723",
-    "news:c58dc3bfbe499dc0",
-    "news:0799d7ce27093147",
     "news:59a4c09070f885ac",
     "news:7a3e3a00c87b7707",
     "news:e7b560c1bd2d1776",
@@ -673,11 +667,17 @@
     "news:4058ce5338deb3f7",
     "news:e87ed87a1e02fb50",
     "news:fdb97451c8e4dbd3",
-    "news:7bcb4baa04078af6"
+    "news:7bcb4baa04078af6",
+    "news:48ebb776fdcb8584",
+    "news:1c6b74134a286212",
+    "news:42ffd13dd82d04c0",
+    "news:a25fdc498bec0eaf",
+    "news:8db72d6a7600518e",
+    "news:515fae8a68ae6380"
    ],
-   "last_success_at": "2026-12-17T03:32:42+00:00",
+   "last_success_at": "2026-12-17T10:34:10+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-16T23:35:04+00:00"
+   "last_new_item_at": "2026-12-17T10:34:10+00:00"
   }
  },
  "digest_queue": [
@@ -710,6 +710,15 @@
   },
   {
    "text": "„Zlejch starejch dědků je plnej svět.“ Jaký byl rok Oty Klempíře v čele ministerstva kultury - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxOeFJHWmotRUhERUhXNUZrNFFhaUZzbDlyN2k4aHBXOC1DYWJGZ0xBZWxJQ2U5elAwT0o2Z2xPQ1c4bTlPSE1XV1R1eWZQUmJ4b2ZPVFhnNGpVZl9IQmNCM29vNTZXNlRnRUVBOVEwcHlLQ2h4bmJhVGo1bWc3M3FBWkhHcDM3SXd5REhHRV9jb2FFa1ZvOEZDVWhJODMwOFhfbXljMnRtZEU1RFk3UXZVQ0JySXBMUXc?oc=5"
+  },
+  {
+   "text": "Zástupci kultury dorazili za Babišem. Ministr Klempíř ztratil jejich důvěru - iDNES.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMivgFBVV95cUxOSVU1eWxQRjRlemNTU0E2WDhucEk2bmFTOEd6bW8xbktEQjVudkdVVEdteTVjdDJFc3BncHUxTDllM3VqLWQyY2cwUDE1UDh4ZFQ4WDRZMUpqNFowSlhDUVFab09PQkFjUE4wMENSUTdhYUJkd3BGRm80QWJ4U21taGtnN2xMY3AzTXZ0QXZFN0hyMG1QUWNmRnk1LV8wWFdDb2ZWWUZFZGV5VEcyUTE4Z21WZURZQlk5bk8xVFNR?oc=5"
+  },
+  {
+   "text": "Ota Klempíř odejít nechce, o jeho setrvání dnes jedná Babiš - Frekvence 1\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxOMVRla1FiUkFXUU16VGZ2QVA2Z0VJX0M2Wm5KMjZnbU4yM2locXRZWExWU19DLWhlaEZFTjRlVVRNRmc0cFJFbU8zRFJDSlJOZUNCVENBT2VORFdzMDVpUmw0S1lsbVd2VG16WGVvNGVBSG15NUlLQU0zM0R5QWVMZlQ1Rmk4a3VxUjJuN3p3Mml6YkEyVFJWc2JGYTVUNlI3d0JmX2NXdGFyNXlDNzV5c0NHM2J0WFU?oc=5"
+  },
+  {
+   "text": "Klempíř podal kvůli zakázkám v Lidicích trestní oznámení. Šikana, brání se Stehlík - Rádio Impuls\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMinAFBVV95cUxQRVdzdHNqNGE2SmhiZUlWQmo4VVhfZDU3WndJU19ITzZmZ0g1ZlZETDdsYXhpX0Z3WGJfWW9QWHpSSDFJT1VkNlV3Wk9xMEFDVXJMdEhmVFVmazg5OFRHY3lUM1ltZ3AwMlR2b29iVHdaUVMtR0oteFV5LWtxM0NQZkhOYXhEVVZSNXhSSW94SmltMTJFZ0kxbzVUbEE?oc=5"
   }
  ],
  "last_digest_date": "2026-12-16"
