@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-17T10:34:10+00:00",
+   "last_success_at": "2026-12-17T16:56:31+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-17T10:34:10+00:00",
+   "last_success_at": "2026-12-17T16:56:31+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,25 +167,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-17T10:34:10+00:00",
+   "last_success_at": "2026-12-17T16:56:31+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:59a4c09070f885ac",
-    "news:7a3e3a00c87b7707",
-    "news:e7b560c1bd2d1776",
-    "news:3fdcfa0832376196",
-    "news:a95fca8dffb6e9fc",
-    "news:699b540fdfebf219",
-    "news:d07560da27a34054",
-    "news:ddc55ee55e2879a5",
-    "news:7d58b84db8b8b2a1",
-    "news:df38736508e9389d",
-    "news:b80dca10bf5ac7c2",
-    "news:9a2c3967d0111cd9",
     "news:77a8649b94c5cfe3",
     "news:2a3170fd1025a0ea",
     "news:02d1e69f2a1783c6",
@@ -673,11 +661,23 @@
     "news:42ffd13dd82d04c0",
     "news:a25fdc498bec0eaf",
     "news:8db72d6a7600518e",
-    "news:515fae8a68ae6380"
+    "news:515fae8a68ae6380",
+    "news:549f6142e27dd2ae",
+    "news:01cca276a3e637d8",
+    "news:ed5ccfb995b59ef7",
+    "news:af24c2aefa9cba6d",
+    "news:1940cb7dd8f9f613",
+    "news:bcb7f81f23b36cf4",
+    "news:7f4bd70368b217ac",
+    "news:877fe95b67f0127d",
+    "news:87b06eea434e9d5a",
+    "news:99b4a15836891a1f",
+    "news:4016dd58197f673e",
+    "news:7cfd22c903475b47"
    ],
-   "last_success_at": "2026-12-17T10:34:10+00:00",
+   "last_success_at": "2026-12-17T16:56:31+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-17T10:34:10+00:00"
+   "last_new_item_at": "2026-12-17T16:56:31+00:00"
   }
  },
  "digest_queue": [
@@ -719,6 +719,24 @@
   },
   {
    "text": "Klempíř podal kvůli zakázkám v Lidicích trestní oznámení. Šikana, brání se Stehlík - Rádio Impuls\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMinAFBVV95cUxQRVdzdHNqNGE2SmhiZUlWQmo4VVhfZDU3WndJU19ITzZmZ0g1ZlZETDdsYXhpX0Z3WGJfWW9QWHpSSDFJT1VkNlV3Wk9xMEFDVXJMdEhmVFVmazg5OFRHY3lUM1ltZ3AwMlR2b29iVHdaUVMtR0oteFV5LWtxM0NQZkhOYXhEVVZSNXhSSW94SmltMTJFZ0kxbzVUbEE?oc=5"
+  },
+  {
+   "text": "Zástupci kultury dál chtějí, aby skončil Klempíř. Vládě teď ale dají vydechnout - Seznam Zprávy\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuwFBVV95cUxOWmNhMnBFZ0cyX1pDdEZlY0IwMWVucE9rYnNFV0VPZFQ5MWhlUmtRV2laSDZkWGlRRHRETC1WMUxhUlhCRm9jQm9WLUZoRGs2RVZZT0hPSEZ5V0FHRWZMdDNmU3luRWRSYjJmOHdnLTB3bzBBdlFfcXlWOXVrdFVLRFhpTHFMblRBay1TSGh5Y1gtclFuQVZJbG85Y3BVMDU5dXNmZ3NQdmpEdVctbE53XzdjRDlnRXFzRFhn?oc=5"
+  },
+  {
+   "text": "Organizace po schůzce na úřadu vlády trvají na odchodu Klempíře - České noviny\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnVVUHQzYmFqaXZ4ZnJoLXdrMU9LN2loUVlkeEx0SzY1WDJEZUVDQV9POHNLeG5LcllQajB6ZVM2RXlJWjIzUmNEUDVfbUtrTDZnTzdpNkNPVGJDM1plcGVTSGxDS0s3SmVmS0wta3FLT2NGUGZmd2g2LVJpMUlrb0ZxeDgzTlphU3NvU0pGUjhPQXUtcGxLNUFpeEp1YnpuQllNd3BUZ2I?oc=5"
+  },
+  {
+   "text": "Na Úřad vlády dorazilo deset zástupců kultury, chtějí konec Klempíře - Frekvence 1\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxPMFhocWRoVVJrT1pHalR6Vl9ubXBxS3k1RlFpbnZwNl9sc2lTRkpUbFRXZ3g5R1pGczRkWmJIQXlaTVVaSVg1TmNrTTFWRWNza3ljN1ZkeEF4Z0VMUE40cUFtcWVWekVrVnN1LWltcW44LXE3aWdhLXRsdGxQOEk3Z2s0Njc4bHNSY04wUHIzOWZ0SEpYc0hqMkhCRnlIcTNmLWFPSE10R3l4bFAyUlFQYWdkdHNpY0k?oc=5"
+  },
+  {
+   "text": "Francouzské ministerstvo kultury stanovuje pravidla pro zveřejňování využití AI při financování umění - Unite.AI\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimgFBVV95cUxNcnQ3cjhsdk5lQU9sd2JKVll6QXdUeS1sdWFoZlF4RVR6eTV1cWxTc3JGSmNmRDg5clJCeE1iSVF0aDljaGxUa3NwN29vU1JUWlUtaXRIalFOQzFCU21CdkVpSFljcHdkNzdvcklMR3pHcm5PMUs0OTFQYm1OZjd1YnhyNWEzdk5BWlpUSUt3TjlZNmRQZkw5a193?oc=5"
+  },
+  {
+   "text": "Zástupci kulturních organizací zamíří za Babišem. Jednání s Klempířem podle nich nepřináší výsledky - iDNES.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizwFBVV95cUxQN3dfR25Wek51aFpNNnRiNHpid3VlVHdLVW1pcWhHa0hIaXVyLUpyYmYxWTU2WHE2NGxYZjc4NnA3WEYtZmpHR3hNZDZsZWxxa0R6YlBNMVIxQWVucmJUSjBDS2V4V2g5c1FHbkFSWjRwb04zQzNjUUdCTEgzM0Vpckp0eVMwN3hWeE0xbGJKalhCMWsyU2pESGJqTXkzZG4zZGg0Rllzd3M1aGdIYVh2V3BkZzh0amhPS191dm4yRkNXNjYzWWdEdDhHSzV2dDQ?oc=5"
+  },
+  {
+   "text": "Dan Bárta: Klempířovo výsměšné flusání z balkonu ve třetím patře, kam nikdo nemůže, je ubohé - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxPVjBOcFpuSjdMLV9FRlhpdXp0ekJ0T0J5LVdOaDI0WVdXTEVtN25vX085ZkVrVGxzWnJMeHp2VGVraXBVenpRTUNIUTQzdlNVa3k1N3plWlVTYk52a3RiQ2hkSWR1YlY2QkgtSTlOaDVPcGdLQzlQNGlULXdQQ2NmY3JVR1pzRlk2Y3A4Y1J3dGEyQjRjSnl1N3VQSG5HMmNCbGNubWllXzd3SUNDQnFQQkh0ekZfQTA?oc=5"
   }
  ],
  "last_digest_date": "2026-12-16"
