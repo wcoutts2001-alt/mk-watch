@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-17T16:56:31+00:00",
+   "last_success_at": "2026-12-17T20:57:34+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-17T16:56:31+00:00",
+   "last_success_at": "2026-12-17T20:57:34+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,21 +167,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-17T16:56:31+00:00",
+   "last_success_at": "2026-12-17T20:57:34+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:77a8649b94c5cfe3",
-    "news:2a3170fd1025a0ea",
-    "news:02d1e69f2a1783c6",
-    "news:fae8133acc4e47b5",
-    "news:35a7c39db4dc090f",
-    "news:66a5e4f60584ae81",
-    "news:6159799204b87303",
-    "news:dd5a8b5edaf0344c",
     "news:b634194afb514c58",
     "news:d6d4f081c2d3daab",
     "news:3c4d6456d627154e",
@@ -673,71 +665,21 @@
     "news:87b06eea434e9d5a",
     "news:99b4a15836891a1f",
     "news:4016dd58197f673e",
-    "news:7cfd22c903475b47"
+    "news:7cfd22c903475b47",
+    "news:8f90b5e37fa46da6",
+    "news:3bbccf6d7bbb4fa2",
+    "news:f4147d43ca5b913e",
+    "news:38fc71067330e130",
+    "news:52bfa0adc97bde68",
+    "news:678947bc43ac1fb9",
+    "news:81dd1f05fcf972e2",
+    "news:66fb4343b2e3f1a5"
    ],
-   "last_success_at": "2026-12-17T16:56:31+00:00",
+   "last_success_at": "2026-12-17T20:57:34+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-17T16:56:31+00:00"
+   "last_new_item_at": "2026-12-17T20:57:34+00:00"
   }
  },
- "digest_queue": [
-  {
-   "text": "Hodnocení v průzkumech mě motivuje ke zlepšení. Budu daleko víc poslouchat lidi z oboru, říká Klempíř - iROZHLAS\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizAFBVV95cUxPQXo5VllER2VGVzZZYVFYNHNOdVVZYThVQndWOEhhamQ2OGxucFpZWnZWNFVYTWpFcGNfRUZxQ3FNWDlKbVhlLUJtZnNnRWUxOU92ZDBteWl0U202emRFamk5ZW1uRllqRldZZXREV3FzNElRVW01bWRfNzBpTGxqZTNvRmhLaktfTmIwRFBTUlB0bUMtajIyYnFCYzlScnBNOVFXQlk4R3NTTV80N2FRdWZzU24tbnN2cUUtRTVhNnZoRG03UlNJNXNSUDk?oc=5"
-  },
-  {
-   "text": "Fungování koalice narušuje vzájemná nedůvěra, popsal Talíř. Klempíř má chuť trestat - TN.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixwFBVV95cUxQZFlaLS0zTy13TmxsUjhYWGJMMkdmT1hpdWNWbFROVk5GWjN5M2ZjbkhmOGFkWXRFQ0lfckRKRUVrSkxSZ28wa1J2SXZxeHNsY1VMMjNBd3N5ZVpNRTRUWnRfSFlGcjJYUlpnZThTd1htSGN6S1FIcHVUSml2VU52SmxMeWlSdllBeGxEUy1MVGZURnRmVXZqNVZiYW5ENTI4MVFQWEpKOXY0LTlRSldreF9vY1BOR2Z0Y1k4T2I4NGo4cktINTJJ?oc=5"
-  },
-  {
-   "text": "Hodnocení v průzkumech mě motivuje ke zlepšení. Budu daleko víc poslouchat, avizuje Klempíř (audio) - Zprávy Kurzy.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixgFBVV95cUxOUlVEb1N3Z0x1SVFndmZNbkpFcFFRaE1YZHg5OUpJZXRLajZuc3Jfa2QtYktMMjM1Y0NQcVZhOTR4MUFqVThHWnlHbGJHbWhaV1NNN2E0M3MxVDVZOXZDYzhYbzNqOUJaOGRNcTBQV3N4Yl91QkNSM1hPRnEwekstc3ZIWWRpZ196Si1YeXJHbmEzczQ0QTVzQWpDX1cwcE95VUIyckpMdEdxemsxOXBqNnFmVDdpeUFfbVU1ZThzQ3ZQbTdlTnc?oc=5"
-  },
-  {
-   "text": "Klempíř: Památníky Terezín a Lidice se nesloučí - Seznam\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikgFBVV95cUxQRWVJOFBrUHplcWNVdGpXRGpTa19ocUxjTGRMMlJIRkVZOUV3UHh3azRMODE2MWFiU05fRV9tb3N6TzZGT2FrUkNMUFJaV1dqMklhY1dsRThBZnFuNzBmSjUzZ05SVmd0TEJkNGNJRGZrWU85ZjVmdEF6OG9pUVk0Qi05LTl6RGN6Yi1Ya0tuRVhvZw?oc=5"
-  },
-  {
-   "text": "Ministerstvo kultury vyzvalo zástupce sektoru k zapojení do pracovních skupin. „Předstíraný dialog odmítáme,“ reagují - Taneční aktuality\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi5wFBVV95cUxNWE1ZVDFjNkRnemU2QzdiT0dfdGxlQ3E0TzJ2TlhMWThUTXZpa2N1N09VQk1TLV9TSjR6OXdneEpvMFRGR3RDYTVza0Z2MjA5NzVhbFMzQXFNUklOUFRDYi1EdmRWNTh1emZjZ0VnemxsSU44Y3NjUUZzcFB2MDlUS1BpTVV3YndmdkRCM25uUXlhWkZtdE9kTmJGdE1qb19pd2NCTzJDS0JzWmRuYlpzUXhVODAxXzExMGRnN1lxRVI0bzAxaXNLVV9OLTRybWJUTGx4N2ZCUEdDQ2Q5NWpyOHVJVmFhV2s?oc=5"
-  },
-  {
-   "text": "Klempíř podal trestní oznámení na Stehlíka. A připomněl vlastní zakázky - Seznam\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMisgFBVV95cUxNWkU4WjJUSXp5dEVIMFhNb19GMlFPazYtWGNSbmJaMEVRYkR2SVpWZXNTM29NSjdLUjhLb2Y4STZEQ01wSks3SUtneXZyV3JLbm9uQXVWMmpIeU4xNDBxQWhYYmdGRE8ybm1ZRTA2MkVob3VmdDN3WmVieDZVY2VYMmZUQ3I0UG13U0ZwbXAyZ195OFg1Y0ZjMFFQV196b0lIbGxndkVlRXlraFFyTWxXeG9B?oc=5"
-  },
-  {
-   "text": "Foto: Oto Klempíř - hrobař kultury? - Seznam\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiY0FVX3lxTE5FUENtQXp3SHRzTHNkT0s1dEI4UHlBdDMyT0xyWnpjZUJWamtwbV9pRUtyVXdWNTJ0dW5aeXRPYy1FZ3NhTUh0d1hEejkxWlFHcVpqLU0xWDdFMmxWX1BSaTFOSQ?oc=5"
-  },
-  {
-   "text": "Klempíř překvapivě otáčí. Po Stehlíkově vyhazovu vzal zpět změnu u památníků - Seznam\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuAFBVV95cUxQT2hJRjBKd2pxRUdqdy1mMjVOUlpvVXdsdXdrQzNRVklxVUo0YmFYWS1BTklPSlNWdC1UdmpoMDVjWlN6T1lNeE9MLVVqM2hmTE5aaVJZc3BDeFVQdVRET0dzdWhBcUN1VkpIT1dFTDAteFJ2eE13dVJGd08wSHJHOFF0Z1ZMb3pHWnhXUVJNZFhuWWRxMFIyTWx4R2UyVy1CdF9HcGpRZllGZW12azgyTXRnVXJzaWhl?oc=5"
-  },
-  {
-   "text": "Kulturní organizace dnes chtějí mluvit s Babišem o Klempířovi - České noviny\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipwFBVV95cUxOdllTcnNwekpyamtnQlU4WEkwQjNJWlRDaUVMcWpxOUFSR3pjVXdacXpUcDZlOW16MktRdzZaQXE1eUJXWnctU3dNRmRDXzBLbWRQT0FHUm1wOXpubmUzWnMtejFGQ3NWN3dRVjVFaFkyUkpqUWJIVGhyWkxDMG1sWWhaTW4wTTI3dlNkUDFER3NNQ0pJSWlkZU5UampqQ2l1bEUtQVBhbw?oc=5"
-  },
-  {
-   "text": "„Zlejch starejch dědků je plnej svět.“ Jaký byl rok Oty Klempíře v čele ministerstva kultury - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxOeFJHWmotRUhERUhXNUZrNFFhaUZzbDlyN2k4aHBXOC1DYWJGZ0xBZWxJQ2U5elAwT0o2Z2xPQ1c4bTlPSE1XV1R1eWZQUmJ4b2ZPVFhnNGpVZl9IQmNCM29vNTZXNlRnRUVBOVEwcHlLQ2h4bmJhVGo1bWc3M3FBWkhHcDM3SXd5REhHRV9jb2FFa1ZvOEZDVWhJODMwOFhfbXljMnRtZEU1RFk3UXZVQ0JySXBMUXc?oc=5"
-  },
-  {
-   "text": "Zástupci kultury dorazili za Babišem. Ministr Klempíř ztratil jejich důvěru - iDNES.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMivgFBVV95cUxOSVU1eWxQRjRlemNTU0E2WDhucEk2bmFTOEd6bW8xbktEQjVudkdVVEdteTVjdDJFc3BncHUxTDllM3VqLWQyY2cwUDE1UDh4ZFQ4WDRZMUpqNFowSlhDUVFab09PQkFjUE4wMENSUTdhYUJkd3BGRm80QWJ4U21taGtnN2xMY3AzTXZ0QXZFN0hyMG1QUWNmRnk1LV8wWFdDb2ZWWUZFZGV5VEcyUTE4Z21WZURZQlk5bk8xVFNR?oc=5"
-  },
-  {
-   "text": "Ota Klempíř odejít nechce, o jeho setrvání dnes jedná Babiš - Frekvence 1\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxOMVRla1FiUkFXUU16VGZ2QVA2Z0VJX0M2Wm5KMjZnbU4yM2locXRZWExWU19DLWhlaEZFTjRlVVRNRmc0cFJFbU8zRFJDSlJOZUNCVENBT2VORFdzMDVpUmw0S1lsbVd2VG16WGVvNGVBSG15NUlLQU0zM0R5QWVMZlQ1Rmk4a3VxUjJuN3p3Mml6YkEyVFJWc2JGYTVUNlI3d0JmX2NXdGFyNXlDNzV5c0NHM2J0WFU?oc=5"
-  },
-  {
-   "text": "Klempíř podal kvůli zakázkám v Lidicích trestní oznámení. Šikana, brání se Stehlík - Rádio Impuls\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMinAFBVV95cUxQRVdzdHNqNGE2SmhiZUlWQmo4VVhfZDU3WndJU19ITzZmZ0g1ZlZETDdsYXhpX0Z3WGJfWW9QWHpSSDFJT1VkNlV3Wk9xMEFDVXJMdEhmVFVmazg5OFRHY3lUM1ltZ3AwMlR2b29iVHdaUVMtR0oteFV5LWtxM0NQZkhOYXhEVVZSNXhSSW94SmltMTJFZ0kxbzVUbEE?oc=5"
-  },
-  {
-   "text": "Zástupci kultury dál chtějí, aby skončil Klempíř. Vládě teď ale dají vydechnout - Seznam Zprávy\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuwFBVV95cUxOWmNhMnBFZ0cyX1pDdEZlY0IwMWVucE9rYnNFV0VPZFQ5MWhlUmtRV2laSDZkWGlRRHRETC1WMUxhUlhCRm9jQm9WLUZoRGs2RVZZT0hPSEZ5V0FHRWZMdDNmU3luRWRSYjJmOHdnLTB3bzBBdlFfcXlWOXVrdFVLRFhpTHFMblRBay1TSGh5Y1gtclFuQVZJbG85Y3BVMDU5dXNmZ3NQdmpEdVctbE53XzdjRDlnRXFzRFhn?oc=5"
-  },
-  {
-   "text": "Organizace po schůzce na úřadu vlády trvají na odchodu Klempíře - České noviny\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnVVUHQzYmFqaXZ4ZnJoLXdrMU9LN2loUVlkeEx0SzY1WDJEZUVDQV9POHNLeG5LcllQajB6ZVM2RXlJWjIzUmNEUDVfbUtrTDZnTzdpNkNPVGJDM1plcGVTSGxDS0s3SmVmS0wta3FLT2NGUGZmd2g2LVJpMUlrb0ZxeDgzTlphU3NvU0pGUjhPQXUtcGxLNUFpeEp1YnpuQllNd3BUZ2I?oc=5"
-  },
-  {
-   "text": "Na Úřad vlády dorazilo deset zástupců kultury, chtějí konec Klempíře - Frekvence 1\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxPMFhocWRoVVJrT1pHalR6Vl9ubXBxS3k1RlFpbnZwNl9sc2lTRkpUbFRXZ3g5R1pGczRkWmJIQXlaTVVaSVg1TmNrTTFWRWNza3ljN1ZkeEF4Z0VMUE40cUFtcWVWekVrVnN1LWltcW44LXE3aWdhLXRsdGxQOEk3Z2s0Njc4bHNSY04wUHIzOWZ0SEpYc0hqMkhCRnlIcTNmLWFPSE10R3l4bFAyUlFQYWdkdHNpY0k?oc=5"
-  },
-  {
-   "text": "Francouzské ministerstvo kultury stanovuje pravidla pro zveřejňování využití AI při financování umění - Unite.AI\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimgFBVV95cUxNcnQ3cjhsdk5lQU9sd2JKVll6QXdUeS1sdWFoZlF4RVR6eTV1cWxTc3JGSmNmRDg5clJCeE1iSVF0aDljaGxUa3NwN29vU1JUWlUtaXRIalFOQzFCU21CdkVpSFljcHdkNzdvcklMR3pHcm5PMUs0OTFQYm1OZjd1YnhyNWEzdk5BWlpUSUt3TjlZNmRQZkw5a193?oc=5"
-  },
-  {
-   "text": "Zástupci kulturních organizací zamíří za Babišem. Jednání s Klempířem podle nich nepřináší výsledky - iDNES.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizwFBVV95cUxQN3dfR25Wek51aFpNNnRiNHpid3VlVHdLVW1pcWhHa0hIaXVyLUpyYmYxWTU2WHE2NGxYZjc4NnA3WEYtZmpHR3hNZDZsZWxxa0R6YlBNMVIxQWVucmJUSjBDS2V4V2g5c1FHbkFSWjRwb04zQzNjUUdCTEgzM0Vpckp0eVMwN3hWeE0xbGJKalhCMWsyU2pESGJqTXkzZG4zZGg0Rllzd3M1aGdIYVh2V3BkZzh0amhPS191dm4yRkNXNjYzWWdEdDhHSzV2dDQ?oc=5"
-  },
-  {
-   "text": "Dan Bárta: Klempířovo výsměšné flusání z balkonu ve třetím patře, kam nikdo nemůže, je ubohé - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxPVjBOcFpuSjdMLV9FRlhpdXp0ekJ0T0J5LVdOaDI0WVdXTEVtN25vX085ZkVrVGxzWnJMeHp2VGVraXBVenpRTUNIUTQzdlNVa3k1N3plWlVTYk52a3RiQ2hkSWR1YlY2QkgtSTlOaDVPcGdLQzlQNGlULXdQQ2NmY3JVR1pzRlk2Y3A4Y1J3dGEyQjRjSnl1N3VQSG5HMmNCbGNubWllXzd3SUNDQnFQQkh0ekZfQTA?oc=5"
-  }
- ],
- "last_digest_date": "2026-12-16"
+ "digest_queue": [],
+ "last_digest_date": "2026-12-17"
 }
