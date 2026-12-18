@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-18T00:16:18+00:00",
+   "last_success_at": "2026-12-18T05:43:13+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-18T00:16:18+00:00",
+   "last_success_at": "2026-12-18T05:43:13+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,15 +167,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-18T00:16:18+00:00",
+   "last_success_at": "2026-12-18T05:43:13+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:b34b6f16c56a6889",
-    "news:5db31d0708151e53",
     "news:ddb825fca5a6be17",
     "news:a1627ed8f619a804",
     "news:98bb1d0133d7c97a",
@@ -673,16 +671,24 @@
     "news:66fb4343b2e3f1a5",
     "news:0a421cc65ef96b85",
     "news:175f5074d59d44bc",
-    "news:31eac22787cc1718"
+    "news:31eac22787cc1718",
+    "news:e4cfe0f3c5e5d904",
+    "news:fe3d87a0a8729db3"
    ],
-   "last_success_at": "2026-12-18T00:16:18+00:00",
+   "last_success_at": "2026-12-18T05:43:13+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-18T00:16:18+00:00"
+   "last_new_item_at": "2026-12-18T05:43:13+00:00"
   }
  },
  "digest_queue": [
   {
    "text": "Diskuze: Klempíř chce, aby ho lidé nesoudili podle muziky. Je prý špatný i jako ministr a člověk - Reflex.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiUEFVX3lxTE9vQy1SWm1rR0Flb2dVMEItMTE4Sk15cXkxZkhrTkZfbHlxRkxUbjJUcFhWV3VrWGFYNmw2N2xjYlQyTkdMdmJ1a29UamUwb3VY?oc=5"
+  },
+  {
+   "text": "Památníky Lidice a Terezín se nesloučí, řekl Klempíř. Oznámil i náhradu za Stehlíka - iDNES.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixgFBVV95cUxPaFZOajNBUG93aGZ4bFkwZF8tZk1qMzRXdVZWUlVHcjBGd3M4VVRXd20zekhOanlvRXRLcHlUdi01TWd2c1dpdzdEOEJPVTNrY1VOX215ZHZRQzFYcW44TFMyNTNmb0NvRGlpMWlUaGo2cGZXMGlyVVZ1bTR3TG5RX0xzTUV3dHlnbFhzQnRTVVRxV1lJVzlTeW10a21OY2JmZnZCaTF6S1NkbnRzOWhiQlBMZndyNGh6WmVxRkh6OTZ6WGY1MlE?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury, sportu a cestovního ruchu se v roce 2027 zaměří na plnění klíčových úkolů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMisAFBVV95cUxONGVhdk1CS2o1MWprT0ZaZVFONHg2dlo3Q3VzVHY5UmUzRVJlZTVPb1RRNlA4OV9ZSjFubkgzQVItWlZlQ1JMVElKNlRMT3EzR2ptb2dmdXpPMlFENFRQc0hhamJKaHY2M0EtT2hNUkxwZ3JzRzFpYjJKaUUtbzRtbkItNERLN0FpT2U1UkI1TVJNVTIzSWVOZHVoNkloWUw3S1UzbVB6bHVnSk5XcHNETA?oc=5"
   }
  ],
  "last_digest_date": "2026-12-17"
