@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-18T05:43:13+00:00",
+   "last_success_at": "2026-12-18T11:38:06+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-18T05:43:13+00:00",
+   "last_success_at": "2026-12-18T11:38:06+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,18 +167,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-18T05:43:13+00:00",
+   "last_success_at": "2026-12-18T11:38:06+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:ddb825fca5a6be17",
-    "news:a1627ed8f619a804",
-    "news:98bb1d0133d7c97a",
-    "news:0c3e0d1cd444071e",
-    "news:a39a9ad7a1a22ead",
     "news:c84c3bc39232d216",
     "news:fa3bbc0723730632",
     "news:ad415412ebe8ae7e",
@@ -673,11 +668,16 @@
     "news:175f5074d59d44bc",
     "news:31eac22787cc1718",
     "news:e4cfe0f3c5e5d904",
-    "news:fe3d87a0a8729db3"
+    "news:fe3d87a0a8729db3",
+    "news:86590d0d523f89b8",
+    "news:98b1e3dba069f56b",
+    "news:01a1689978bc8200",
+    "news:0f199ad8b08c9df7",
+    "news:b6a7c9e39502dc67"
    ],
-   "last_success_at": "2026-12-18T05:43:13+00:00",
+   "last_success_at": "2026-12-18T11:38:06+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-18T05:43:13+00:00"
+   "last_new_item_at": "2026-12-18T11:38:06+00:00"
   }
  },
  "digest_queue": [
@@ -689,6 +689,15 @@
   },
   {
    "text": "Ministerstvo kultury, sportu a cestovního ruchu se v roce 2027 zaměří na plnění klíčových úkolů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMisAFBVV95cUxONGVhdk1CS2o1MWprT0ZaZVFONHg2dlo3Q3VzVHY5UmUzRVJlZTVPb1RRNlA4OV9ZSjFubkgzQVItWlZlQ1JMVElKNlRMT3EzR2ptb2dmdXpPMlFENFRQc0hhamJKaHY2M0EtT2hNUkxwZ3JzRzFpYjJKaUUtbzRtbkItNERLN0FpT2U1UkI1TVJNVTIzSWVOZHVoNkloWUw3S1UzbVB6bHVnSk5XcHNETA?oc=5"
+  },
+  {
+   "text": "Neužil: Mezi námi je stejně hajzlů jako v celé společnosti. Ministerstvo kultury funguje na principu lezení do zadků - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2AFBVV95cUxONWhyb25tWE5uRHBabjRpZUVWX3FGZTRNN19zMHVid2NKdnZzWEhyVEZBYkVOekFGU0NNU0JaY0dta3h5Z0NzY01QcW45ZGl6SHBERzBkb2drVFFzQTNnTUhGQVNVX0dCekJLNUh2cDF0RjJkeGticlZ1dkc1SGFsSGlFQ2xxb1FNRXAydzBFQTA3dkltTzRTSXhkR2lSSk8wRk9RTGF5ZVgxMk5oUGF2TmhMZ1ZaOHk1TTZhZ3pvZWx3TG4xMl8xSFF0THlXQ3o3cFZISG5Kb0k?oc=5"
+  },
+  {
+   "text": "Lída Rakušanová: V bludném kruhu - mujRozhlas\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMif0FVX3lxTE1uY3JiZ2pQUVVvMjY2dE9QMHh1LXVxaDQ3dWltZmliYVpneVY1QjJZTTFWMWxaVlJOYnRVdGhFdTZ3ZlJKeGtyRjloMEd6MEJvb0c0QlpWWm1aSVJFOVVkOG11cThqR0lJa3JET1dSQUxLbnNxMXRKajdHRXNKRW8?oc=5"
+  },
+  {
+   "text": "Výši příjmů ČT a ČRo od státu určí Babiš, uvedl Klempíř - Seznam\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMingFBVV95cUxNWFF6UVF6bHNRbWNwV2gtdTN4VDdnQlljZVFKZG4xMVpXUlhDV2had0lDOS1hak5mZEdDd1pzSFpxNE9PR0ltdDl0X0tWc09BWGo4Nk90YW1sZV9WbEpkcU9XeHZSdnZMMURPYXhtdHVfQXJSY0VaZEtaOEZSWlBiZGJpYXBpX0NFSUhRZ0J1Ni1FU2doV1VrQnlJSmNRQQ?oc=5"
   }
  ],
  "last_digest_date": "2026-12-17"
