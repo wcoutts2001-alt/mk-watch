@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-18T11:38:06+00:00",
+   "last_success_at": "2026-12-18T16:55:45+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-18T11:38:06+00:00",
+   "last_success_at": "2026-12-18T16:55:45+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,19 +167,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-18T11:38:06+00:00",
+   "last_success_at": "2026-12-18T16:55:45+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:c84c3bc39232d216",
-    "news:fa3bbc0723730632",
-    "news:ad415412ebe8ae7e",
-    "news:58e8a3947480372a",
-    "news:b1ab6a3a10d0aefb",
-    "news:15782718a27e2348",
     "news:8e36affd7862ba15",
     "news:cb5b9fa41938e918",
     "news:e0ec1c618b53fc48",
@@ -673,11 +667,17 @@
     "news:98b1e3dba069f56b",
     "news:01a1689978bc8200",
     "news:0f199ad8b08c9df7",
-    "news:b6a7c9e39502dc67"
+    "news:b6a7c9e39502dc67",
+    "news:d48748a76d5d7734",
+    "news:848c33571303dd2a",
+    "news:366a2f23e4ed0dc3",
+    "news:8cadbdfd89ffddce",
+    "news:25581fb690dde7a7",
+    "news:cb4ed84c4647c925"
    ],
-   "last_success_at": "2026-12-18T11:38:06+00:00",
+   "last_success_at": "2026-12-18T16:55:45+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-18T11:38:06+00:00"
+   "last_new_item_at": "2026-12-18T16:55:45+00:00"
   }
  },
  "digest_queue": [
@@ -698,6 +698,21 @@
   },
   {
    "text": "Výši příjmů ČT a ČRo od státu určí Babiš, uvedl Klempíř - Seznam\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMingFBVV95cUxNWFF6UVF6bHNRbWNwV2gtdTN4VDdnQlljZVFKZG4xMVpXUlhDV2had0lDOS1hak5mZEdDd1pzSFpxNE9PR0ltdDl0X0tWc09BWGo4Nk90YW1sZV9WbEpkcU9XeHZSdnZMMURPYXhtdHVfQXJSY0VaZEtaOEZSWlBiZGJpYXBpX0NFSUhRZ0J1Ni1FU2doV1VrQnlJSmNRQQ?oc=5"
+  },
+  {
+   "text": "Památníky Terezín a Lidice ministerstvo kultury podle Klempíře nesloučí - Kladenský deník\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiswFBVV95cUxON2h6aFlWUWJSUTI0dVI4aGtwY1locGJSelIzbkFBcnl3Q0t1MWVvaEhIN1dnOHpOaHlZV3dhZ3JMT2MwajRzd3JpMVdwRWxpWWQtaG9aUDc4VG5DVmJNV0xuRS1QUThEOXVrdG9VZ0o2YzB5ZlNkN0g0T0p3Mi1xdWJNd3VSaWYxUzUwVHpXS0d3VzlWTEhmTFdFOVF6NW5ScGgwdHpxUGFwdmJoWjNOTTZkOA?oc=5"
+  },
+  {
+   "text": "„Odcházíme s nepořízenou.“ Zástupci kulturní veřejnosti se sešli s ministrem kultury Klempířem - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitAFBVV95cUxOeWlBcFZVTnQwWXhid1JHbHhNVTdmdE9uOE5LUW5jc3RobHlJSktFQ1dVczBYUURsZU5KS3lkR2R0Zy1HYkZfY3I0MzQ2TnhyQmZ2SW8weW45TldzRnZXSnZBT21TOEJoa3NwNWFFV040V1dvMzMtVzdBdnNOTGhUYVAwZkxWZWdnTEg0ekZPa2ZYVV9sbEF2WFowUzYybkhpYWl6bUNTSkEtNDZBTVVWWXE4Q2c?oc=5"
+  },
+  {
+   "text": "Klempíř nemůže pokračovat ve funkci, říkají zástupci kulturních organizací. Babiš chce věc řešit na koaliční radě - Seznam\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi6AFBVV95cUxQQXl0Y3pxX0YySzkzRXVYbFhldWppbS16MnlJY2JkSUxKQjQwNDVPbEFFRS1UUVVMOFFKWFpxN19wOThmTXUzcmZfbXhiR3FJYmZJdXVQazV6SU9yOEljWXNZNjR4NWlzTXhEQWg5a0h0Ni1VRnRtamVpVjZYNEtnRTgwVTZ1QVljQ3NrQTlZTkFpeGp1TEsyWVEtaTduQko5TnVxVV9yQWdOQ0p0eElMSWIzRUdtalNWM0w4WHU2V3lORVVFN3dwUC1vVnJDbUI0TXJHTHhUZGVpdU9KakFSZjBoMzRNcmVC?oc=5"
+  },
+  {
+   "text": "Dan Bárta o drogové minulosti s ministrem Klempířem: Vyjeli jsme kolečko pervitinu! - Expres.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi1AFBVV95cUxObHdKYWZkaDA4S2hjdWV1TlIzeWFoUW5ZWmtsSWdDYlpRblplZmxMV2tQVmMzQlJqTmhTM3V0SThrOU0zamVZVTdOa2FNak9aYXNnT3VOeW01empUMVNMNmZjeVJleERnci1BUUxNOEk2cVF4dzZDZ0xiMmtvVWFSWDRnaXZiY3JSUDRhT2Y2LUtURm1Ja2lCeGtUYjMtRFVmeEVIa3R3V1NOSUxVckZrZm5aVHpMQlEyYVJFQXVrMExyTGJjTHZmVUVUWUczMFU0YlN6bg?oc=5"
+  },
+  {
+   "text": "Když se čistič životopisů musí sám očistit - iportaL24.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMie0FVX3lxTFBBTGZGd3VtTWxuNU9VWWVrVjZnSXhrSWpXYmxuNU5wS2VTdElGMVJsU3k3WDBZUG1hODFMYzBzcVJuLWp4Y1dxcm5hZ1JLeHRkODUwNGE5dzVYOUE5Y1hmLWZTX1I0ZnB5dmdJemNJbWpWWU1JNHZGWDI1TQ?oc=5"
   }
  ],
  "last_digest_date": "2026-12-17"
