@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-18T20:55:30+00:00",
+   "last_success_at": "2026-12-19T00:03:57+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-18T20:55:30+00:00",
+   "last_success_at": "2026-12-19T00:03:57+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,16 +167,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-18T20:55:30+00:00",
+   "last_success_at": "2026-12-19T00:03:57+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:294d3ad5fd8d4fc9",
-    "news:5f5e1efca7c401ed",
-    "news:3a365bb27487dbed",
     "news:6da34ad293e4f99d",
     "news:746c71eef58ad08a",
     "news:ea65d8de744bc855",
@@ -673,13 +670,23 @@
     "news:bc41e9aedfbfda6d",
     "news:c88751b87adf1ce0",
     "news:1ee26b037654d7fb",
-    "news:0794343395260320"
+    "news:0794343395260320",
+    "news:105b475f0f3e5675",
+    "news:832f1467db935a89",
+    "news:967317790535b565"
    ],
-   "last_success_at": "2026-12-18T20:55:30+00:00",
+   "last_success_at": "2026-12-19T00:03:57+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-18T20:55:30+00:00"
+   "last_new_item_at": "2026-12-19T00:03:57+00:00"
   }
  },
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "text": "Klempíř natvrdo: O penězích pro ČT a ČRo rozhodne Babiš - Seznam\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMingFBVV95cUxQN1JnNHI4dDJNSExLeG4wOC1XNldwcUNKdWJRQVVoRkFuUDY5WGZnelU5cjFNMXRpSUpJQVkxdU4wX2hjdnhPMVk4YXhRNVBWVU9WSmxlRmN3REQtT3JpNjVJT2hKTjhIRkNIeThhdnpXWWpQNGtqOVVaU1NqcEEwU3lmS0Q0dUIzVlJPWkpZZVlWQjRhbjBFV1Y0dFh2UQ?oc=5"
+  },
+  {
+   "text": "GALERIE: Po vraždě novináře skončil na Slovensku ministr, Ficova kráska i tajemník | FOTO 12 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiygFBVV95cUxQX1RmTXA0c0g0bDN6YzNYZUtzZkZ3ZThIZUNYNi1rZTFLTWY4Mm5GSU9vRUVUaGI4aWFBanJWbGg4UHVhYmpjUFU2RGQyU3AyZWJERnY5OWhuRENybFVLQ2MtaHdTZnkzdlVELWFZSDAtdnFrTFAyYU5zS0xLTV82a1ZJYUlRTi1xQkl5Vy0tNlBDcGNCcjExSE96bTR2VUJReEN6cDNxVEprZlh5dHZ5S0RVbExyOVVWZ0I3UzJXQUlSVVNYcXVtV3JR?oc=5"
+  }
+ ],
  "last_digest_date": "2026-12-18"
 }
