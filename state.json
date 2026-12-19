@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-19T10:44:43+00:00",
+   "last_success_at": "2026-12-19T15:37:08+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-19T10:44:43+00:00",
+   "last_success_at": "2026-12-19T15:37:08+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,23 +167,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-19T10:44:43+00:00",
+   "last_success_at": "2026-12-19T15:37:08+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:9ed93fb8e17ce3d4",
-    "news:3ba1fa5de98de3b2",
-    "news:4739b332dfae20a4",
-    "news:3ce3a929d7f43f06",
-    "news:5f30945fb1f862a2",
-    "news:5a9c46c26b5e044a",
-    "news:e62d64df62a1b735",
-    "news:79a518a13f6a8d0e",
-    "news:2d638bdc5fe10929",
-    "news:0cfcf5ee3b947243",
     "news:ba5d61c2ccfb5749",
     "news:f8461ff5cabbf94a",
     "news:61277a9a783cc86c",
@@ -673,11 +663,21 @@
     "news:88031081b5f0e5a4",
     "news:a6fe2a1b273d91b5",
     "news:ce1d2c5dd7c08d79",
-    "news:550c2083a133dd3a"
+    "news:550c2083a133dd3a",
+    "news:dc9c735a34f4143f",
+    "news:8d0b51f3ef0c277a",
+    "news:3e395e4cd4de1064",
+    "news:f3b35b548a614e3b",
+    "news:f42b5420a6c512ff",
+    "news:374ff96087c822a5",
+    "news:d3ea93e9acce354f",
+    "news:f9600ee8650206ff",
+    "news:51709bdf0019565a",
+    "news:53341fc979db5ae6"
    ],
-   "last_success_at": "2026-12-19T10:44:43+00:00",
+   "last_success_at": "2026-12-19T15:37:08+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-19T10:44:43+00:00"
+   "last_new_item_at": "2026-12-19T15:37:08+00:00"
   }
  },
  "digest_queue": [
@@ -716,6 +716,24 @@
   },
   {
    "text": "Sportovní tým Vinh Long překonal cíl 24 medailí na Národních sportovních hrách. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipgFBVV95cUxORWRWSUFyZnhja2J3U3htcDRqbjdEOTBCTEhGOVVnRVl3TVZibDJKVDcwNnZtSHNNQ1l6cTJrZ0l0VGttVGRTa01BR2tiR0JSVXQtT2I5Q3BpWlZuVjJhblY1Y2dONG5pZnBEbHVLNTk4c2ZlQmw3VlhSRFRGSHhqODlSM2IxYTFlLU9Bd09tWDJtbTZtN1pqSFc3VHBRV0F2WVRfUjNn?oc=5"
+  },
+  {
+   "text": "Výši příjmů ČT a ČRo od státu určí Babiš, uvedl Klempíř - České noviny\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiU0FVX3lxTE02M1YyTElqYm5JcTY2blMxWE8xTHc1eWFYRzhLUExkR1JJZlVvTlJESU1Da2RmNXdHaG5LSDE4THNrbVlPV1RqM1NKaExhYS0yVDA4?oc=5"
+  },
+  {
+   "text": "Petr Fischer: Nový šéf NG potřebuje nadstandardní finanční podporu ministra Klempíře, jinak nemůže uspět - Portál Českého rozhlasu\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipwFBVV95cUxNVVVaR3NZdWI1a3JTZkF6VEo3TEQ4elRaUlhLUkllRTQ3djVCT2V2d0dTajczQjFST05GUENMYS04YmlpcjlGNGpQdDNUYnZwOWlQYnpQOG1zbmxQbk1MQmh4MDlJTnNTNnV4UHJ6SlNKZTlGcEhRQnRweU1RaVkzWWp5M09JVUhDd1dNRWF6ZU41a3pLbHFsT0FaUlRpNlhZS0hXQkxPdw?oc=5"
+  },
+  {
+   "text": "Týden očima Petra Schwarze: Postavy ve větru - mujRozhlas\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijwFBVV95cUxOY3pTZmUyaUhXY0c4Qk5JYTVZSEVMRi1DRnBvNmE3TWlWZXUxZGFjNmIzbGFtODE1TEdSRklMNThDTVRDR21ReUowYk5rTXBjb1RRbTZGUXRsSVRWOUVhRkZKM0J4U3pmVk9LRFJBZ0hTZWtqWjJ4VDJsR0pINWc4eWZBdG5JNHhNTWNBQWdSSQ?oc=5"
+  },
+  {
+   "text": "Generální tajemník a prezident To Lam navštívil výstavní prostor věnovaný renomovanému malíři To Ngoc Vanovi. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiswFBVV95cUxOcnFFNW8zQlU5ajRPZFNSSjZUQWZUcFg2QWFUbDQtbENPOTZyT1Q5X1BxNUxjZ19kY2R0eHpqQ3M4aW5iRDk0UmV5ZnVKQmZmaFVTSllvSnBsd2k1eVBJYl9iNy1td3J2YkRxSHlnY21LUU5WVXhGdVJZUTVPNzNnZ1k1Wk5BTmdLdFdvS1RrNUFNTGxiUVR0SFpsdS1XSjNSQ1N4WU9zWVQ1R3dnbkFoRDV0aw?oc=5"
+  },
+  {
+   "text": "Školení a budování kapacit pro místní kulturní, sportovní a turistické úředníky. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMinwFBVV95cUxNeloyaTh2VVVwUExRNG9Fb0NfcVlZMlJjUlRCWU0xTUQ4NElCLUVFdDZTMXM2Nm1wUWpqWGh0d29VazVxWlZMYzRHNjNoZ01xbW1UdjFPeXNSUkc4b2pVdkJtWWt2MDVySUJvM1NfbW5fb1I3VTJXX3hYYlBuUnh6aFQzMUpFWDB4aUhxMnd6d1JIbnBxSGo5MHNWUkU2Ync?oc=5"
+  },
+  {
+   "text": "Představujeme školní turistický výlet do města Bac Ninh v roce 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimAFBVV95cUxPY2RzVkVNZTNDMVMyeHNwdHFMakdIREhiRldLdTF1ZzNzSlRtU0NhU3NKRmFhZzhMLXhzRC1QLUF6NmY5UHhhYW1FT0h4NWNGLW1qX25KdGp1c3gwcFhlanZVQWFRSFBLZkFYWG1LMVNqTVVKZWZObmJCaXlwT2c1TE9LbTdMd2RwaWNCQzh1ekQzQ1d1UFdjSg?oc=5"
   }
  ],
  "last_digest_date": "2026-12-18"
