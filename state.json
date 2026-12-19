@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-19T19:18:32+00:00",
+   "last_success_at": "2026-12-19T22:25:41+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-19T19:18:32+00:00",
+   "last_success_at": "2026-12-19T22:25:41+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,17 +167,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-19T19:18:32+00:00",
+   "last_success_at": "2026-12-19T22:25:41+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:29203edd0492eb32",
-    "news:ade764c495f7d6d2",
-    "news:affe619f2933b8b8",
-    "news:4d00317674a6fb82",
     "news:ef4c95bb35a76e53",
     "news:326238cb4e8d43f8",
     "news:7d7b1432511b9dda",
@@ -673,13 +669,27 @@
     "news:21072a25b5cf7280",
     "news:3d150665f26921bf",
     "news:94307ad2abdb19df",
-    "news:7fcd1bf3ba63bd98"
+    "news:7fcd1bf3ba63bd98",
+    "news:3dcef8abdcd10059",
+    "news:73b3a6211b2d9207",
+    "news:289dba723a01ca1f",
+    "news:5ff12e501e570664"
    ],
-   "last_success_at": "2026-12-19T19:18:32+00:00",
+   "last_success_at": "2026-12-19T22:25:41+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-19T19:18:32+00:00"
+   "last_new_item_at": "2026-12-19T22:25:41+00:00"
   }
  },
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "text": "Je to ještě hořké. Vyjeli jsme spolu kolečko pervitinu, to není jen tak, říká Dan Bárta o rozchodu s Klempířem - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizwFBVV95cUxQdHpUdTdTbDRwRG9LaWRBc2p0cHRUTWNEc0c0aTBDUXZVTXNuYlRyMWJpbFF1MFVUYjl6WDBIbmtoWXdfMGJIRGlBdG1XclVWdWM2TFBLNzJuOGZBQXFzcHVoR3JnVFJBeVh4S01JT3lRb3JVZkd0bkJGWWtNNkRBb0RyOUMtS3FzbzdaTnV6aTVRVmZmVEhKWnN0OEVPT3hKdWk1bWlvcC13d2t5Z3RUWnBHYTJlUFdYaGRCU0dpU1Y1VjlUVnVlNHl0bzRyT0E?oc=5"
+  },
+  {
+   "text": "Výstava kulturních průmyslů – místo setkání kreativity na udílení cen Van Xuan 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirAFBVV95cUxOYzF0cDA4eVd0Mk1zY29nT1YtWElDa2Ztc1Z6S0dKcG90YWx0Z2NXUWxRX2JJV0tGRUFLWVAxVE5nZkpyQzVkYnpxYTFJemdsYlFHVEZqVkp1cmlzUTNZUWN5U1NsMHFMdjR0R1ZUNWtiT08tWDN0eERkOTVSdmk2anRqX3hyalhSaUdvYXB3SFAya2EtY2c5NDdabVBOWjZ6aVlZQ2liWjJVV1ZH?oc=5"
+  },
+  {
+   "text": "Thanh Hoa vítá delegaci na familiarním výletě, která má za cíl prozkoumat turistické destinace. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiigFBVV95cUxOSGNOT1BKSE1ZcldmRUNGYkNuRWRaN05fc0lRTm1oaW1oaEFBbXU1SXU0MldyWS1OWTJ3WWZmcjd6WEx4THRwZnpKUkhBbVByZkFyQ3Q2TlM0MzJrWUs3ZXNOeFhOUHkxU1J6XzJEOV9ONWVRb09nUFhUNTZlMnVsRy0tYXp3aTQ5VGc?oc=5"
+  }
+ ],
  "last_digest_date": "2026-12-19"
 }
