@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-19T05:06:10+00:00",
+   "last_success_at": "2026-12-19T10:44:43+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-19T05:06:10+00:00",
+   "last_success_at": "2026-12-19T10:44:43+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,27 +167,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-19T05:06:10+00:00",
+   "last_success_at": "2026-12-19T10:44:43+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:6da34ad293e4f99d",
-    "news:746c71eef58ad08a",
-    "news:ea65d8de744bc855",
-    "news:2d71cc1dbf1993ae",
-    "news:e9ec273d17b4e672",
-    "news:64fbaf42ad28cc0d",
-    "news:d15e4ee752a0eb20",
-    "news:6f1493e3017464c2",
-    "news:00fbb1889bdd8257",
-    "news:be4314e838e0fc2c",
-    "news:627c109fa5bd04ea",
-    "news:6f713288517ffafc",
-    "news:f427907ddeaeb463",
-    "news:0d078be4b8699cb4",
     "news:9ed93fb8e17ce3d4",
     "news:3ba1fa5de98de3b2",
     "news:4739b332dfae20a4",
@@ -673,13 +659,25 @@
     "news:0794343395260320",
     "news:105b475f0f3e5675",
     "news:832f1467db935a89",
-    "news:967317790535b565"
+    "news:967317790535b565",
+    "news:5349a54b70d132b8",
+    "news:55ad046caf1dcee8",
+    "news:4ed824201b461fa0",
+    "news:f9a7ca2ae4e90e2e",
+    "news:4fd7d2def0361bc0",
+    "news:34110b7ac4946ed0",
+    "news:2cd568d7c3e4899f",
+    "news:95c29ce77181ea5a",
+    "news:586090bb601137c8",
+    "news:c32a2bc93738356f",
+    "news:88031081b5f0e5a4",
+    "news:a6fe2a1b273d91b5",
+    "news:ce1d2c5dd7c08d79",
+    "news:550c2083a133dd3a"
    ],
-   "last_success_at": "2026-12-19T00:03:57+00:00",
+   "last_success_at": "2026-12-19T10:44:43+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-19T00:03:57+00:00",
-   "first_error_at": "2026-12-19T05:06:10+00:00",
-   "last_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Ministerstvo+kultury%22+OR+%22ministr+kultury%22+OR+Klemp%C3%AD%C5%99+when:2d&hl=cs&gl=CZ&ceid=CZ:cs"
+   "last_new_item_at": "2026-12-19T10:44:43+00:00"
   }
  },
  "digest_queue": [
@@ -688,6 +686,36 @@
   },
   {
    "text": "GALERIE: Po vraždě novináře skončil na Slovensku ministr, Ficova kráska i tajemník | FOTO 12 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiygFBVV95cUxQX1RmTXA0c0g0bDN6YzNYZUtzZkZ3ZThIZUNYNi1rZTFLTWY4Mm5GSU9vRUVUaGI4aWFBanJWbGg4UHVhYmpjUFU2RGQyU3AyZWJERnY5OWhuRENybFVLQ2MtaHdTZnkzdlVELWFZSDAtdnFrTFAyYU5zS0xLTV82a1ZJYUlRTi1xQkl5Vy0tNlBDcGNCcjExSE96bTR2VUJReEN6cDNxVEprZlh5dHZ5S0RVbExyOVVWZ0I3UzJXQUlSVVNYcXVtV3JR?oc=5"
+  },
+  {
+   "text": "Rok vlády Andreje Babiše: Ministři dostali známky. Jak si vedou? - Refresher.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipwFBVV95cUxNRGRKZVVnWXotWmlCNHFoNkloVm80QW43RGstTVFpbk9vTnNTRzVQOTZiS3VkTjZjeXotOXNuaTlNOVF5NGt4NF9NNUpfV05KQkJyZkRMOHROVnhiVTJrRUJoMXJKbmxSbHF3T3hMYXZycEJDTEdaX2l3elNBWlE5dVpZb1VVaGtSSFB3WUlGdW1KUmJaay1rd3RNNzNoNTI0azgtZWQtQQ?oc=5"
+  },
+  {
+   "text": "Praze došla trpělivost, opraví Libeňský most: „Na ministerstvo kultury nebudeme čekat,“ říká Dolínek - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi6AFBVV95cUxPMktITElrczNUZDc5dlk1U1YyVmI5cURPNjE1QnZfRUtIN04xQ05ka2NMM3pBSXRlclI4U1JQNFNPc3RiRi1Ca1Vpek9ZR1VmNWJlanJIN2RreTg5M3Y1U2pkRTN3Ymd6OS1RTVhRajhSeUJwODVJRml2NHRWMmhRcjczS3I0WGFpY1pFZWJlRThhZHpWVzAzWnd0MFQwcW54LUU5V0J3aUZtdjVMSWQ5Rk5hVjNoemxNdFRXUjNFOG81dm5oR1dWQ3MtdHJiOURELTJHVWdCTjk1aFdtaGRUQXFHX3A1S0dx?oc=5"
+  },
+  {
+   "text": "Foto k tématům Matouš Rajmont, Oto Klempíř - Extra.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiY0FVX3lxTE9MWFU5Y1ZEeWJoYXQ0ZW9qSHVzLU5fT2tnZXpoUDdjQXhHV1pzLW9QVDRIekE0T0xCaDVQY1NTdkVKVXdsaF91MUhhem5ydU4tTXZOMlpDRVJHWkQ5U2EwTGYxcw?oc=5"
+  },
+  {
+   "text": "Výtvarné umění - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiXEFVX3lxTE5ROGdHdUN0RkhUN0RtRUFjNS0yc1RVZzlqY2lELVZITUdkRDA4cVNDb2E0YkNfY21qWTVLWmFoQzdhOERaMmlxc2lSOGs1Sm5UcVFzRlRVNWtveXVj?oc=5"
+  },
+  {
+   "text": "Otevření nové kapitoly pro vietnamské olympijské hnutí. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiggFBVV95cUxNZjYxM0l1YTRTZVNJV3ZpMmJZSVNUSGlJR1FlajVFWjNSZ21UeXFwdVd4Z2xsaFl4T0VJaHJpWmFzdVRWZ3hGbXJ4X25KNUlBWmNDYUVzRkZnSXFnVi1Jc0dMYzlldzlqUDRlV1oxVVJsVUJvYWFSSWxDMV9KOVZvTHhB?oc=5"
+  },
+  {
+   "text": "7. kongres Vietnamského olympijského výboru: Inovativní myšlení, konkretizace aspirací národních sportů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwgFBVV95cUxPbkxEaXdZZ1dIcHZpcHlIZkRuVUZyZFJFVTZMRmQ1YUFOY1pDTDh3U3NmZlEzRXlla0E0UzZ5NTBMLTJEMmNSdUJRWl9BWkk5ZW5zSmUxTUE4MmIyeGNKRlJvNW1RaUJnNmpsY3hscVFHS1NCSGF5UC1CZ2VLRm1CMEIzM2xwTXdGYm5DdTQ0cnhheVVxQmlvdnBUOEZfQl9RSUcwVk1NN19rNnh6SmE5Rm1pU3dveUNlelVycmJfR2dEUQ?oc=5"
+  },
+  {
+   "text": "Znovuvytvoření rituálu uctívání patrona tanečního umění Robam Yakrom. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiigFBVV95cUxQMDhqcXA1N0VSTlJyWGZsSzZ5QkRCeDdWQ0JSYVYxYS1MZHkzelFtOGtDcHRmVWh2TXU0ZkJDX3N0VGxYRmhIZEY5bnF3aFc2ZFNsWUxCVkVidnEyVi1ZX3V4cXpYOXYxTDR1NFZJR3kycEdRZVNiaWExYTlCczA0T2NHX3hORG5QLVE?oc=5"
+  },
+  {
+   "text": "Workshop „Rozvoj cestovního ruchu v Nhi Long v kontextu vícehodnotových přístupů“ - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMingFBVV95cUxPZTN6WG84b210aGk4ZS1oZHRfZEtxZlVDQ243R0JPUWxHaXkxa21RZjkxelJKVC1UcUtkY1QzckMxZWRaMkV4NjlfWEJpdm82NVVpTkR0Ym5VLTBsd3RzaE5kVF9kWUNOZDkyYktOMUNRZm5TeFFOOE85U0JpVnFEd1R4dTlJczBkMkNiVlAxbGhlam5QNmZ6aVRrZTkyUQ?oc=5"
+  },
+  {
+   "text": "Finále 2. ročníku žebříčku „Vynikající nekuřácký hotel“ pro rok 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqAFBVV95cUxPZi1YWnFMUXlOZGZWVzNVZkpBZEtiT3ZVZWNhTWlhMHRaVGJsLV9leWppdjdad25kc0dSUWNldGI2TWF0TDFMUGpaT3JUUmoweEdvQVE0WmdVb3hUUUhycVdPZ29qTlo4eFhDTlZYOHZEcEVWWUtScUUxTm9VYmNCSi1RQ0RMUllxRU1IOFJpeFNiX0RSdFdxSVk2WTJHblU1VFZORmJUUzk?oc=5"
+  },
+  {
+   "text": "Sportovní tým Vinh Long překonal cíl 24 medailí na Národních sportovních hrách. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipgFBVV95cUxORWRWSUFyZnhja2J3U3htcDRqbjdEOTBCTEhGOVVnRVl3TVZibDJKVDcwNnZtSHNNQ1l6cTJrZ0l0VGttVGRTa01BR2tiR0JSVXQtT2I5Q3BpWlZuVjJhblY1Y2dONG5pZnBEbHVLNTk4c2ZlQmw3VlhSRFRGSHhqODlSM2IxYTFlLU9Bd09tWDJtbTZtN1pqSFc3VHBRV0F2WVRfUjNn?oc=5"
   }
  ],
  "last_digest_date": "2026-12-18"
