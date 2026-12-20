@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-20T06:49:59+00:00",
+   "last_success_at": "2026-12-20T13:00:11+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-20T06:49:59+00:00",
+   "last_success_at": "2026-12-20T13:00:11+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,25 +167,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-20T06:49:59+00:00",
+   "last_success_at": "2026-12-20T13:00:11+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:82bf9b8dcb52a19e",
-    "news:dde5a737fef34d58",
-    "news:ffcf92f59e0911e3",
-    "news:c5d63aa4d4201848",
-    "news:5a12c7efdaf4efce",
-    "news:d136d2fba291595c",
-    "news:5b77854bb69cde31",
-    "news:919e169781f93bd8",
-    "news:5c0351e6c1731fe5",
-    "news:0371fde07f2b3600",
-    "news:34cb8e61049d3ddd",
-    "news:9218c648357ec573",
     "news:7b1b380f6129f7ee",
     "news:200fe93c138d1a26",
     "news:fe99277b8ee2bba5",
@@ -673,11 +661,23 @@
     "news:6dd905f59967570a",
     "news:1dd59372ffbb63cf",
     "news:a3e3b9efebaa0b2f",
-    "news:fec6f3c676c9a62c"
+    "news:fec6f3c676c9a62c",
+    "news:2130989305d3febc",
+    "news:d7c5f087aabc8a88",
+    "news:5714bff087ff6df5",
+    "news:d90494f89344c14c",
+    "news:19d4647a4b690197",
+    "news:8aaea448d009ba56",
+    "news:4efb00db2381f3e6",
+    "news:7d0ac4c3c11912ae",
+    "news:21472b1d9c5496e9",
+    "news:b978390fd623c94c",
+    "news:c79690665072b592",
+    "news:a1ca32f2bdaad00b"
    ],
-   "last_success_at": "2026-12-20T06:49:59+00:00",
+   "last_success_at": "2026-12-20T13:00:11+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-20T06:49:59+00:00"
+   "last_new_item_at": "2026-12-20T13:00:11+00:00"
   }
  },
  "digest_queue": [
@@ -707,6 +707,36 @@
   },
   {
    "text": "Can Tho pořádá kulturní program u příležitosti 80. výročí Národního dne odboje. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqAFBVV95cUxOYzBsaVp3Nlo4VFdsWnRBZDJIT2FJUjJiNk1tUnFsQkJlaEt1OGlkZFhGYlc4dGNwSWhaVXVnRDR4SjZaRmRZTUhxY0E5NU9pa0N4SG9vV25FTzlMY0tyd1YtaDVQajdWTS1iQ19idHR1aGRHVkpEOWpFYUl0bUo1YkpvbE5HVlQ0ZnpqWExWVUhjNUIzQk96SjR4a3FtU1FzR2NkODdkRFQ?oc=5"
+  },
+  {
+   "text": "Klempíř je neschopný, tvrdí Šebelová. Motoristé za ním stojí: “Nemá to jednoduché” - Aktuálně.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4AFBVV95cUxQcHZnVWppU1l3Z0J6Q2NibjJnNmtCVXM5YWM3X2dZZmFmMTE5aFZlTVloaG9ncFlheXpQUWhCQjB4cmIxRGI3dmd5NzlyS2FtMm1FaEZyVmJTRXZLb21FbERiXzVESnNETVZQWHJwSXhsbWIyaGdOMVZFSkJTck1RMHRXdHJHVGdsV0FrODBVM2ZWWlN0WDM0MnpqVDNId3ZHRWRIY0t1QkFqRlFLUFI3eXVtblctZDROdDJzOEc2cGY5ZzZ4dmlQdS01Mzl1M3dhVFVLdHlSUzEteE5VMHpNVw?oc=5"
+  },
+  {
+   "text": "Klempíř je nekompetentní, řekla Šebelová. Měl to těžké, vyhodili ho, hájí ho Šťastný - iDNES.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi8AFBVV95cUxPV1JpdGlsLWJJdko4dmpKbTZtcTZBYU5KQS11X2FYWmczeEl1ZXlFUEhwNEl3Q1VtZUhERWNYNWRmcWdiZjZHQlNPQ19MOENKU0RoeVFrRnNsekNSa21pRi0xLUtSbF80Qi1za0dZeW5PYy1uQWtyMmxMMnBBZko1RmFTUWplNFVJM3p4a2hibEx4aE1zSHd2Y1NobGVoOEZNTEk4LWlHX3VENG16REw5a280ekNTampWMDIyYlkyV1V0Y1g3M1VwRkZYMVJWcDgyRWpzWkNoSjVXOFZyNDZTVlZFczdGVWZpLTZTNHcxN0s?oc=5"
+  },
+  {
+   "text": "Klempíř je neschopný a Babiš slabý, řekla Šebelová. Vzkaz poslala i na adresu ministra Zůny - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxQNndXYmxINjU3S1YxdUpUWXZjZG54bFhtR2xnTjVRTTh0T0pKVjNralQ4TlJ5b09DdF9abzVGd0VKX1ExOWF0QTcxMDF5UG14U2ZFNHkwbHJ6UEx6NUlxU2JpR2JZc2RTVXZ6ZG13RU85UTV5c1hxS3llNmhjdDVCVVpEeFBGMGhpNEw2QnJIOHZpSDgwOEU2bGlUTzFrOGhFNDY4cGxXZkRRNXUyY3VKaGllN2hHclE?oc=5"
+  },
+  {
+   "text": "Babiš odstavil Klempíře od důležitého návrhu. Pak přišla tvrdá kritika - PrahaIN\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMisgFBVV95cUxOemhRcXpGdklJVHB1Vl9zaFJTdkFLWUhkVmpGbWtZYVpkNmM0QXhHU0NWeFlYdnpiV2FGejRUYkhEOFNzTjhJQTdrZTZKTTZQV1RsSmpxazlTc0syNTJEZ3hROE94dWpfUnRsWm53dUVDTDdkc1FlZUNTUDZKTFQtYUJrMFdJNkZRUk9ReHJZaTJ0SUpSSXR5MGFkTmFiQ1RUNXVEcC1YdDVzbWZsRDZoRTFn?oc=5"
+  },
+  {
+   "text": "Babiš ukázal pozměňovací návrh ke změně financování ČT a ČRo - Novinky\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqgFBVV95cUxNckhXV1N5QlRqRWo3OTFyaUJ5X080Rkh6Q3Y1ZEVIWE1LU2lKOHIzdHZNd0p0dzNrRUJ1ekJ1dHVQRl93eHZSTFBlMVFoVDJyZmpsN1BvNjUzM1h4MmRSVzhMQUZsSmx1UmlPYzhocVNYclhmb3VZV1V2bTFycW5BUnhXZm1Qc2tFRVlKQUZuSnBnM2syc1V6V3lZdW1mbnptTllQYWdPeDd5UQ?oc=5"
+  },
+  {
+   "text": "Zemřel dlouholetý komentátor Českého rozhlasu Petr Nováček. Bylo mu 80 let - Aktuálně.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2wFBVV95cUxOR1BzM09CM3lvcU16Q1hYNnFzU1pJMDh5VkQyc3RFZWhmajVucDYxTU44bGpTSzB3WjhSMDVINWNoNFVyTUlDNFVCMGFlYlBkV3diekJIb0tVVHNqRFZWSGxRTThJUkRxa0NpZmlOWkkzcmljcVAwR1kwWEtpbklSemVCcVE3czNrV2xnQTZyUDhZbmpYcXBOQ2locFRBdll6NWVXSWI4LUdLcTZieUZROTBQdXc3emw5MGpxWnBLdFlNbzU0TXV5ck1vVlR5U1RvZG01RFlXN1UxTWc?oc=5"
+  },
+  {
+   "text": "Žďas čelí exekuci přes 342 milionů. Výroba pokračuje, lidé dostali mzdy - Aktuálně.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2gFBVV95cUxNcmlKVEl2SHkxbmgxUnBua2pSUGFDXzBJMlB0T2hwMHNYWm1Odmx6c2lSWjJZMnZPTExxWldEMHg4cXJYbENhYVRUNk5DVHg0UG5kSHFPeFVtdUZVVVprUlBwTVFLQnhRZGVEdWd5OXBLOFBzblVOTlhTSE41ZzV2aTRfaVZWVTJPVTVGeTNMd1E2ZGx1ZDI5TGo4bURJX1QxRmczRGtGM2JsX2piaWRVdy1iVXpSN2VtQ210cGppOXRINEVLSUFudzRBZ3NnWUhTTjhmc09ZQWlGUQ?oc=5"
+  },
+  {
+   "text": "Rok vlády, úspěch za úspěchem. A plná náměstí - Newstream\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijAFBVV95cUxQdUI0dC1JNkFLTzNId21BMnVPcTBNdDVObHlmczdJNjdhclRVdks5MFJ5WmRvUFd3U2E0dVZOYUhsdllCWmhxX0t5eTZDNExGOHNqZ3NRWldOYTZNR043TVhFeFdnamptOUZkWWVFV3hXMjA2WFJXNFJrWHM3d1FNbHUxa3VyRTB0ZWpIZQ?oc=5"
+  },
+  {
+   "text": "Hotovost, rádio a papírová mapa. Vnitro radí, jak se připravit na výpadek internetu - Aktuálně.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi5AFBVV95cUxPNFN3RWY3Z05weFVBTTFfYUNuc3k1SFdVNlFvWlF2cUVGX1NsQ09FWVJ4djNvek5ESVF4MU1FdUZhTWFPc1QxcVVwUFFfMnFKQVcyZnpJajZZYVZDVGhtSU1HTjExeVhnSXAyRkJJbmp2SzMxR1RnTWtQeVJCWmZHbzhFd2R1OGp1c1FMTHNPMURtbVljeVNYbG9ONXNocWUzdEVWZFNiSHNGUmxyc0FrZzFUbEkzU2JnaGVLVzkxWnRtYzBnQi1ZX0h3UHNnT3M0UjYzWmRUdDN6RnJkWDBIZlRLS00?oc=5"
+  },
+  {
+   "text": "Oznámení 136 kulturních, sportovních a turistických akcí pro rok 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiigFBVV95cUxQajVvcVBBRE15MjR5WUxXQkZRWVkzMTREblNIT1FYVVdiNU1nSklxWlZFVXJJSVNud0FDZVp2cENjZmQwM3ItaFoxX3M2QWFVTi1hTWJQX1lwRDNvU1QtYnEzVTQxUkVudkRxLWM1VGhTaVpSaVNkaldHVjh2SFdCR2RFRlB3bHRjQ2c?oc=5"
   }
  ],
  "last_digest_date": "2026-12-19"
