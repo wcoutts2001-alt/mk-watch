@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-20T13:00:11+00:00",
+   "last_success_at": "2026-12-20T17:40:07+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-20T13:00:11+00:00",
+   "last_success_at": "2026-12-20T17:40:07+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,24 +167,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-20T13:00:11+00:00",
+   "last_success_at": "2026-12-20T17:40:07+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:7b1b380f6129f7ee",
-    "news:200fe93c138d1a26",
-    "news:fe99277b8ee2bba5",
-    "news:6530f3fc560526c1",
-    "news:8e5aff74c629b8c0",
-    "news:e4ce91372103e9b0",
-    "news:dee0b5cf099da2a4",
-    "news:25d66d763a61744c",
-    "news:211b09f5688cc65f",
-    "news:5f0a9b71f5888adb",
-    "news:92bf033e0fdc250a",
     "news:92f4037a514ca4e0",
     "news:42ee954a8000bc99",
     "news:2177680fd0bb6b1e",
@@ -673,71 +662,24 @@
     "news:21472b1d9c5496e9",
     "news:b978390fd623c94c",
     "news:c79690665072b592",
-    "news:a1ca32f2bdaad00b"
+    "news:a1ca32f2bdaad00b",
+    "news:0a747951c7b67994",
+    "news:bf317ad2a888f637",
+    "news:e8b3fd26b8ac8620",
+    "news:09e9554682700b6c",
+    "news:06e281367cd73c19",
+    "news:ccc1a51aa63aac1b",
+    "news:14da2308e7d558ab",
+    "news:0cd959e5916b12d0",
+    "news:6a7e59c9f0065904",
+    "news:cd1b2fb5d353cd36",
+    "news:fa3a571a27e6d58f"
    ],
-   "last_success_at": "2026-12-20T13:00:11+00:00",
+   "last_success_at": "2026-12-20T17:40:07+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-20T13:00:11+00:00"
+   "last_new_item_at": "2026-12-20T17:40:07+00:00"
   }
  },
- "digest_queue": [
-  {
-   "text": "Je to ještě hořké. Vyjeli jsme spolu kolečko pervitinu, to není jen tak, říká Dan Bárta o rozchodu s Klempířem - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizwFBVV95cUxQdHpUdTdTbDRwRG9LaWRBc2p0cHRUTWNEc0c0aTBDUXZVTXNuYlRyMWJpbFF1MFVUYjl6WDBIbmtoWXdfMGJIRGlBdG1XclVWdWM2TFBLNzJuOGZBQXFzcHVoR3JnVFJBeVh4S01JT3lRb3JVZkd0bkJGWWtNNkRBb0RyOUMtS3FzbzdaTnV6aTVRVmZmVEhKWnN0OEVPT3hKdWk1bWlvcC13d2t5Z3RUWnBHYTJlUFdYaGRCU0dpU1Y1VjlUVnVlNHl0bzRyT0E?oc=5"
-  },
-  {
-   "text": "Výstava kulturních průmyslů – místo setkání kreativity na udílení cen Van Xuan 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirAFBVV95cUxOYzF0cDA4eVd0Mk1zY29nT1YtWElDa2Ztc1Z6S0dKcG90YWx0Z2NXUWxRX2JJV0tGRUFLWVAxVE5nZkpyQzVkYnpxYTFJemdsYlFHVEZqVkp1cmlzUTNZUWN5U1NsMHFMdjR0R1ZUNWtiT08tWDN0eERkOTVSdmk2anRqX3hyalhSaUdvYXB3SFAya2EtY2c5NDdabVBOWjZ6aVlZQ2liWjJVV1ZH?oc=5"
-  },
-  {
-   "text": "Thanh Hoa vítá delegaci na familiarním výletě, která má za cíl prozkoumat turistické destinace. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiigFBVV95cUxOSGNOT1BKSE1ZcldmRUNGYkNuRWRaN05fc0lRTm1oaW1oaEFBbXU1SXU0MldyWS1OWTJ3WWZmcjd6WEx4THRwZnpKUkhBbVByZkFyQ3Q2TlM0MzJrWUs3ZXNOeFhOUHkxU1J6XzJEOV9ONWVRb09nUFhUNTZlMnVsRy0tYXp3aTQ5VGc?oc=5"
-  },
-  {
-   "text": "Generální tajemník a prezident To Lam navštívil prostor na počest malíře To Ngoc Vana. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqwFBVV95cUxPTGg1dmdWZ0NPamdUamJaZUJiWTh6ZmtBNUZzRVRTZ012YXJYcHoxaEo0NFpXSFBsczlQRGdzcG5LUGI1aVVkdTRwOVlDZFlaZnl5dFYwdjZ1VDhSS3lFcmE1Zy1ZajJIakVRcjNrSlFzWjBUSlFURTZYZHdrNXJqWHc2TkhRR0YtdzRWUjhaRjNpYW8tMTZJdkV2WWI3cUsyUE1sekF0OElkdHc?oc=5"
-  },
-  {
-   "text": "Nový šéf NG potřebuje nadstandardní finanční podporu ministra Klempíře, jinak nemůže uspět - iROZHLAS\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwwFBVV95cUxPMjNrWU5oajNWbUdYaEZWWi1tSUxNeXE2V3pNODhyaFhFWjJ6emw3TDROVmNnRi1MV0MtZTV1dGlzV1FpcWpDLUd1c3E1d3dGVXl4d3FlVXBmYjRmMEt5cDVXODFUazlGZmdvTzhzRGt4aDg1a2ppdUhJRG5JYUE1VklCRU1QU2FaY3pyZ2xTZlI3TWNWVFRVV1R1aVFiOXE1M1dBWko0SlFEclJGS2EwUmczQzRZZmdySTBzWFRRRGZBSk0?oc=5"
-  },
-  {
-   "text": "Ministerstvo kultury, sportu a cestovního ruchu upravuje předpisy o řízení odvětví tělesné výchovy a sportu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikwFBVV95cUxNSWlhNnctTVNhbEt4MWs0bVROYVJjMU54MV9zbHdPdHlSd2Z4WW5Pc053YV9EWWVWNlhDRFpKcHRXSjkxeTQwRFcyRV9iUUQyUzBwRUhndUVHSHFtMnEzcUN2UE9oNk5VODRDV0ItSDFXSGdSZDhOeFBMYWNSak5KVGRGX3haeGVFNjJ0aWxTRHhxcFk?oc=5"
-  },
-  {
-   "text": "Ministerstvo kultury, sportu a cestovního ruchu školí rozhodčí pro sport pickleball. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilAFBVV95cUxONWlmWFpXcHlFV2EwblJfd090Qm1jZVl4SGxab29KdmpGYTRsbEd2UHR6QWJxVWtUSkpmT1JHUml0NFlBMnNlaFVSOVl5ZENBUE9TaHFXUkpBWVdpcHVRT3RrZWdBMURDc2FqSC13blJqaHB1VVBXZ2NJX3ZzZmVCTVZuTXc4Z0pxU09CNEZudGVhdnRR?oc=5"
-  },
-  {
-   "text": "Výpadek služeb? Ministerstvo připravilo manuál - Refresher.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqwFBVV95cUxNY1BzWklJWWhoMjZwSDVmTkRrZ1JCcjVzTmgtUy0zNEtzS3Y5OVhwYmNvVndnZHhUaUNwbnlwaHhyZVdqVVMyZl9xbDgzZThLaFVrcmhGNy1oblZDSkZXRzFBc2hFbkhBbU9KVGpaekU1bWdfbWx3NEdxc2RWS3A0aEItY1NyN0NlcnpXWEduWEh6empZVW1Mc1ljdDU1S192N05zMlowaDBqZFE?oc=5"
-  },
-  {
-   "text": "Can Tho pořádá kulturní program u příležitosti 80. výročí Národního dne odboje. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqAFBVV95cUxOYzBsaVp3Nlo4VFdsWnRBZDJIT2FJUjJiNk1tUnFsQkJlaEt1OGlkZFhGYlc4dGNwSWhaVXVnRDR4SjZaRmRZTUhxY0E5NU9pa0N4SG9vV25FTzlMY0tyd1YtaDVQajdWTS1iQ19idHR1aGRHVkpEOWpFYUl0bUo1YkpvbE5HVlQ0ZnpqWExWVUhjNUIzQk96SjR4a3FtU1FzR2NkODdkRFQ?oc=5"
-  },
-  {
-   "text": "Klempíř je neschopný, tvrdí Šebelová. Motoristé za ním stojí: “Nemá to jednoduché” - Aktuálně.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4AFBVV95cUxQcHZnVWppU1l3Z0J6Q2NibjJnNmtCVXM5YWM3X2dZZmFmMTE5aFZlTVloaG9ncFlheXpQUWhCQjB4cmIxRGI3dmd5NzlyS2FtMm1FaEZyVmJTRXZLb21FbERiXzVESnNETVZQWHJwSXhsbWIyaGdOMVZFSkJTck1RMHRXdHJHVGdsV0FrODBVM2ZWWlN0WDM0MnpqVDNId3ZHRWRIY0t1QkFqRlFLUFI3eXVtblctZDROdDJzOEc2cGY5ZzZ4dmlQdS01Mzl1M3dhVFVLdHlSUzEteE5VMHpNVw?oc=5"
-  },
-  {
-   "text": "Klempíř je nekompetentní, řekla Šebelová. Měl to těžké, vyhodili ho, hájí ho Šťastný - iDNES.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi8AFBVV95cUxPV1JpdGlsLWJJdko4dmpKbTZtcTZBYU5KQS11X2FYWmczeEl1ZXlFUEhwNEl3Q1VtZUhERWNYNWRmcWdiZjZHQlNPQ19MOENKU0RoeVFrRnNsekNSa21pRi0xLUtSbF80Qi1za0dZeW5PYy1uQWtyMmxMMnBBZko1RmFTUWplNFVJM3p4a2hibEx4aE1zSHd2Y1NobGVoOEZNTEk4LWlHX3VENG16REw5a280ekNTampWMDIyYlkyV1V0Y1g3M1VwRkZYMVJWcDgyRWpzWkNoSjVXOFZyNDZTVlZFczdGVWZpLTZTNHcxN0s?oc=5"
-  },
-  {
-   "text": "Klempíř je neschopný a Babiš slabý, řekla Šebelová. Vzkaz poslala i na adresu ministra Zůny - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxQNndXYmxINjU3S1YxdUpUWXZjZG54bFhtR2xnTjVRTTh0T0pKVjNralQ4TlJ5b09DdF9abzVGd0VKX1ExOWF0QTcxMDF5UG14U2ZFNHkwbHJ6UEx6NUlxU2JpR2JZc2RTVXZ6ZG13RU85UTV5c1hxS3llNmhjdDVCVVpEeFBGMGhpNEw2QnJIOHZpSDgwOEU2bGlUTzFrOGhFNDY4cGxXZkRRNXUyY3VKaGllN2hHclE?oc=5"
-  },
-  {
-   "text": "Babiš odstavil Klempíře od důležitého návrhu. Pak přišla tvrdá kritika - PrahaIN\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMisgFBVV95cUxOemhRcXpGdklJVHB1Vl9zaFJTdkFLWUhkVmpGbWtZYVpkNmM0QXhHU0NWeFlYdnpiV2FGejRUYkhEOFNzTjhJQTdrZTZKTTZQV1RsSmpxazlTc0syNTJEZ3hROE94dWpfUnRsWm53dUVDTDdkc1FlZUNTUDZKTFQtYUJrMFdJNkZRUk9ReHJZaTJ0SUpSSXR5MGFkTmFiQ1RUNXVEcC1YdDVzbWZsRDZoRTFn?oc=5"
-  },
-  {
-   "text": "Babiš ukázal pozměňovací návrh ke změně financování ČT a ČRo - Novinky\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqgFBVV95cUxNckhXV1N5QlRqRWo3OTFyaUJ5X080Rkh6Q3Y1ZEVIWE1LU2lKOHIzdHZNd0p0dzNrRUJ1ekJ1dHVQRl93eHZSTFBlMVFoVDJyZmpsN1BvNjUzM1h4MmRSVzhMQUZsSmx1UmlPYzhocVNYclhmb3VZV1V2bTFycW5BUnhXZm1Qc2tFRVlKQUZuSnBnM2syc1V6V3lZdW1mbnptTllQYWdPeDd5UQ?oc=5"
-  },
-  {
-   "text": "Zemřel dlouholetý komentátor Českého rozhlasu Petr Nováček. Bylo mu 80 let - Aktuálně.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2wFBVV95cUxOR1BzM09CM3lvcU16Q1hYNnFzU1pJMDh5VkQyc3RFZWhmajVucDYxTU44bGpTSzB3WjhSMDVINWNoNFVyTUlDNFVCMGFlYlBkV3diekJIb0tVVHNqRFZWSGxRTThJUkRxa0NpZmlOWkkzcmljcVAwR1kwWEtpbklSemVCcVE3czNrV2xnQTZyUDhZbmpYcXBOQ2locFRBdll6NWVXSWI4LUdLcTZieUZROTBQdXc3emw5MGpxWnBLdFlNbzU0TXV5ck1vVlR5U1RvZG01RFlXN1UxTWc?oc=5"
-  },
-  {
-   "text": "Žďas čelí exekuci přes 342 milionů. Výroba pokračuje, lidé dostali mzdy - Aktuálně.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2gFBVV95cUxNcmlKVEl2SHkxbmgxUnBua2pSUGFDXzBJMlB0T2hwMHNYWm1Odmx6c2lSWjJZMnZPTExxWldEMHg4cXJYbENhYVRUNk5DVHg0UG5kSHFPeFVtdUZVVVprUlBwTVFLQnhRZGVEdWd5OXBLOFBzblVOTlhTSE41ZzV2aTRfaVZWVTJPVTVGeTNMd1E2ZGx1ZDI5TGo4bURJX1QxRmczRGtGM2JsX2piaWRVdy1iVXpSN2VtQ210cGppOXRINEVLSUFudzRBZ3NnWUhTTjhmc09ZQWlGUQ?oc=5"
-  },
-  {
-   "text": "Rok vlády, úspěch za úspěchem. A plná náměstí - Newstream\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijAFBVV95cUxQdUI0dC1JNkFLTzNId21BMnVPcTBNdDVObHlmczdJNjdhclRVdks5MFJ5WmRvUFd3U2E0dVZOYUhsdllCWmhxX0t5eTZDNExGOHNqZ3NRWldOYTZNR043TVhFeFdnamptOUZkWWVFV3hXMjA2WFJXNFJrWHM3d1FNbHUxa3VyRTB0ZWpIZQ?oc=5"
-  },
-  {
-   "text": "Hotovost, rádio a papírová mapa. Vnitro radí, jak se připravit na výpadek internetu - Aktuálně.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi5AFBVV95cUxPNFN3RWY3Z05weFVBTTFfYUNuc3k1SFdVNlFvWlF2cUVGX1NsQ09FWVJ4djNvek5ESVF4MU1FdUZhTWFPc1QxcVVwUFFfMnFKQVcyZnpJajZZYVZDVGhtSU1HTjExeVhnSXAyRkJJbmp2SzMxR1RnTWtQeVJCWmZHbzhFd2R1OGp1c1FMTHNPMURtbVljeVNYbG9ONXNocWUzdEVWZFNiSHNGUmxyc0FrZzFUbEkzU2JnaGVLVzkxWnRtYzBnQi1ZX0h3UHNnT3M0UjYzWmRUdDN6RnJkWDBIZlRLS00?oc=5"
-  },
-  {
-   "text": "Oznámení 136 kulturních, sportovních a turistických akcí pro rok 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiigFBVV95cUxQajVvcVBBRE15MjR5WUxXQkZRWVkzMTREblNIT1FYVVdiNU1nSklxWlZFVXJJSVNud0FDZVp2cENjZmQwM3ItaFoxX3M2QWFVTi1hTWJQX1lwRDNvU1QtYnEzVTQxUkVudkRxLWM1VGhTaVpSaVNkaldHVjh2SFdCR2RFRlB3bHRjQ2c?oc=5"
-  }
- ],
- "last_digest_date": "2026-12-19"
+ "digest_queue": [],
+ "last_digest_date": "2026-12-20"
 }
