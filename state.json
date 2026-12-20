@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-19T22:25:41+00:00",
+   "last_success_at": "2026-12-20T01:16:10+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-19T22:25:41+00:00",
+   "last_success_at": "2026-12-20T01:16:10+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,14 +167,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-19T22:25:41+00:00",
+   "last_success_at": "2026-12-20T01:16:10+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:ef4c95bb35a76e53",
     "news:326238cb4e8d43f8",
     "news:7d7b1432511b9dda",
     "news:5ac5af8002a60d4b",
@@ -673,11 +672,12 @@
     "news:3dcef8abdcd10059",
     "news:73b3a6211b2d9207",
     "news:289dba723a01ca1f",
-    "news:5ff12e501e570664"
+    "news:5ff12e501e570664",
+    "news:90a3f750320b7b00"
    ],
-   "last_success_at": "2026-12-19T22:25:41+00:00",
+   "last_success_at": "2026-12-20T01:16:10+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-19T22:25:41+00:00"
+   "last_new_item_at": "2026-12-20T01:16:10+00:00"
   }
  },
  "digest_queue": [
@@ -689,6 +689,9 @@
   },
   {
    "text": "Thanh Hoa vítá delegaci na familiarním výletě, která má za cíl prozkoumat turistické destinace. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiigFBVV95cUxOSGNOT1BKSE1ZcldmRUNGYkNuRWRaN05fc0lRTm1oaW1oaEFBbXU1SXU0MldyWS1OWTJ3WWZmcjd6WEx4THRwZnpKUkhBbVByZkFyQ3Q2TlM0MzJrWUs3ZXNOeFhOUHkxU1J6XzJEOV9ONWVRb09nUFhUNTZlMnVsRy0tYXp3aTQ5VGc?oc=5"
+  },
+  {
+   "text": "Generální tajemník a prezident To Lam navštívil prostor na počest malíře To Ngoc Vana. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqwFBVV95cUxPTGg1dmdWZ0NPamdUamJaZUJiWTh6ZmtBNUZzRVRTZ012YXJYcHoxaEo0NFpXSFBsczlQRGdzcG5LUGI1aVVkdTRwOVlDZFlaZnl5dFYwdjZ1VDhSS3lFcmE1Zy1ZajJIakVRcjNrSlFzWjBUSlFURTZYZHdrNXJqWHc2TkhRR0YtdzRWUjhaRjNpYW8tMTZJdkV2WWI3cUsyUE1sekF0OElkdHc?oc=5"
   }
  ],
  "last_digest_date": "2026-12-19"
