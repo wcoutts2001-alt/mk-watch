@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-20T01:16:10+00:00",
+   "last_success_at": "2026-12-20T06:49:59+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-20T01:16:10+00:00",
+   "last_success_at": "2026-12-20T06:49:59+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,20 +167,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-20T01:16:10+00:00",
+   "last_success_at": "2026-12-20T06:49:59+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:326238cb4e8d43f8",
-    "news:7d7b1432511b9dda",
-    "news:5ac5af8002a60d4b",
-    "news:16a76c8f952a9e95",
-    "news:216bfcc80e6055c6",
-    "news:8b4c6debacce5f24",
-    "news:48bbf661dd43bf59",
     "news:82bf9b8dcb52a19e",
     "news:dde5a737fef34d58",
     "news:ffcf92f59e0911e3",
@@ -673,11 +666,18 @@
     "news:73b3a6211b2d9207",
     "news:289dba723a01ca1f",
     "news:5ff12e501e570664",
-    "news:90a3f750320b7b00"
+    "news:90a3f750320b7b00",
+    "news:f6ba6e96aaade57d",
+    "news:bb4d1327bc363222",
+    "news:2bfc67db980acc41",
+    "news:6dd905f59967570a",
+    "news:1dd59372ffbb63cf",
+    "news:a3e3b9efebaa0b2f",
+    "news:fec6f3c676c9a62c"
    ],
-   "last_success_at": "2026-12-20T01:16:10+00:00",
+   "last_success_at": "2026-12-20T06:49:59+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-20T01:16:10+00:00"
+   "last_new_item_at": "2026-12-20T06:49:59+00:00"
   }
  },
  "digest_queue": [
@@ -692,6 +692,21 @@
   },
   {
    "text": "Generální tajemník a prezident To Lam navštívil prostor na počest malíře To Ngoc Vana. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqwFBVV95cUxPTGg1dmdWZ0NPamdUamJaZUJiWTh6ZmtBNUZzRVRTZ012YXJYcHoxaEo0NFpXSFBsczlQRGdzcG5LUGI1aVVkdTRwOVlDZFlaZnl5dFYwdjZ1VDhSS3lFcmE1Zy1ZajJIakVRcjNrSlFzWjBUSlFURTZYZHdrNXJqWHc2TkhRR0YtdzRWUjhaRjNpYW8tMTZJdkV2WWI3cUsyUE1sekF0OElkdHc?oc=5"
+  },
+  {
+   "text": "Nový šéf NG potřebuje nadstandardní finanční podporu ministra Klempíře, jinak nemůže uspět - iROZHLAS\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwwFBVV95cUxPMjNrWU5oajNWbUdYaEZWWi1tSUxNeXE2V3pNODhyaFhFWjJ6emw3TDROVmNnRi1MV0MtZTV1dGlzV1FpcWpDLUd1c3E1d3dGVXl4d3FlVXBmYjRmMEt5cDVXODFUazlGZmdvTzhzRGt4aDg1a2ppdUhJRG5JYUE1VklCRU1QU2FaY3pyZ2xTZlI3TWNWVFRVV1R1aVFiOXE1M1dBWko0SlFEclJGS2EwUmczQzRZZmdySTBzWFRRRGZBSk0?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury, sportu a cestovního ruchu upravuje předpisy o řízení odvětví tělesné výchovy a sportu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikwFBVV95cUxNSWlhNnctTVNhbEt4MWs0bVROYVJjMU54MV9zbHdPdHlSd2Z4WW5Pc053YV9EWWVWNlhDRFpKcHRXSjkxeTQwRFcyRV9iUUQyUzBwRUhndUVHSHFtMnEzcUN2UE9oNk5VODRDV0ItSDFXSGdSZDhOeFBMYWNSak5KVGRGX3haeGVFNjJ0aWxTRHhxcFk?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury, sportu a cestovního ruchu školí rozhodčí pro sport pickleball. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilAFBVV95cUxONWlmWFpXcHlFV2EwblJfd090Qm1jZVl4SGxab29KdmpGYTRsbEd2UHR6QWJxVWtUSkpmT1JHUml0NFlBMnNlaFVSOVl5ZENBUE9TaHFXUkpBWVdpcHVRT3RrZWdBMURDc2FqSC13blJqaHB1VVBXZ2NJX3ZzZmVCTVZuTXc4Z0pxU09CNEZudGVhdnRR?oc=5"
+  },
+  {
+   "text": "Výpadek služeb? Ministerstvo připravilo manuál - Refresher.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqwFBVV95cUxNY1BzWklJWWhoMjZwSDVmTkRrZ1JCcjVzTmgtUy0zNEtzS3Y5OVhwYmNvVndnZHhUaUNwbnlwaHhyZVdqVVMyZl9xbDgzZThLaFVrcmhGNy1oblZDSkZXRzFBc2hFbkhBbU9KVGpaekU1bWdfbWx3NEdxc2RWS3A0aEItY1NyN0NlcnpXWEduWEh6empZVW1Mc1ljdDU1S192N05zMlowaDBqZFE?oc=5"
+  },
+  {
+   "text": "Can Tho pořádá kulturní program u příležitosti 80. výročí Národního dne odboje. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqAFBVV95cUxOYzBsaVp3Nlo4VFdsWnRBZDJIT2FJUjJiNk1tUnFsQkJlaEt1OGlkZFhGYlc4dGNwSWhaVXVnRDR4SjZaRmRZTUhxY0E5NU9pa0N4SG9vV25FTzlMY0tyd1YtaDVQajdWTS1iQ19idHR1aGRHVkpEOWpFYUl0bUo1YkpvbE5HVlQ0ZnpqWExWVUhjNUIzQk96SjR4a3FtU1FzR2NkODdkRFQ?oc=5"
   }
  ],
  "last_digest_date": "2026-12-19"
