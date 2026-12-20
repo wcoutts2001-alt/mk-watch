@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-20T17:40:07+00:00",
+   "last_success_at": "2026-12-20T20:44:45+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-20T17:40:07+00:00",
+   "last_success_at": "2026-12-20T20:44:45+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,16 +167,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-20T17:40:07+00:00",
+   "last_success_at": "2026-12-20T20:44:45+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:92f4037a514ca4e0",
-    "news:42ee954a8000bc99",
-    "news:2177680fd0bb6b1e",
     "news:c015dd95d2676460",
     "news:11a9683e60a44389",
     "news:c7d0ab1a01e1f472",
@@ -673,13 +670,26 @@
     "news:0cd959e5916b12d0",
     "news:6a7e59c9f0065904",
     "news:cd1b2fb5d353cd36",
-    "news:fa3a571a27e6d58f"
+    "news:fa3a571a27e6d58f",
+    "news:9fc6d17e3ccb535d",
+    "news:e2e4df3ca6cb51fd",
+    "news:7c67bce1330ba8d2"
    ],
-   "last_success_at": "2026-12-20T17:40:07+00:00",
+   "last_success_at": "2026-12-20T20:44:45+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-20T17:40:07+00:00"
+   "last_new_item_at": "2026-12-20T20:44:45+00:00"
   }
  },
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "text": "Ministr Klempíř k dalšímu fungování památníku v Lidicích - ParlamentniListy.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMivgFBVV95cUxNcHRNYXZ0Ylg2YkhaTlczRUtVb2EyRGV1cUxya0FkaG4yYzhmODNTR3ZJanVZX21WZnE0MTdRR3oteGtfeEtULVBMV1A4a3ZzdzUtc1FXS3o5NkZlRXEyUHNlUDZNdXg5U1pLMmIxa2FpWU9SRVNob1JLSE1zTVBJNlljdVVBM2txNEN0dlN2RmpDN2VnV3RlVkh5MHN3NjQ4a1A5Z29iUzBvT1djN09MQWxRYlhmdUpHM1FVMUNR?oc=5"
+  },
+  {
+   "text": "Diskuze: Klempíř je neschopný a Babiš slabý, řekla Šebelová. Vzkaz poslala i na adresu ministra Zůny - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwgFBVV95cUxPcEpzcWZkLTBEWE9vMTZRek9vUTRjdWtzV1RrbWVaNTdwWWR2QTN6VGlkTVRISi1melBaTUFOZ0VRSGhMc1lQMHRZYjdTWUptTEVVQUtzcWlBcFQ0TnZSVjNnNVQxM2JfZ0stR2swUVh6amRMS2ZsZFNZeHVvVlRXZGsycEVHc2hKZy1zSENhdTBLRGQ1QWNGODF1Y3FjUTh4d1ZDMFFaTW1WdzYyRkIwU05hX3dDbHk0emtMb3RCUlVEdw?oc=5"
+  },
+  {
+   "text": "Generální tajemník a prezident To Lam navštívil výstavu o proslulém malíři a mučedníkovi To Ngoc Vanovi. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirwFBVV95cUxNcGxvSlFudktENWUyQ0diMGJLanNHNE1ad3Nrc19pQzhHMTgxOE9TOWUxa3RFUkFjSGZyOTdlYVpvaTFrVWZ0TWFDWEZLV0doUVpLTnlDVW1SQlU0djU0c2JPRk9vYTdVUHhKWXRpcU0wRVhxdGpjX3B1eW9zMXg0OVZVS0MzNWVHNHkwT1FyX0dSWTdvQ2YzRlZVZEtQdmtpVmM0azBxTC1MLXdkNGxr?oc=5"
+  }
+ ],
  "last_digest_date": "2026-12-20"
 }
