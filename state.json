@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-21T11:15:03+00:00",
+   "last_success_at": "2026-12-21T20:17:01+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-21T11:15:03+00:00",
+   "last_success_at": "2026-12-21T20:17:01+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,35 +167,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-21T11:15:03+00:00",
+   "last_success_at": "2026-12-21T20:17:01+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:c7d0ab1a01e1f472",
-    "news:d64bc1ed93927035",
-    "news:b5bf15c280d4608a",
-    "news:5f140d457a0183b0",
-    "news:1473f2c758c5ce80",
-    "news:860408eaaf7584a3",
-    "news:97a4a5940c265bf5",
-    "news:aa18534efab9e4dc",
-    "news:d9bbac8ac78a78cc",
-    "news:07de949223773aa2",
-    "news:b09eb0aa8dafd46a",
-    "news:9c5910b67d992c1c",
-    "news:3e540cc25dc8fbed",
-    "news:558e39ba58543248",
-    "news:30d0b312473adece",
-    "news:9377c3b34e24d4b4",
-    "news:8db2a1a0ad557a25",
-    "news:7f96ab23696ba3f7",
-    "news:af6c496cbb8f899d",
-    "news:d0f670934c14979b",
-    "news:4f36932f21ab80ae",
-    "news:3c21227a2d180faf",
     "news:88bc7d5034b3f24f",
     "news:a040a98235ef9b19",
     "news:1d51d24d731e8db6",
@@ -673,31 +651,35 @@
     "news:e2e4df3ca6cb51fd",
     "news:7c67bce1330ba8d2",
     "news:3039f234edaabe01",
-    "news:c31701989e7d1ed9"
+    "news:c31701989e7d1ed9",
+    "news:e056de6a67b2984f",
+    "news:f89c9c4f5bb797b8",
+    "news:6126699e184ab036",
+    "news:44b3a456a5d539b5",
+    "news:b5a9bbf6d146c911",
+    "news:eb973903bb23b31d",
+    "news:12cba2d0e5291d7d",
+    "news:830ca8b32ac1de66",
+    "news:3c9fb5c9ffe6b26a",
+    "news:d35cae35401a76f7",
+    "news:60918da718c70667",
+    "news:d1c64a6ded545d7c",
+    "news:37a9599623ef9275",
+    "news:6f35bb7777f27031",
+    "news:17e8fae5da4d1812",
+    "news:86b464d5fe581af2",
+    "news:7bad5a2159586c44",
+    "news:c81bd7f84938bb1b",
+    "news:30a223a29634c8c3",
+    "news:f9d521e235527ea0",
+    "news:7655e3fdd0d714d9",
+    "news:ba28729be28c0cd7"
    ],
-   "last_success_at": "2026-12-21T03:44:44+00:00",
+   "last_success_at": "2026-12-21T20:17:01+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-21T03:44:44+00:00",
-   "first_error_at": "2026-12-21T11:15:03+00:00",
-   "last_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Ministerstvo+kultury%22+OR+%22ministr+kultury%22+OR+Klemp%C3%AD%C5%99+when:2d&hl=cs&gl=CZ&ceid=CZ:cs"
+   "last_new_item_at": "2026-12-21T20:17:01+00:00"
   }
  },
- "digest_queue": [
-  {
-   "text": "Ministr Klempíř k dalšímu fungování památníku v Lidicích - ParlamentniListy.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMivgFBVV95cUxNcHRNYXZ0Ylg2YkhaTlczRUtVb2EyRGV1cUxya0FkaG4yYzhmODNTR3ZJanVZX21WZnE0MTdRR3oteGtfeEtULVBMV1A4a3ZzdzUtc1FXS3o5NkZlRXEyUHNlUDZNdXg5U1pLMmIxa2FpWU9SRVNob1JLSE1zTVBJNlljdVVBM2txNEN0dlN2RmpDN2VnV3RlVkh5MHN3NjQ4a1A5Z29iUzBvT1djN09MQWxRYlhmdUpHM1FVMUNR?oc=5"
-  },
-  {
-   "text": "Diskuze: Klempíř je neschopný a Babiš slabý, řekla Šebelová. Vzkaz poslala i na adresu ministra Zůny - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwgFBVV95cUxPcEpzcWZkLTBEWE9vMTZRek9vUTRjdWtzV1RrbWVaNTdwWWR2QTN6VGlkTVRISi1melBaTUFOZ0VRSGhMc1lQMHRZYjdTWUptTEVVQUtzcWlBcFQ0TnZSVjNnNVQxM2JfZ0stR2swUVh6amRMS2ZsZFNZeHVvVlRXZGsycEVHc2hKZy1zSENhdTBLRGQ1QWNGODF1Y3FjUTh4d1ZDMFFaTW1WdzYyRkIwU05hX3dDbHk0emtMb3RCUlVEdw?oc=5"
-  },
-  {
-   "text": "Generální tajemník a prezident To Lam navštívil výstavu o proslulém malíři a mučedníkovi To Ngoc Vanovi. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirwFBVV95cUxNcGxvSlFudktENWUyQ0diMGJLanNHNE1ad3Nrc19pQzhHMTgxOE9TOWUxa3RFUkFjSGZyOTdlYVpvaTFrVWZ0TWFDWEZLV0doUVpLTnlDVW1SQlU0djU0c2JPRk9vYTdVUHhKWXRpcU0wRVhxdGpjX3B1eW9zMXg0OVZVS0MzNWVHNHkwT1FyX0dSWTdvQ2YzRlZVZEtQdmtpVmM0azBxTC1MLXdkNGxr?oc=5"
-  },
-  {
-   "text": "Galerie: Klempíř pod zdrcující kritikou. Šebelová si nebrala servítky, Boris Šťastný mluvil o vyhazovu - Extra.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizgFBVV95cUxOY3djQU1VdTFudTBPX1hna1JGUURXRkMzSTBmOXc3YU9UYklnQzZkQTlZcjNsaDU5N1k1WW5tUUdYX3FDMTZEZ19UeDdpTDJQeHdEMnBfajMwLUE3QVFXa3JWcFVjaGFhcVVuWmxBeUNfRnRTUWJ3eVZrb3lhQ09HTVRFUjJ2a3g2OVZRdThqNE1SdnN2VFp5VkIzcGg5NGtVdGFiRFhBWXdxMGktckMwdkEtYm43SU5melB5Y1hhY0hCTGtNS1FyWGc4UlFKdw?oc=5"
-  },
-  {
-   "text": "Klempíř je neschopný, tvrdí Šebelová. Motoristé za ním stojí: “Nemá to jednoduché” - Seznam\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuwFBVV95cUxNRjBwS2ZKMXF1NDlBN1h6MU94VmdrYmdKNlhUNnVNSXVnUXlVMC1rel84NGRXZk5XQjYtSXlpMHlVUzdqRkJfbmM0TVNGa0pGZHI2ZURwZmxKMkNTUmRmZVRBTUFEaFUybnZKbE1HZHlnZ1JzekttcFE5U0lQY1d1d2xjR1llalFTcGhKZkFzN3d4VFBBcFVXdHVOZUhnLVhEOEp3T1Q3V2Y3SDJ2TkxXbi1RbTBqR3BVeFE4?oc=5"
-  }
- ],
- "last_digest_date": "2026-12-20"
+ "digest_queue": [],
+ "last_digest_date": "2026-12-21"
 }
