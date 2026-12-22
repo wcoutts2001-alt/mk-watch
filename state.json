@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-22T09:20:08+00:00",
+   "last_success_at": "2026-12-22T17:02:59+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-22T09:20:08+00:00",
+   "last_success_at": "2026-12-22T17:02:59+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,28 +167,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-22T09:20:08+00:00",
+   "last_success_at": "2026-12-22T17:02:59+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:f10f8ab63fbe2c22",
-    "news:758c2514ec857581",
-    "news:c2b6eb8ab0a491c9",
-    "news:d5918dce39e2ebca",
-    "news:b6ddd113d0c1a3bd",
-    "news:e2da1f5020ab0d8e",
-    "news:48c23e8f20893789",
-    "news:cfb847505554a48c",
-    "news:1bfd30495aba6691",
-    "news:ac47c6ab8ac442a1",
-    "news:cdb8645400bf8548",
-    "news:a0661048029546a8",
-    "news:ec66f53cdd1ce1b2",
-    "news:2ef9a43d41ed9e57",
-    "news:43a476ad00e9d7c1",
     "news:f244e15168e991c3",
     "news:ba353ed20fd43b20",
     "news:1d6b1c648592c644",
@@ -673,47 +658,28 @@
     "news:46a54bb328e0c6be",
     "news:f00fe2b73772910a",
     "news:28e9a91625eac3b8",
-    "news:4b7bb7b5d0148517"
+    "news:4b7bb7b5d0148517",
+    "news:e2dbe57d9afa45d4",
+    "news:dbcb86808c37ef65",
+    "news:599f03516530aeba",
+    "news:a7195079fcc10c87",
+    "news:e1ad6d0948d8b37b",
+    "news:079bb908a3b8383e",
+    "news:c592bd6ebf4b57ce",
+    "news:8a0a0796675ac9a8",
+    "news:37afbdaaf22274d8",
+    "news:ea4d041a490fd31e",
+    "news:efd58f4907360fac",
+    "news:9e3719241f5c25fa",
+    "news:45c9109b82f5a4d6",
+    "news:d2a8f1c29e22d72d",
+    "news:217b1e02a7e8f53e"
    ],
-   "last_success_at": "2026-12-22T09:20:08+00:00",
+   "last_success_at": "2026-12-22T17:02:59+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-22T09:20:08+00:00"
+   "last_new_item_at": "2026-12-22T17:02:59+00:00"
   }
  },
- "digest_queue": [
-  {
-   "text": "Kabinet schválil střednědobé výhledy Státního fondu audiovize - České noviny\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiU0FVX3lxTFBFXy1xNjVXSWdOczNITFZGamFJVWJrbDdnaUVPQlFVclJPbnZicFhtVlNPcW1GSVVUZXpvem1PNUlCdDNLbUtkNXUyQWlKZTRFSS1v?oc=5"
-  },
-  {
-   "text": "„Systém bude předvídatelný a transparentní tak, jak nám ukládá evropské nařízení EMFA,“ - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiSEFVX3lxTFBOSEZCd1dFUEktcFJJTXIwczZfc2tXd193WTgycmV4Q3hwV1haN1R5NEVpRENxWkxLaXJOTGNNLW9JOWNJMkxwUw?oc=5"
-  },
-  {
-   "text": "Kritika Klempíře sílí. Neměl by být ministrem, míní Pospíšil, přisadil si i koaliční poslanec - CNN Prima NEWS\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ1ZNNDR1QWRnMHpQeWRpVGtaaXVjTEp3dEhUdllCUHJUWXh2T1NfQ0V1NlpLS2ZhNU5nTVRhV3ZjY2VQSy1RZ3VnX0hlRkhKZXpvdDJ6b1BBR0ZQcG0zTEpLbXdSQXowV2V4UkF2YW05cHVjV2ZZQjNGTHJzNm95c2RuUHZuVFFQSFp3dnVhWU5fNGUzZzMtLVdrcXFJa3RtZHY5XzdaZjV2WTIxZDNYM1g2SElDMlYydHE4?oc=5"
-  },
-  {
-   "text": "Ben Lerner a Klempíř jako naše déjà vu - Seznam\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMihwFBVV95cUxQaktteE13VjN4dWpzNEs3bGtXdF9NbzNBU1VSSmVPSE81M2Y0elVNMl9GS1UyR2Fva2ZHZ2NvdVlHTVZiV2hnZUl3WVUzeHNXRVpIaWE0VVFvci1YZWVPMzJ2aG42TlRtOFRKOVF4Nk80VDVqVmxwcEJ5MndSYzVQY25BRUNDeEE?oc=5"
-  },
-  {
-   "text": "Zvýšení bezpečnostních opatření při organizaci festivalů a příprava na festivalovou sezónu 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipAFBVV95cUxPU09XeGM3MWJYRGVSRklidzlBMWdWOHFkUHA2NkxGSnU1N0ZBYU9JYks1QVRjZ3hNc19ORldMSTF6WmgzLWdsanIxWGtGUmJTVVhIUmp3SWdLa2NwQWpnUUh5eGVhNGJHMEl4TjlLek5qM3FaM0o5ZExTTEdXYUp6Y0lVSS1ZVzdNaFA3UG12S0VnVkN4dkNLbE9kRWdUclc4aVQydw?oc=5"
-  },
-  {
-   "text": "Dak Lak: Slavnostní zahájení Národní výstavy studentského a mládežnického výtvarného umění 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMioAFBVV95cUxPdnExTmlDNEtRd0U2UE1BWnFGcmpGay1tM3Y4UjJteWQxU1JDdFZCRXNTOWpmcE5jZEJVZGgxWk1MTFoxUEZ5U0xDYnZXZUJTazJ0djBtQk5jdjl1WmdwWFJmbHVOUnB2b2V6WXBBVHdobmo2Ym03MmFDYjZLZURkaHp4aUtFZ015c19UMWM0WWVtYS1YWFBjYVE1Y2FzZ25Z?oc=5"
-  },
-  {
-   "text": "Kauza Lidice graduje: Stehlík vytáhl účty a mluví o lynči syna. Ministr Klempíř má podporu Motoristů - Reflex.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4wFBVV95cUxQblFwLXBwNEN3QjFvcjhIaW5id3JsbU5uaVhYcUhSX05sS1hJaDhXNGwxLTl1MVliY205QTRZaFp2eHNyZHBSOG9qeFl6VWVyQ2Jic3IyQXJuMjg4a2tnS2lfd2ZFbl9OVEZabXdPMGV0Um93WFN4SzVnQmtGcGRZaXh0cnpuZ3dneFZRdE84V0l5UzZWWHg5ZGg3bTRla2xZV0xTSThnS2lkeUs4RHBaQXE1eElFUmF1VEExMHhBYXpaUlVhSWxUTzRoUzFuOFN6TzNpcmZkR0xPeFRUcUlYNU5JZw?oc=5"
-  },
-  {
-   "text": "Klempíř už čelí kritice i ze strany koaličních partnerů - https://zpravycr.cz/\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiggFBVV95cUxPS2JndC1IRHdLQVpDdlZCdUpOZUloUWNwWnVEOXh4ZGlPQlA0MkxaT0tIa1JHajBmbXN1U0tWYThHSkUtWUE5RjAwTFdWcUE3RXFrT2xtZWRLTEp5aHZhVTlMMlNaVzY5WGtCWWlvNFVBVGhUSzZtMDVaUjZkSEttb2N3?oc=5"
-  },
-  {
-   "text": "GALERIE: Zeman vzkázal do Varů: „Snobská sebranka a nadlidi.“ Odložení roušek prošetřuje hygiena | FOTO 18 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3AFBVV95cUxQaUlkOGNUYlIzY0xJUE9XRlViLTZJbzN5b09BUzRyUmF1UHl5TVZsUUtTS09rSThkLTN3dDJ3Rld3RmxlTVlvcHVYYWJtTm1vMVBZOEh1WFlyd1I4NzVRci1tMDhYdzJVRm9ZYlpqY09NUnJYeHhlaHBKb1ltSXhYVGxPX1B3alVwd1pGRFZFM0p6TWdjRWxmNmhkenQwanJvQXFXemN0RjZHZ280c190MHE4cVVuSHhTNTZRMW5NalJibkIzQUdiZ09SVU1IZnEzcTVIbXNMY05YeXpC?oc=5"
-  },
-  {
-   "text": "Janek Ledecký zchladil Otu Klempíře: Připomněl společné večírky i jeho spolupráci s StB - Médium.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2AFBVV95cUxPeDRYRWpsczBLYWdOS0Z6aWJXVHpta2lNVnRpV1pwNVpzRTg5Z1d4NUR2T3VxZ2JySG8tcDljRHppOW5ONU9wTUhBMzd3WExCS25wX0hIQ054MzVYMGRQMGF3bFdBeDROcFJzQ2hld01qbV9BWUpzVDBXcFRZSzc2UTV4dHZlMm91enVXR1pVQ2J3MXNRcDVoZzhCSW5NTTNJSDdLSnpWTkNuMGpXeHJEa1RIUjVLUWtwUjBzYkNybXlwVW1oYmZNU2NEM0VYaWVMUnNWYlhGMU8?oc=5"
-  },
-  {
-   "text": "Souhrn aktualit o aktivitách v sektoru kultury, sportu a cestovního ruchu k 21. prosinci 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimgFBVV95cUxPSHMwbWRxeHN3Rnh6UnlHaWwxUzc5MzBURk9EOUxocHJ3bUg2R0c0SmRqWUdWTFVMdXkxZF9CUEw4RVRzbUIxdFFzUzE0WU0wSDVGVTBRZS1aTDVvSHlzZzBGLUdjMWNhMnJjWGZ5RTEyVlJqV1JsS0dGQ1BXTlNTR0duaUs1ZFBIRFNsSms5OEJwemhYOUJ1RWx3?oc=5"
-  }
- ],
- "last_digest_date": "2026-12-21"
+ "digest_queue": [],
+ "last_digest_date": "2026-12-22"
 }
