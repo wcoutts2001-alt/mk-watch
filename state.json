@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-22T17:02:59+00:00",
+   "last_success_at": "2026-12-22T21:56:18+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-22T17:02:59+00:00",
+   "last_success_at": "2026-12-22T21:56:18+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,17 +167,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-22T17:02:59+00:00",
+   "last_success_at": "2026-12-22T21:56:18+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:f244e15168e991c3",
-    "news:ba353ed20fd43b20",
-    "news:1d6b1c648592c644",
-    "news:a275cd4972bebb9c",
     "news:05e8d317330efee0",
     "news:2f7d1124bf9f3914",
     "news:07ef86190492546b",
@@ -673,13 +669,27 @@
     "news:9e3719241f5c25fa",
     "news:45c9109b82f5a4d6",
     "news:d2a8f1c29e22d72d",
-    "news:217b1e02a7e8f53e"
+    "news:217b1e02a7e8f53e",
+    "news:a30363a777ce8d3a",
+    "news:38c6ca7e8c366a58",
+    "news:ad9891207a5e8bea",
+    "news:c012be73bce862de"
    ],
-   "last_success_at": "2026-12-22T17:02:59+00:00",
+   "last_success_at": "2026-12-22T21:56:18+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-22T17:02:59+00:00"
+   "last_new_item_at": "2026-12-22T21:56:18+00:00"
   }
  },
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "text": "GALERIE: Zeman vzkázal do Varů: „Snobská sebranka a nadlidi.“ Odložení roušek prošetřuje hygiena | FOTO 8 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2wFBVV95cUxNS3o2eHpLNzF4Si0wU2pFZ2lXeUxjRXhocDE4bEJIUk9LTERtalgySlV3aktqVzRQcUJRaExYVnl4bDRUNGdkdlVRWFBPZEZ2RjFZMzg5Y253a0pmNzZiM1BvZDdmWTBaWllCZjVobnZSVEpKeTBFZE1UTVpfWTVjNlNWRV9xaDE1dnV2VW1vT0NKUjZLaG1haTVkYmRVLXJLRkN0Sk1iaGMtQ2lkaHRxT2M5X3dNZi13Tmp6eXlJVk9jbG1ZcGVnZ3lJMDBYcmNqVkotWkVOay1zNlE?oc=5"
+  },
+  {
+   "text": "Babišova vláda mění manažery. Ve vrcholných funkcích skončily už desítky šéfů - TN.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwAFBVV95cUxPUnF1TFNHbU10NzhtWU5NeWU2Vnd4QmtmdHRyWVZkNkl0X3duTmI5V3ZyUXNBMG96bmpyNjlDQUNuampmREU2ZWhvdFA3NzFkT291OFFBQ3lJZzdLUjNMbjN4aHBKQnFVVDdLUUlONmRlYmY3STd2UXhOZEZoc21qbmRlSEZVemNfRUFub2EtRVRCbW9pclhBT3ZIQ00xWXlQRl90U3JacjFfSEtDbGtfRWtCX1V4OHBzalVqeDVOWU4?oc=5"
+  },
+  {
+   "text": "Galerie | Odpor ke Klempířovi roste. Ve vládě nemá co dělat, myslí si politici - Globe24.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirAFBVV95cUxNN2RtcWk4ZDFtQU5PMGpUTnhiN0c3LTZEcVBtWmJXSUdoVWhpSFZWY1JIOG40dXF0ck95VWx5a1hVRDFaZm4tUGVXQnZwQ2JPbG1nM2gxbVdiUWV3blcwdjctcmFlQVlOSEx5RUQ4M05ZSTVUakdCekVZa0dIN1Rxai1nSFZLMWFsaXJUU1FFWDdZSFFsVmpDMTR3VTNsbktuZWs3YnFyRkpweU1B?oc=5"
+  }
+ ],
  "last_digest_date": "2026-12-22"
 }
