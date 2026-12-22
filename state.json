@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-21T20:17:01+00:00",
+   "last_success_at": "2026-12-22T02:17:00+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-21T20:17:01+00:00",
+   "last_success_at": "2026-12-22T02:17:00+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,20 +167,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-21T20:17:01+00:00",
+   "last_success_at": "2026-12-22T02:17:00+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:88bc7d5034b3f24f",
-    "news:a040a98235ef9b19",
-    "news:1d51d24d731e8db6",
-    "news:592ebe216aa80bcd",
-    "news:2be237e749b1132d",
-    "news:911d9f4d4a7bf825",
-    "news:522e4a1ea5d711e8",
     "news:2ba4471ca9dc0532",
     "news:4c6157c060ca8c85",
     "news:4886f66a47b82c31",
@@ -673,13 +666,39 @@
     "news:30a223a29634c8c3",
     "news:f9d521e235527ea0",
     "news:7655e3fdd0d714d9",
-    "news:ba28729be28c0cd7"
+    "news:ba28729be28c0cd7",
+    "news:60dec45816c3cbcb",
+    "news:eae83e165c321c48",
+    "news:ff88bae7b5cbcbba",
+    "news:5c04f33f701310a9",
+    "news:14a55e448b563d8e",
+    "news:777fcc052bc8942b",
+    "news:ab74165f11171512"
    ],
-   "last_success_at": "2026-12-21T20:17:01+00:00",
+   "last_success_at": "2026-12-22T02:17:00+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-21T20:17:01+00:00"
+   "last_new_item_at": "2026-12-22T02:17:00+00:00"
   }
  },
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "text": "Kabinet schválil střednědobé výhledy Státního fondu audiovize - České noviny\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiU0FVX3lxTFBFXy1xNjVXSWdOczNITFZGamFJVWJrbDdnaUVPQlFVclJPbnZicFhtVlNPcW1GSVVUZXpvem1PNUlCdDNLbUtkNXUyQWlKZTRFSS1v?oc=5"
+  },
+  {
+   "text": "„Systém bude předvídatelný a transparentní tak, jak nám ukládá evropské nařízení EMFA,“ - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiSEFVX3lxTFBOSEZCd1dFUEktcFJJTXIwczZfc2tXd193WTgycmV4Q3hwV1haN1R5NEVpRENxWkxLaXJOTGNNLW9JOWNJMkxwUw?oc=5"
+  },
+  {
+   "text": "Kritika Klempíře sílí. Neměl by být ministrem, míní Pospíšil, přisadil si i koaliční poslanec - CNN Prima NEWS\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ1ZNNDR1QWRnMHpQeWRpVGtaaXVjTEp3dEhUdllCUHJUWXh2T1NfQ0V1NlpLS2ZhNU5nTVRhV3ZjY2VQSy1RZ3VnX0hlRkhKZXpvdDJ6b1BBR0ZQcG0zTEpLbXdSQXowV2V4UkF2YW05cHVjV2ZZQjNGTHJzNm95c2RuUHZuVFFQSFp3dnVhWU5fNGUzZzMtLVdrcXFJa3RtZHY5XzdaZjV2WTIxZDNYM1g2SElDMlYydHE4?oc=5"
+  },
+  {
+   "text": "Ben Lerner a Klempíř jako naše déjà vu - Seznam\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMihwFBVV95cUxQaktteE13VjN4dWpzNEs3bGtXdF9NbzNBU1VSSmVPSE81M2Y0elVNMl9GS1UyR2Fva2ZHZ2NvdVlHTVZiV2hnZUl3WVUzeHNXRVpIaWE0VVFvci1YZWVPMzJ2aG42TlRtOFRKOVF4Nk80VDVqVmxwcEJ5MndSYzVQY25BRUNDeEE?oc=5"
+  },
+  {
+   "text": "Zvýšení bezpečnostních opatření při organizaci festivalů a příprava na festivalovou sezónu 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipAFBVV95cUxPU09XeGM3MWJYRGVSRklidzlBMWdWOHFkUHA2NkxGSnU1N0ZBYU9JYks1QVRjZ3hNc19ORldMSTF6WmgzLWdsanIxWGtGUmJTVVhIUmp3SWdLa2NwQWpnUUh5eGVhNGJHMEl4TjlLek5qM3FaM0o5ZExTTEdXYUp6Y0lVSS1ZVzdNaFA3UG12S0VnVkN4dkNLbE9kRWdUclc4aVQydw?oc=5"
+  },
+  {
+   "text": "Dak Lak: Slavnostní zahájení Národní výstavy studentského a mládežnického výtvarného umění 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMioAFBVV95cUxPdnExTmlDNEtRd0U2UE1BWnFGcmpGay1tM3Y4UjJteWQxU1JDdFZCRXNTOWpmcE5jZEJVZGgxWk1MTFoxUEZ5U0xDYnZXZUJTazJ0djBtQk5jdjl1WmdwWFJmbHVOUnB2b2V6WXBBVHdobmo2Ym03MmFDYjZLZURkaHp4aUtFZ015c19UMWM0WWVtYS1YWFBjYVE1Y2FzZ25Z?oc=5"
+  }
+ ],
  "last_digest_date": "2026-12-21"
 }
