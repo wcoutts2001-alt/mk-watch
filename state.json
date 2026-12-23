@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-22T21:56:18+00:00",
+   "last_success_at": "2026-12-23T01:57:10+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-22T21:56:18+00:00",
+   "last_success_at": "2026-12-23T01:57:10+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,14 +167,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-22T21:56:18+00:00",
+   "last_success_at": "2026-12-23T01:57:10+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:05e8d317330efee0",
     "news:2f7d1124bf9f3914",
     "news:07ef86190492546b",
     "news:6b21510416a1f868",
@@ -673,11 +672,12 @@
     "news:a30363a777ce8d3a",
     "news:38c6ca7e8c366a58",
     "news:ad9891207a5e8bea",
-    "news:c012be73bce862de"
+    "news:c012be73bce862de",
+    "news:74c8a1fb540b086b"
    ],
-   "last_success_at": "2026-12-22T21:56:18+00:00",
+   "last_success_at": "2026-12-23T01:57:10+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-22T21:56:18+00:00"
+   "last_new_item_at": "2026-12-23T01:57:10+00:00"
   }
  },
  "digest_queue": [
@@ -689,6 +689,9 @@
   },
   {
    "text": "Galerie | Odpor ke Klempířovi roste. Ve vládě nemá co dělat, myslí si politici - Globe24.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirAFBVV95cUxNN2RtcWk4ZDFtQU5PMGpUTnhiN0c3LTZEcVBtWmJXSUdoVWhpSFZWY1JIOG40dXF0ck95VWx5a1hVRDFaZm4tUGVXQnZwQ2JPbG1nM2gxbVdiUWV3blcwdjctcmFlQVlOSEx5RUQ4M05ZSTVUakdCekVZa0dIN1Rxai1nSFZLMWFsaXJUU1FFWDdZSFFsVmpDMTR3VTNsbktuZWs3YnFyRkpweU1B?oc=5"
+  },
+  {
+   "text": "Šíření obrazu Vietnamu jako mírumilovné, humánní země bohaté na kulturní identitu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiigFBVV95cUxNUlRSSHk3VWJ0MzhQTkE1dVNGOHNDeUdsWHkzTEwzcENwd1JtSEVGbDNNNGtIQTdmNXZ2MnlnWHB2ek5QWmFRUXJhNUZFLVVvM3g5NU9YZ29lWHg1eEFFMXc4Snl5TDdial91NG43RDJ6RXA0aWE3SGFQNXQ4aDlDNTVzUjEtNEI0V1E?oc=5"
   }
  ],
  "last_digest_date": "2026-12-22"
