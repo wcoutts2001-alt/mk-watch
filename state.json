@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-23T15:55:14+00:00",
+   "last_success_at": "2026-12-23T21:01:18+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -160,7 +160,7 @@
     "instagram:dd974dc4223323a6",
     "instagram:a4901e59e6399ce2"
    ],
-   "last_success_at": "2026-12-23T15:55:14+00:00",
+   "last_success_at": "2026-12-23T21:01:18+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-23T15:55:14+00:00"
   },
@@ -168,15 +168,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-23T15:55:14+00:00",
+   "last_success_at": "2026-12-23T21:01:18+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:2bc7b0b987b01359",
-    "news:a9904bb599388aad",
     "news:0e01757df11a95d5",
     "news:011acd007eedc7de",
     "news:264dfd3e38d4e7f2",
@@ -674,59 +672,15 @@
     "news:f21d6ceb5c573490",
     "news:5edf6987d21d1be0",
     "news:5218449716bc6c3c",
-    "news:5fe1916913e82fcf"
+    "news:5fe1916913e82fcf",
+    "news:565d8eb6765cbfe4",
+    "news:0fc6d02d7c254340"
    ],
-   "last_success_at": "2026-12-23T15:55:14+00:00",
+   "last_success_at": "2026-12-23T21:01:18+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-23T15:55:14+00:00"
+   "last_new_item_at": "2026-12-23T21:01:18+00:00"
   }
  },
- "digest_queue": [
-  {
-   "text": "GALERIE: Zeman vzkázal do Varů: „Snobská sebranka a nadlidi.“ Odložení roušek prošetřuje hygiena | FOTO 8 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2wFBVV95cUxNS3o2eHpLNzF4Si0wU2pFZ2lXeUxjRXhocDE4bEJIUk9LTERtalgySlV3aktqVzRQcUJRaExYVnl4bDRUNGdkdlVRWFBPZEZ2RjFZMzg5Y253a0pmNzZiM1BvZDdmWTBaWllCZjVobnZSVEpKeTBFZE1UTVpfWTVjNlNWRV9xaDE1dnV2VW1vT0NKUjZLaG1haTVkYmRVLXJLRkN0Sk1iaGMtQ2lkaHRxT2M5X3dNZi13Tmp6eXlJVk9jbG1ZcGVnZ3lJMDBYcmNqVkotWkVOay1zNlE?oc=5"
-  },
-  {
-   "text": "Babišova vláda mění manažery. Ve vrcholných funkcích skončily už desítky šéfů - TN.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwAFBVV95cUxPUnF1TFNHbU10NzhtWU5NeWU2Vnd4QmtmdHRyWVZkNkl0X3duTmI5V3ZyUXNBMG96bmpyNjlDQUNuampmREU2ZWhvdFA3NzFkT291OFFBQ3lJZzdLUjNMbjN4aHBKQnFVVDdLUUlONmRlYmY3STd2UXhOZEZoc21qbmRlSEZVemNfRUFub2EtRVRCbW9pclhBT3ZIQ00xWXlQRl90U3JacjFfSEtDbGtfRWtCX1V4OHBzalVqeDVOWU4?oc=5"
-  },
-  {
-   "text": "Galerie | Odpor ke Klempířovi roste. Ve vládě nemá co dělat, myslí si politici - Globe24.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirAFBVV95cUxNN2RtcWk4ZDFtQU5PMGpUTnhiN0c3LTZEcVBtWmJXSUdoVWhpSFZWY1JIOG40dXF0ck95VWx5a1hVRDFaZm4tUGVXQnZwQ2JPbG1nM2gxbVdiUWV3blcwdjctcmFlQVlOSEx5RUQ4M05ZSTVUakdCekVZa0dIN1Rxai1nSFZLMWFsaXJUU1FFWDdZSFFsVmpDMTR3VTNsbktuZWs3YnFyRkpweU1B?oc=5"
-  },
-  {
-   "text": "Šíření obrazu Vietnamu jako mírumilovné, humánní země bohaté na kulturní identitu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiigFBVV95cUxNUlRSSHk3VWJ0MzhQTkE1dVNGOHNDeUdsWHkzTEwzcENwd1JtSEVGbDNNNGtIQTdmNXZ2MnlnWHB2ek5QWmFRUXJhNUZFLVVvM3g5NU9YZ29lWHg1eEFFMXc4Snl5TDdial91NG43RDJ6RXA0aWE3SGFQNXQ4aDlDNTVzUjEtNEI0V1E?oc=5"
-  },
-  {
-   "text": "„Za třináct let jsem tohle nezažil.“ Babišův poslanec se opřel do Klempíře - Aktuálně.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2AFBVV95cUxPZ1JvNnQ1NHdvdUFZVmJJaWI5dFE2eE91V0QwSEdabDA5SUJRd0ZsWGpzTHcwMVJMZjNzUUJ5UWJUS2F5Q3ZUM196UFhld29xMHRjcUE0Ukt4S0JlY3d3Y0NvLXlmMFR5bWh0SDcyRi1jWVpEc2tHRVdPVDRtcE9Zcmp1eFJuckFmWVhhVHRuZXIyM3dzTGdHMkdiT1FTT0hjaHpkd0l2NVBuajM2ZHduRVJ0Z2dUeFU0VlhYUm1NT2FlczdVaU45ZXpJRkhHVHNad3o4MU44ZlU?oc=5"
-  },
-  {
-   "text": "„Jeho neschopnost je prostě úžasná.“ Známý spisovatel nevyloučil, že Klempíř plní zvláštní úkol - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitAFBVV95cUxORExVQkt5U3VpRVpmNUpXcGZ5Ym1Uam9YTGN5NXZtUTRqeV9qRVJiQkRsakZYZzc4bm5rejFkTzViUTFTQmdCUzk0bF9EeGFzQ01YcWpaLW5zMGo1ZnlRQU1jOTgwYjVFbDR1enhIM3VUS09GQzJGWG1zVlNEZ294TEdFamk3RUtsSFVxeEJXRU12ZEtsdDF4RURzRktFTjFwZjlvY2p3bGU4R1FjN2FZcGNvelk?oc=5"
-  },
-  {
-   "text": "Klempíř terčem další kritiky. Rýpl si do něj známý zpěvák, sám má politické ambice - Extra.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitAFBVV95cUxNYzR5SEhha1VITDc4aW1MZjJTTFdrb05lbGNNM3hxYnFTQ0hfWlFYUy11dkhVa3AxNHBibS1DNzZacEpqS0QteXZjNkowQzdfc3lBcWpaLW9mclJNV0ZreF8yb2wyN0dwa0lPTkNmNFRSbDFqaldZR2xjdW5fUVhSZmdFRThYRW0wbkNkNEN5VXRtbXdNLVN6LWwyUWJrQVZuWjUybzFGcXdlTm5Ea09QVzljZ1g?oc=5"
-  },
-  {
-   "text": "Fotografická série o cestě za pozůstatky padlých vojáků získala první cenu na soutěži Happy Vietnam 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipwFBVV95cUxONU5MLWNWeWJVd19Wb0lNTDNPZmhaN0VQS1FXVlZOSXoxcnVJYUN6V3JzLVp3YVp0MUZLOXRuWnBiWElMUWY0ZHN5UHJHdWpSQU1uVkN4VThXQUNoZmdsc3JLeV9GS0ZnNi1vNkJyb3dVbC1kN2lfSmo5UUdpUWtsbWUzbjMwOWRLVzdHNXBEWWplbHpRY2Uyd0c4d2M3bjBmc1RudVFJRQ?oc=5"
-  },
-  {
-   "text": "Rádi bychom poděkovali Johanně Kammerlanderové, dědičce rodu Walderode, za její velkorysý krok. Rozhodnutí...\n(Instagram)\nhttps://www.instagram.com/p/DhSgBScKrHO/"
-  },
-  {
-   "text": "Vstupy zdarma do galerií budou pokračovat i příští rok, oznámil Klempíř - Novinky\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxNOEJsWEtsOC1IS0pSUDBINEUtZE96UlBpbEF1MGJiZmZ1cklMZWQtckozb0RPVF9oZXBJaURMS0ZlREdxR1VwX1pVRnM2RXVTekwyNGlJV29iOVZ2R0VaRnFhaXB6RFcycE9Cd1cyTmRRdzFPN0RFUnJxcFFvYjNRVEw4MEo1LUV3dzBzdjZyQTE3Wkx2QkR5TnhEeFhHQ0xwZUZIeWkwZHpUaXVsRmQ4aVBBbHl5elU?oc=5"
-  },
-  {
-   "text": "Turek bude pečovat o svá auta, Klempíř skládat texty pro Kohabitaci. Politici prozradili, jak stráví Vánoce - iDNES.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMisAFBVV95cUxNc1c5elR6d1lPNDVHUng4aTQtR1hibVVwZzduMnpUOTFFNUFwdjFIbDFlOGQtSWxmdmZOQllVWTVHQW5HQnRrRFRIUEpIUWtTRU5Da3dfY3huSUFONXNzWGRIdno3RDJ4cThXOEhvaThTZnllOFlacWk4R3hwUGtuc1M1NVZZRDdsRXRUQlhiczdkaUxjbmt3R2MyaUVzZ1dUVVNUSFJvMUZyaFJaa1BLQw?oc=5"
-  },
-  {
-   "text": "Volné vstupy do státních muzeí a galerií o prvních nedělích budou pokračovat - České noviny\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiU0FVX3lxTE5lekVBaXVHU3U4R0p6Q2tmQTJtMXpRSnVwUTFxY1dPbnFqZnBuQXp0cWxpbGMwRWRxYVNqQjNQdnMyNWZSNHc3MTBNR0JfZExKWURz?oc=5"
-  },
-  {
-   "text": "Brambory pod stromeček pro Motoristy. Politolog zhodnotil rok Babišovy vlády, nejhůř u něj dopadl Klempíř - Život v Česku\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixgFBVV95cUxOMmZVVExVcE9EZ0lFNlVHMkxUTkgxTGxuZWVHeTlnbjZtWW1nY3B3YXR6dUJfU285UTZXN3hFY2Q1SlNpcHhpbW9JdTlJNXdpRnV1UDdPREppLWM5TzVxZ1V1WllHazVHY1RzblhnT0l4T0h1Z2RxR0JHYVpXY2p1VmlwVzY3RXNGd1NtSGlYLWpJSVl0NUJzNk1BbFZFcWV5MmtTOVlwOHlyaEMwN2UwUXZ0dmdJeEVGUHQtWVVHREl6SXBKSEE?oc=5"
-  },
-  {
-   "text": "Praze došla trpělivost, opraví Libeňský most: „Na ministerstvo kultury nebudeme čekat,“ říká Dolínek - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi6AFBVV95cUxNeWNJMkl6SlRLSDljWlRKVHhpdmFWZk41Ty10U1MzUExWRHM4bldWc1M1ZVpoWWZ4ckd4NGVoU2k2RTNZbnlZbERiWWFkV25fTlFvblFKMGdVRXJuRVBwYzEweUQwWjVubkRjMVUwVU9DVDRLSDBUd296cHdWX1VkLUU3UzhSa1RxRU9IWmFRdmhSVWcwWlAxYldOOU5RdEhhb2hjZkNzbDVHc3Jrc3RrWFRiUWdCdFFpUVd5c3hyV0VKamJUcTJHbm05VWk3dldURlEwcXlSdE1nLVJiQ1YtM3pXNXA5YS04?oc=5"
-  },
-  {
-   "text": "Alena Derzsiová: Nechci ministra kultury, kterému se nedá věřit jediné slovo - Deník Referendum\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMioAFBVV95cUxPLUJhNzBsVldfT18wdHcwcy1kbTZrUnplbnZyd2R1MHBkRm9wZ1dyVDEwUGZfbkxEbk9SZ0NqUlF5M1BCLUp3NGdCLTIzdFpnMVR3RTJ5QWwzeDdJc1dmbXJCQmdSQm53T21vVE1jZ09HMHNaRnlwRV91dnBrWTlQX0J5cFd2bjVzMWlydzBYODEwenluQ01ndmVEdkxqMVhT?oc=5"
-  }
- ],
- "last_digest_date": "2026-12-22"
+ "digest_queue": [],
+ "last_digest_date": "2026-12-23"
 }
