@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-23T08:23:33+00:00",
+   "last_success_at": "2026-12-23T15:55:14+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -157,30 +157,24 @@
     "instagram:627a24067550c739",
     "instagram:83a43f10bc39c645",
     "instagram:1e7942ac8d479cb2",
-    "instagram:dd974dc4223323a6"
+    "instagram:dd974dc4223323a6",
+    "instagram:a4901e59e6399ce2"
    ],
-   "last_success_at": "2026-12-23T08:23:33+00:00",
+   "last_success_at": "2026-12-23T15:55:14+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-16T17:36:35+00:00"
+   "last_new_item_at": "2026-12-23T15:55:14+00:00"
   },
   "x": {
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-23T08:23:33+00:00",
+   "last_success_at": "2026-12-23T15:55:14+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:d981d04990a22c6c",
-    "news:e0c3d1c7be92c2c8",
-    "news:cd30137d67a24c8d",
-    "news:94fd802141937a64",
-    "news:0caa1421c1332fbc",
-    "news:e0d92853a10de1da",
-    "news:d7c0a4dd1dee53d2",
     "news:2bc7b0b987b01359",
     "news:a9904bb599388aad",
     "news:0e01757df11a95d5",
@@ -673,11 +667,18 @@
     "news:a71c341c510cad2c",
     "news:6fcd5235c7ce6ab8",
     "news:150a011dc918f0ec",
-    "news:ebf2344763a00e4a"
+    "news:ebf2344763a00e4a",
+    "news:42af053dea02072f",
+    "news:a91a6e90d80c913c",
+    "news:45a2f9225e290ac6",
+    "news:f21d6ceb5c573490",
+    "news:5edf6987d21d1be0",
+    "news:5218449716bc6c3c",
+    "news:5fe1916913e82fcf"
    ],
-   "last_success_at": "2026-12-23T08:23:33+00:00",
+   "last_success_at": "2026-12-23T15:55:14+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-23T08:23:33+00:00"
+   "last_new_item_at": "2026-12-23T15:55:14+00:00"
   }
  },
  "digest_queue": [
@@ -704,6 +705,27 @@
   },
   {
    "text": "Fotografická série o cestě za pozůstatky padlých vojáků získala první cenu na soutěži Happy Vietnam 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipwFBVV95cUxONU5MLWNWeWJVd19Wb0lNTDNPZmhaN0VQS1FXVlZOSXoxcnVJYUN6V3JzLVp3YVp0MUZLOXRuWnBiWElMUWY0ZHN5UHJHdWpSQU1uVkN4VThXQUNoZmdsc3JLeV9GS0ZnNi1vNkJyb3dVbC1kN2lfSmo5UUdpUWtsbWUzbjMwOWRLVzdHNXBEWWplbHpRY2Uyd0c4d2M3bjBmc1RudVFJRQ?oc=5"
+  },
+  {
+   "text": "Rádi bychom poděkovali Johanně Kammerlanderové, dědičce rodu Walderode, za její velkorysý krok. Rozhodnutí...\n(Instagram)\nhttps://www.instagram.com/p/DhSgBScKrHO/"
+  },
+  {
+   "text": "Vstupy zdarma do galerií budou pokračovat i příští rok, oznámil Klempíř - Novinky\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxNOEJsWEtsOC1IS0pSUDBINEUtZE96UlBpbEF1MGJiZmZ1cklMZWQtckozb0RPVF9oZXBJaURMS0ZlREdxR1VwX1pVRnM2RXVTekwyNGlJV29iOVZ2R0VaRnFhaXB6RFcycE9Cd1cyTmRRdzFPN0RFUnJxcFFvYjNRVEw4MEo1LUV3dzBzdjZyQTE3Wkx2QkR5TnhEeFhHQ0xwZUZIeWkwZHpUaXVsRmQ4aVBBbHl5elU?oc=5"
+  },
+  {
+   "text": "Turek bude pečovat o svá auta, Klempíř skládat texty pro Kohabitaci. Politici prozradili, jak stráví Vánoce - iDNES.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMisAFBVV95cUxNc1c5elR6d1lPNDVHUng4aTQtR1hibVVwZzduMnpUOTFFNUFwdjFIbDFlOGQtSWxmdmZOQllVWTVHQW5HQnRrRFRIUEpIUWtTRU5Da3dfY3huSUFONXNzWGRIdno3RDJ4cThXOEhvaThTZnllOFlacWk4R3hwUGtuc1M1NVZZRDdsRXRUQlhiczdkaUxjbmt3R2MyaUVzZ1dUVVNUSFJvMUZyaFJaa1BLQw?oc=5"
+  },
+  {
+   "text": "Volné vstupy do státních muzeí a galerií o prvních nedělích budou pokračovat - České noviny\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiU0FVX3lxTE5lekVBaXVHU3U4R0p6Q2tmQTJtMXpRSnVwUTFxY1dPbnFqZnBuQXp0cWxpbGMwRWRxYVNqQjNQdnMyNWZSNHc3MTBNR0JfZExKWURz?oc=5"
+  },
+  {
+   "text": "Brambory pod stromeček pro Motoristy. Politolog zhodnotil rok Babišovy vlády, nejhůř u něj dopadl Klempíř - Život v Česku\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixgFBVV95cUxOMmZVVExVcE9EZ0lFNlVHMkxUTkgxTGxuZWVHeTlnbjZtWW1nY3B3YXR6dUJfU285UTZXN3hFY2Q1SlNpcHhpbW9JdTlJNXdpRnV1UDdPREppLWM5TzVxZ1V1WllHazVHY1RzblhnT0l4T0h1Z2RxR0JHYVpXY2p1VmlwVzY3RXNGd1NtSGlYLWpJSVl0NUJzNk1BbFZFcWV5MmtTOVlwOHlyaEMwN2UwUXZ0dmdJeEVGUHQtWVVHREl6SXBKSEE?oc=5"
+  },
+  {
+   "text": "Praze došla trpělivost, opraví Libeňský most: „Na ministerstvo kultury nebudeme čekat,“ říká Dolínek - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi6AFBVV95cUxNeWNJMkl6SlRLSDljWlRKVHhpdmFWZk41Ty10U1MzUExWRHM4bldWc1M1ZVpoWWZ4ckd4NGVoU2k2RTNZbnlZbERiWWFkV25fTlFvblFKMGdVRXJuRVBwYzEweUQwWjVubkRjMVUwVU9DVDRLSDBUd296cHdWX1VkLUU3UzhSa1RxRU9IWmFRdmhSVWcwWlAxYldOOU5RdEhhb2hjZkNzbDVHc3Jrc3RrWFRiUWdCdFFpUVd5c3hyV0VKamJUcTJHbm05VWk3dldURlEwcXlSdE1nLVJiQ1YtM3pXNXA5YS04?oc=5"
+  },
+  {
+   "text": "Alena Derzsiová: Nechci ministra kultury, kterému se nedá věřit jediné slovo - Deník Referendum\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMioAFBVV95cUxPLUJhNzBsVldfT18wdHcwcy1kbTZrUnplbnZyd2R1MHBkRm9wZ1dyVDEwUGZfbkxEbk9SZ0NqUlF5M1BCLUp3NGdCLTIzdFpnMVR3RTJ5QWwzeDdJc1dmbXJCQmdSQm53T21vVE1jZ09HMHNaRnlwRV91dnBrWTlQX0J5cFd2bjVzMWlydzBYODEwenluQ01ndmVEdkxqMVhT?oc=5"
   }
  ],
  "last_digest_date": "2026-12-22"
