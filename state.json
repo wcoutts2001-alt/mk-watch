@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-23T01:57:10+00:00",
+   "last_success_at": "2026-12-23T08:23:33+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -159,7 +159,7 @@
     "instagram:1e7942ac8d479cb2",
     "instagram:dd974dc4223323a6"
    ],
-   "last_success_at": "2026-12-23T01:57:10+00:00",
+   "last_success_at": "2026-12-23T08:23:33+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-16T17:36:35+00:00"
   },
@@ -167,18 +167,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-23T01:57:10+00:00",
+   "last_success_at": "2026-12-23T08:23:33+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:2f7d1124bf9f3914",
-    "news:07ef86190492546b",
-    "news:6b21510416a1f868",
-    "news:778b4494cd9112e3",
-    "news:0bfbf71fe50b927c",
     "news:d981d04990a22c6c",
     "news:e0c3d1c7be92c2c8",
     "news:cd30137d67a24c8d",
@@ -673,11 +668,16 @@
     "news:38c6ca7e8c366a58",
     "news:ad9891207a5e8bea",
     "news:c012be73bce862de",
-    "news:74c8a1fb540b086b"
+    "news:74c8a1fb540b086b",
+    "news:f5d54529aba60696",
+    "news:a71c341c510cad2c",
+    "news:6fcd5235c7ce6ab8",
+    "news:150a011dc918f0ec",
+    "news:ebf2344763a00e4a"
    ],
-   "last_success_at": "2026-12-23T01:57:10+00:00",
+   "last_success_at": "2026-12-23T08:23:33+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-23T01:57:10+00:00"
+   "last_new_item_at": "2026-12-23T08:23:33+00:00"
   }
  },
  "digest_queue": [
@@ -692,6 +692,18 @@
   },
   {
    "text": "Šíření obrazu Vietnamu jako mírumilovné, humánní země bohaté na kulturní identitu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiigFBVV95cUxNUlRSSHk3VWJ0MzhQTkE1dVNGOHNDeUdsWHkzTEwzcENwd1JtSEVGbDNNNGtIQTdmNXZ2MnlnWHB2ek5QWmFRUXJhNUZFLVVvM3g5NU9YZ29lWHg1eEFFMXc4Snl5TDdial91NG43RDJ6RXA0aWE3SGFQNXQ4aDlDNTVzUjEtNEI0V1E?oc=5"
+  },
+  {
+   "text": "„Za třináct let jsem tohle nezažil.“ Babišův poslanec se opřel do Klempíře - Aktuálně.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2AFBVV95cUxPZ1JvNnQ1NHdvdUFZVmJJaWI5dFE2eE91V0QwSEdabDA5SUJRd0ZsWGpzTHcwMVJMZjNzUUJ5UWJUS2F5Q3ZUM196UFhld29xMHRjcUE0Ukt4S0JlY3d3Y0NvLXlmMFR5bWh0SDcyRi1jWVpEc2tHRVdPVDRtcE9Zcmp1eFJuckFmWVhhVHRuZXIyM3dzTGdHMkdiT1FTT0hjaHpkd0l2NVBuajM2ZHduRVJ0Z2dUeFU0VlhYUm1NT2FlczdVaU45ZXpJRkhHVHNad3o4MU44ZlU?oc=5"
+  },
+  {
+   "text": "„Jeho neschopnost je prostě úžasná.“ Známý spisovatel nevyloučil, že Klempíř plní zvláštní úkol - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitAFBVV95cUxORExVQkt5U3VpRVpmNUpXcGZ5Ym1Uam9YTGN5NXZtUTRqeV9qRVJiQkRsakZYZzc4bm5rejFkTzViUTFTQmdCUzk0bF9EeGFzQ01YcWpaLW5zMGo1ZnlRQU1jOTgwYjVFbDR1enhIM3VUS09GQzJGWG1zVlNEZ294TEdFamk3RUtsSFVxeEJXRU12ZEtsdDF4RURzRktFTjFwZjlvY2p3bGU4R1FjN2FZcGNvelk?oc=5"
+  },
+  {
+   "text": "Klempíř terčem další kritiky. Rýpl si do něj známý zpěvák, sám má politické ambice - Extra.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitAFBVV95cUxNYzR5SEhha1VITDc4aW1MZjJTTFdrb05lbGNNM3hxYnFTQ0hfWlFYUy11dkhVa3AxNHBibS1DNzZacEpqS0QteXZjNkowQzdfc3lBcWpaLW9mclJNV0ZreF8yb2wyN0dwa0lPTkNmNFRSbDFqaldZR2xjdW5fUVhSZmdFRThYRW0wbkNkNEN5VXRtbXdNLVN6LWwyUWJrQVZuWjUybzFGcXdlTm5Ea09QVzljZ1g?oc=5"
+  },
+  {
+   "text": "Fotografická série o cestě za pozůstatky padlých vojáků získala první cenu na soutěži Happy Vietnam 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipwFBVV95cUxONU5MLWNWeWJVd19Wb0lNTDNPZmhaN0VQS1FXVlZOSXoxcnVJYUN6V3JzLVp3YVp0MUZLOXRuWnBiWElMUWY0ZHN5UHJHdWpSQU1uVkN4VThXQUNoZmdsc3JLeV9GS0ZnNi1vNkJyb3dVbC1kN2lfSmo5UUdpUWtsbWUzbjMwOWRLVzdHNXBEWWplbHpRY2Uyd0c4d2M3bjBmc1RudVFJRQ?oc=5"
   }
  ],
  "last_digest_date": "2026-12-22"
