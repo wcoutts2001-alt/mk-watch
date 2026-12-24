@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-24T15:07:47+00:00",
+   "last_success_at": "2026-12-24T20:38:23+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -160,7 +160,7 @@
     "instagram:dd974dc4223323a6",
     "instagram:a4901e59e6399ce2"
    ],
-   "last_success_at": "2026-12-24T15:07:47+00:00",
+   "last_success_at": "2026-12-24T20:38:23+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-23T15:55:14+00:00"
   },
@@ -168,18 +168,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-24T15:07:47+00:00",
+   "last_success_at": "2026-12-24T20:38:23+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:897e500c5c2a4731",
-    "news:16995e5d339af51e",
-    "news:de5f2fe82c4dbeec",
-    "news:073cca8859355be6",
-    "news:2eaded6cc3bb07f4",
     "news:e7cf1b563274a292",
     "news:143be0147adaa44f",
     "news:c5ba6bce03255286",
@@ -674,110 +669,18 @@
     "news:49a2172a163c502f",
     "news:91c16ce160d36cbc",
     "news:0f165a13b62bc651",
-    "news:9328d96f468b1f63"
+    "news:9328d96f468b1f63",
+    "news:074668ce8e435599",
+    "news:78d65b9cfe6cb34e",
+    "news:2a39ef3a75d45349",
+    "news:9f82d9c7f2b444b9",
+    "news:3521a748738d0d42"
    ],
-   "last_success_at": "2026-12-24T15:07:47+00:00",
+   "last_success_at": "2026-12-24T20:38:23+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-24T15:07:47+00:00"
+   "last_new_item_at": "2026-12-24T20:38:23+00:00"
   }
  },
- "digest_queue": [
-  {
-   "text": "Praze došla trpělivost, opraví Libeňský most: „Na ministerstvo kultury nebudeme čekat,“ říká Dolínek - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi6AFBVV95cUxNdzhRQWstR2ppWkt4ZFdHR2tZMzgwUzB4MGxQUmhWZnJ4ZWVFRjNIVUdxQXNyMUhJakUwWmhqTFdUMjluVU5qNTJrMjZsLW9pRE1MbV8xeXRJcTJtMWY5Mmc3UlhzMUVheDZSekZGR0RDYm9SUFpuZ3hRS1pyUGlNQ0tDTC1MZVZsVzBtSVNaMDRYSzVZRl90NnlPYU05ZWxoOUJXeUtvaGpmNXZfT3VxQjhDdE42bEIxazVVd1pENktkZUxQNnBoODk1R05VVG9VZ19KYzJzeUN3blIzZ01aMXZsV1I4OUls?oc=5"
-  },
-  {
-   "text": "Vedoucí představitelé města Hue poukazují na to, co je třeba udělat ihned po sloučení odvětví cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiogFBVV95cUxOdzdxOGVxeHdqMWx6NkQ5azkwZXZiSXlIWTd6d1hZV0RlRjBKcldiREpWV0FSeFZkM2lZNHBaWTU5Q3JOT2tJMGxQTm5tQ0l6cVl5YTVvU3NQQXJGNlBPdHZYRTBzOW5ZLVRUbVdTVi1XRl9naTJURDVlcVlJdUJEYWlENlk5VU5DdzZlRjJ6bExsTlZlQko5OFlHYmN1a1FCWHc?oc=5"
-  },
-  {
-   "text": "Hue si klade za cíl přivítat 9 milionů turistů a rozvíjet svou historickou ekonomiku. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikgFBVV95cUxPMXFmMzhCajhsNUhFLVVGQmZjZFJ1MVM3MkNMWm5HRTFXdUdCQVFIN2YwRVdIQVhnd0VEUjFPRFpNWGpoRXNLdlpGLVBzcnZDdElKUEYtdzZaaHZucm1KZmJ6UlJmN1ozS29xcFRDNVhPdTU1VHpzcHdCeDlyMk5nNjlYLVRSeHpyM3VHTmQ4U3VBQQ?oc=5"
-  },
-  {
-   "text": "Premiér požádal o urychlené zavedení konkrétních mechanismů a politik pro rozvoj cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiygFBVV95cUxQUzFsdVE2bFJUNGYxMmFJVUVwemZTWHNSR2RNR1hLWE50U2tubTI2a19XVDAwb3o2R1ViZ0UxN1AwaWtiLTQ1SWQ0aFFKMVZiWGNMQ1RXM0k0dXpnUThVSk50M29SWXFmWTFKTFVZTnVjaFBhdzFaZVZrM2tWWmNnUmVVNEdSMEJHa21fRWtsRHVjaHFONndIR2d1ZzZzYUlVY1EzLTJKT1RsMEZWQUpNdnBXMUIzbnVqSVhNdTgxbUIxTkJSQzZNOTd3?oc=5"
-  },
-  {
-   "text": "Ministerstvo není soutěž o nejdojemnější životopis: Oto Klempíř má zastánce, ale kulturní obec mu nevěří - Tiscali.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizAFBVV95cUxOTGdJLVZ4VlJnUTFncjBtS3dyOWxfT1ktd3dfQUhTdkNBSmxDdFFQbk90dHZiRlp1R0ZDTm9LV2JUYVUzT1l3bmlSRFFyM3QtRXp3NkdiNkRWSXZJS3N4eDFLOW5BeVprb0xRTF95VlBYTUJBNFlvbHUtSVhwdlBOY0VCUUg0QV9la0JhZ1hnc196RUl6cFYydWNsQ3JEdVlXdGM0WG5pS2JrWmswZzBBem9rQ1RHemxNR0NsbUFVdFhvM2w1Z3pmXzdvOEg?oc=5"
-  },
-  {
-   "text": "GALERIE: Sarkofágy Mitrovských jsou novou kulturní památkou! | FOTO 4 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqgFBVV95cUxPbjJBNEVoYkF6Y0pobENLMmJYWkRfUFV6amp1RGtKbDktWmI4WGYwV1dLVXBrMXQwdGRFcTVEcjd6QzA0UmpEOEVsbTd1UkFqVHN5aV9CMzk3YXk1ek9nU25aMG92X0N2dkYtQl83dDdIdFI2WC1lYmNwY0hKejlvdk9wY2x5NDJhVHEzS3EycE9BcTduamRZbjJGdm9felppTDR1clFIS3FTQQ?oc=5"
-  },
-  {
-   "text": "Janek Ledecký má o Klempířovi podezření z večírků, doložená je ale jeho spolupráce s StB od roku 1984 - Tiscali.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi1wFBVV95cUxPamV6cGlaYkZVUmxja0E4bXNHaDR1anprRFNacnZKWjBKSHVEUmxXTVJYQy1DbWhzYkpGenlZdzlsdV80cVlwa0J3OGNCTERJZ214amN2TWItTUkxUFFaZmhaQ3htMzRoekdoYnhaci1Kdk9tUU5RTEg2UXhCbTlYTHlhTWY3Z1lMQ2xUMDZhNXJmaFd0QWwxd01aVGlNUm05b1FSNFpETmtSYWhaM0FZNTc3UGpoT21jNlJ5ejJqaDEzSmk5b21JcEN6U21Zb0p4UHduM0VzVQ?oc=5"
-  },
-  {
-   "text": "Hue si klade za cíl v roce 2027 přivítat 8,5–9 milionů turistů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilgFBVV95cUxNUk9BRGE5UmlBUkVHVTNVMGJBWGdNV1E1cy1KVUFMY2lXQjBGZXBwaGdUWFhhUWJpbHZfalM1aFNQNlVKdkhYbkVjRjhEa19DNHlsMWNEVjZoS0taZTFMb0YtNjZTb2NaZlU1elJKazNERGZSX3k3MnZUeENZVVJrQWFDMlF1WWRESm9tX2dRNnBNNDBEZnc?oc=5"
-  },
-  {
-   "text": "Stát kulturu neřídí. Proč se tedy kolem ní tak zuřivě hádáme? - Konzervativní noviny\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimwFBVV95cUxPXzB2Um5QSTBHaTdwZmFvTmJaMWZwX01XaXByWXQ0SnZVbkRPaVdCV3JaMl9rSGNzOHRRandLUDAwLUhHaThHRC1HbmF0QWxySXJUbFlZU1JsRXNVNWtaZDFjTnRzMXUySHVxOWx3aTBSRmotbHowbEdpV2ZHVHRvTHpWNG4tN1cwX1A2QThMbDI2TGRObGVMOEZQQQ?oc=5"
-  },
-  {
-   "text": "Galerie: Klempíř terčem další kritiky. Rýpl si do něj známý zpěvák, sám má politické ambice - Extra.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwgFBVV95cUxPUzNkWlU3dmc5dUZQMGhPd1pMazFCQjc2TEJmNHBOcG0zMHdNRWhMUlp2RGRjNXpEajdvY0dQUERTdHdQQ3V3cDBYcUtBbnhPUkZ5MHdpS3NYOGhCeVVlYmdWa21BMmxON0NXUlNJMFNWQ3RlQzBZVVc2QS1YSTJKQmdDTllZNG84eXV2VTZRUkFHQ0hPdkV5YmtXeWRrUEUtaHlERkpUc21wZXg4Y3lDMHlla2VNQ2Vwazk4ZWRXQ1ZVdw?oc=5"
-  },
-  {
-   "text": "Zavedení zvláštního mechanismu pro rozvoj cestovního ruchu počínaje rokem 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiigFBVV95cUxNcWFvLXhCa1dlaUhEelRNcnNwNi1nQXE3YXl0b2NSZ1Q0cmxTNFdGMHVudVM1UDBxOGNZNU5vb3ZDeGJfX2xHMG5pZjNRRDRBYkhsVHE3eHFmWjF4czZrVy1vWmZLZ0EyMjFwbkxQYlpHbVpScm1tU0FiU0ZxNEpFLXdqemdSRzVKVkE?oc=5"
-  },
-  {
-   "text": "Soudruh Tran The Thuan zastává funkci zástupce vedoucího propagandistického oddělení stranického výboru Ho Či Minova města. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMioAFBVV95cUxOWnBKNTRmV0NCdEF6NDczUUxqOHpQN0J2UUl6NkpuRktINEFKRktTMlNOSXVIbm16R0tpYXZjOXpQSW1MeDIzWW1jN0tVV3U5T0JfMkN0d0h6MkxmWWpjZ0NLNWE4b05ZZ0tPbjlUQl9WVENRVXNNdHlMZjRlVVBqdEFGZWM5T2h3a2NVeUttRUhNN1lFY09FTG9BWUFXRlIt?oc=5"
-  },
-  {
-   "text": "Pěstování uměleckých děl s hlubokou myšlenkou a uměleckou hodnotou. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilwFBVV95cUxQbGhnVS1KNFRBeVdJQlJEa3FTYV9NeVozclJuUmZLWk9POU9hSVZhY2ZCRXhDYzZ5b05aUktBeU9zSUpRd1h0a05vMlI2amI4VVVyaVVQM3hhcXU1clZRTnRqMTFmaTRWY19YazJaM05OSmRUYVFMQlN6UGQ4d1IwUElka0xSd213TGpMc0R2RWJXcVhxcHhZ?oc=5"
-  },
-  {
-   "text": "Shrnutí aktualit o aktivitách v sektoru kultury, sportu a cestovního ruchu k 23. prosinci 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimgFBVV95cUxQbnpvVVRaZGx1YXltTnBJQ3JIWk53cmNzSTgtWkVGeUxVYzh6YVdYb0otTjA3SUdOSDgxeElDaWVjUWVXM1VEdW03SkZJd1B0Y2hTcHROQV9JRllFam11OFUtUnhJZmFVRFRZZVVLdDQzdmc3X0daamtxd01iR1MtZlpnajlJbDdFZXFPTWtsQUZtbl9mLXNlTmxR?oc=5"
-  },
-  {
-   "text": "Je nutná přísná kontrola, aby se zabránilo zneužívání politiky podmíněného osvobození od vízové ​​povinnosti. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiogFBVV95cUxOYzhzUlBXX3o1OVlxZ3ZzcW5YaW5DTGgyNmVRMU1feW1RVUI5SG5ndnQxaV9PeTh3UlhkVEx6VTlrVjRNRHlTQWs4elRnNk45STdORG1qVncwR184TGZGdTI4dVZNU3dLeVpZSmNKTkJsdGlmWXNQSWFoX2dVRG1POWhGSE1tRU1VcUdGNkZXMXY4dDV3Ynl6djFzdDBjNHBHWmc?oc=5"
-  },
-  {
-   "text": "Vinh Long se zaměřuje na umístění svých turistických tras a produktů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijAFBVV95cUxNMV81NktpcHhxak1ncmFaVTl2elBqSWdvQ01rUEZsNzQ3WUx5U09rSkJNV1lwakw3dUZicndhOTBLT1J5aWJ5bnlldFZnMFp5SzZ1WDc2VExFNElGTG9fbGd5YWVLR1F5XzRFOWhDTnlvR2xxVlBNQksxN3dRQmhqM2FlaWFIdDNRNWdsXw?oc=5"
-  },
-  {
-   "text": "Ha Tinh posiluje řízení, aby zajistil slušné chování během festivalové sezóny 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijgFBVV95cUxNOW5MSUx4Z01LcEVGOTZnRmtIQTI5X250MFlVeWhlTXVMZDBhSmtLckUwVUtlM2lkNEtMTXRISWdCUVgyOU1OcmZiYV9LSXotMVhaMDRDNTJpQUxfbG1ISFRwazJVd01ETGFQeHc0WU1qRGh4Uzh4R1dFOTdqUTY2YTkwRDU4cnR2ZzdROU53?oc=5"
-  },
-  {
-   "text": "Noc oslavující krásu tradičních etnických krojů v Da Latu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilwFBVV95cUxQRnhfMW1md1B5emNleWZxNTQyZVFiLVluWjFhamxCRS1oQWNNNnVWd0pjaE1ad3paSVRnb04teTR6QjJGVnZsTHV0bW9ySGhheW01S2I4Z0NwRi1FZndvT1N6OG9qTi10TXQ5TXRzaXluUmVSckNSSkFrUVM4ZXZmZlJmTTBqeWpZNi1tajd1dXZTTWYyeHQ0?oc=5"
-  },
-  {
-   "text": "TOP domácí články Respektu roku 2026: Babiš proti spiknutí, Klempíř sjednotitel, víc než Bardotka - RESPEKT\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnRYYVV0YlJIRmlQSnpjc3RDWE1hTTVueWRYb0tMNkRYN3pnT2ljMlNzUzgyODJvdGxmNjNrQ2FYVDdHZm9pb0ZtU0puTGpNdzMxRnAtQVdFUHdYdGlrb0NnalZTVkxzRzlGdEVKNHBieGc3Z18teG1qdmkzdHJLUWhKcmp3TU5PZkVsWjh5S0dCRnZxa2JGZ3RHNmVIYVk1N0Z3Vm1ZQjhMaGxza0NaWHFVU000LS12cW10UmZFdWt1azg?oc=5"
-  },
-  {
-   "text": "Nepopularitu si zaslouží, má jasno známý zpěvák. K... - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqgFBVV95cUxPWGhvd0dLWlZHS0IyMDdKYlBfMl8yQ0pmaDNUSWk5MFZUS3Q5S3B6N2s1UVRlWkcxdWRZVlNXdGV5V3RYYjVjUGtLSXZZYVN0VjMwY0F5M25iV25uXzVHcU1VRExoT1d3bmVLSTBlRFJMUlppOTFTMUo4amxrUW9PdWc5WkxUdFlvRE94RkNZUEtZWGszcFFjaVIwU2d1WHctSEpOMkNvNGd1dw?oc=5"
-  },
-  {
-   "text": "Bizarní spor o zadní strany obrazů. Badatel narazil u soudu, galerie se bojí padělatelů - Česká justice\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijgFBVV95cUxNQjVZZFJCVTZMZk0wcGJvTXpiLTVwUmlzVTFtcnpOWTJMNy1XUWhkekd3MmFuZFhyOUU0YmZMOE1XVm5GNl9ZdDV4MFpQY0lLLVh0aUxINjdKdXM4X1d1RnhCQmtOWHFKV1lKWjRoa3F1eXV0MDgwYjRmYk1nWVVJZHEtbE1vVko1VUdnc1Rn?oc=5"
-  },
-  {
-   "text": "GALERIE: Zeman vzkázal do Varů: „Snobská sebranka a nadlidi.“ Odložení roušek prošetřuje hygiena | FOTO 34 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3AFBVV95cUxPWDhpZXFNNElJeldtZFBlVGlJYkIweFpTOWhqN2RJVTUzVkk2TW9qejA1VEliQlNVVWpkN3owX3ViZFYzc2xNcXRRajNscFBCQ3V5cWplNHFNVm5wYnlFdXJ1Z3lJOGpzZjNLa1I3TmhBay1IVk9wZlBKbHBwYWdSN2RWYjZtMDhXbUQ3cjVQZU91akxFZmpoTnMwX09Idk5ON3hYeFFwNnl1REF4ZlhnaGdWc3hLSGZ5bkpTWi1WdVQxeW1aSzdqckNTa1BMbmY3N0NONWFSQmpnWjNy?oc=5"
-  },
-  {
-   "text": "GALERIE: Forman, Zaoralová i Ajvaz: Zaorálek udělil ceny osobnostem české kultury | FOTO 15 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixwFBVV95cUxNVy1fOUM5OEt0MDV5MGhHNzZXMThweFpBQVBiT1J4azNteEpSTU93NWVSMjNPWnBRSXh6S2Q3bFNTWkhkck0ybzNiazdrc0xLcjJKTVlBc2RqNTJGYVAxbUw1SDM3RzNQRUxxZHZLdm1NTlI0bk1FeEtFNElhaTkxUk5BWFFVNG5oT0RhRnZSQjZobjMxcEtCSE5CWlFIaC1rZ3NZTXJHSFdZa1djdDlKLXlXdno2T1VIaTl6bkxYY05HRm5CVkZ3?oc=5"
-  },
-  {
-   "text": "GALERIE: Zemana naštvala „snobská sebranka“ ve Varech. Přistižený epidemiolog Smejkal připustil chybu | FOTO 8 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4AFBVV95cUxOdEFjMHJHMWpoVXd3anhlcVFXNmtQV3Z0Mzh1MTB4M2ZPeWlvaDBBSEQ1OUtmdlJ1azNfbjg1SElTVU9ZbTZuNXRQR21ZQktxUmVXUFZMLTRod0JFamZrOE1QanU0VHNFU1Y2VjBMU1M0V0swS0NndHhiVXpMVFhqOWE2MmlydHhIVi1VSUpaMjY5YW1tcG56RUM1Mlg0WE0yVUg2bGxqaDdNX3VubUtGRmM5amwxNEFWdENLTVozb3JUcDg3UkRwWV9qT3R5T2Jzc0JXcnBBVGNuMUp4UmFvQQ?oc=5"
-  },
-  {
-   "text": "GALERIE: Do Prahy přiletělo deset uprchlíků. Uvítání jim přichystaly české děti | FOTO 3 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwgFBVV95cUxQcjRwcDFCQ25nSWNpS2dRYTVyUWxucG1vRGx6YlczMEpBWC1DZG8zaTdRTjBlWWcweTBORkVWSjdaTE4wWFFyOVpwcFFTV1hwcWpoM3VsN2o2SG5yR3FHc3h2ODZHRVNsa19QMUl4RlVsQ0NKTmdmNHNxeTd1TkkxMm9jNWtpNmt0bEVRXzVIQ09abnN1U2dhS2czU0hKaUtvZkc4MVVIM0YxZnVXcHpmQjRZWTRBWE1OU2RfM3RSTlFNUQ?oc=5"
-  },
-  {
-   "text": "Vánoce: Babiš a Schillerová zvedali cedule, Macinka se zamýšlel - ParlamentniListy.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitAFBVV95cUxPWW1vVXkxQlVta1pyTlBiQUVWc2Y4YVJJQk1aOUVkTl9iaFZEcFhDR29fc3I5X2h4MmoyMjJLR2dyZDhxQkwxaTJVcDFYcXkwT2hQdlZwOVo5dndNZnp6dHpTVWk5XzVhRVJmRUdtU19OWWZJQ1dpajlhU0NtVUpqUlhCVzhnTzRybWIzQjZCQThUckZQeGtFNGNlc2x2NHVVTGhqVEdEWXNCM04zMlZJa1BfS0w?oc=5"
-  },
-  {
-   "text": "„Vedení o tom vědělo.“ ÚVN znovu zavřela sporný parkovací dům - Odkryto.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilAFBVV95cUxPOW96N0R3T3BUamNtc3FnZk41NFVQekhGcUtheGhXYnpsZTh2b1pDemtXZXFnVEV2NmNsTmtDc05IOGpXeUpIYkNxRElUejh3WmFnTDVpSlZ6M3NlMkJIYUtVdW5nRXVKd3ZlMks3cm4wT3g3TldaVnl2eU5Lb1RHTGJNdkJBbF8yMFk4UVlGNEo0cXVZ?oc=5"
-  },
-  {
-   "text": "GALERIE: Zůstane zbytek uprchlíků v Česku? Nedá se jim věřit, ví člověk z Generace 21 | FOTO 6 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiygFBVV95cUxNenpTbDRyUjQtWHVwaVVaX0xXX0VocFBGWlBKQzFHRGZ6a1M3RjdSRjVCdWlTTHBwamxaWGtTLXdYS3VLc3ZBQVI4VVl0RHB5aHFGWF9fS2JKalZrV215SzFfOEtJaUIzX1ZJeFhSc0JnQUw0cW9XQjJfRk15UjZIZGFoSFAwaGxLTkEwOHdOaTY5YzUtanV4bnRpUHFQM3NzNTZiRmQ1X2tFQk5TM1lhWnNRQkg4UTRHSk41MUphQTdMSjhGNWM2N2tB?oc=5"
-  },
-  {
-   "text": "Včas a komplexně zavést specifické mechanismy a politiky pro rozvoj cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipgFBVV95cUxNLUdYRjdvYXhHSlZPOWgzOWVuLW5vVGxHX0JHV3I1UDFGMG14N1dCZFJLdXpKOG8wLVFPZW5pWW40Y2ZlX3VNZGZ4SXhIUVhPYUhrcU8xNHdzaHlRWGs0bEFWM1MxcXRVWWdETXJPLURxaHdfWjBCT0o2SFRSZXJuR2RWbkRxRElXZTdoSnE4WFBoT2Y4elEwdWw0Nk5IVlludVRuc2x3?oc=5"
-  },
-  {
-   "text": "Šíření obrazu Vietnamu jako mírumilovné, humánní země bohaté na kulturní identitu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiiAFBVV95cUxPNjNmYU1Od1hGZ296aVhhdGhSWnhCbmxWSjRoaE51dVBiQm9HbHplRHlRNHNrRGhXakoxSzQ0Z1ItUDVtTnlxX3c4dVFEY0RQbkxyTE1uNDNlbUR0eUZ2LUF5X1ZOT0JmdXpOZS01dlpnY3RkQVBSb1FwNFkwTHU1RTFCTl8xWHJp?oc=5"
-  },
-  {
-   "text": "Co nejdříve zavést do praxe konkrétní mechanismy a politiky pro rozvoj cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipAFBVV95cUxNcHlsUHJBT0IyM3d5TjAwMjFXY3hPS25hcE9JXzd1eEVabDREV0JqVGZJdjdPUmUyQXo3NEZnNzhOcFZqTDBrMG5nU3drRnRyTndLNGROU01qVXJFenFyX3VnTTZLZDZhbDBSWVhScnpWS1RVaWVZNXZzSHhqaTdRNnhxVXlrSW1rcXBpb25QWTI5YU1qM3JpWVZIWWtZV0pncmcySg?oc=5"
-  },
-  {
-   "text": "Obyvatelé Da Nangu jsou vyzýváni, aby hlasovali pro 3 vynikající rekreační sportovní taneční vystoupení. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqgFBVV95cUxOQXdtVlhtTEhYRlN5YXMtSi1qNzBTLXdRYVFmQjNjbHh2VEpPeVhOU0ZXeDREZWxrWDZFQ0FoLXB4bU5NRXJhU0dxQUdrbG43OW9mYzhBNmpxWHdOWldkb2lHWktFUzliSUtlNU5VOXdjU2dQaEhHemtITWpKcm5hV05FcXBYeHZ2dzFVZ1JLM0xkaG1hNmhBUVRqclpKUHY1OUZESW9kd0d2dw?oc=5"
-  }
- ],
- "last_digest_date": "2026-12-23"
+ "digest_queue": [],
+ "last_digest_date": "2026-12-24"
 }
