@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-24T07:42:16+00:00",
+   "last_success_at": "2026-12-24T15:07:47+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -160,7 +160,7 @@
     "instagram:dd974dc4223323a6",
     "instagram:a4901e59e6399ce2"
    ],
-   "last_success_at": "2026-12-24T07:42:16+00:00",
+   "last_success_at": "2026-12-24T15:07:47+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-23T15:55:14+00:00"
   },
@@ -168,28 +168,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-24T07:42:16+00:00",
+   "last_success_at": "2026-12-24T15:07:47+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:6e80de9926a544a6",
-    "news:c2e5bbff57c7b6a9",
-    "news:c380ba2a73ef772a",
-    "news:60d81ac5c85c4118",
-    "news:8b4e6ce239a4fb24",
-    "news:c5ebbb333a274f07",
-    "news:2a649f238eab67bd",
-    "news:7ecf664476a7f187",
-    "news:249ebf581e08b97b",
-    "news:bf917507f5711b7c",
-    "news:4f1c385b16dbd8f9",
-    "news:54fbfae9c4c6081f",
-    "news:3caf4c16d2289b7e",
-    "news:d353aedeae06f48b",
-    "news:e365e37db63318ea",
     "news:897e500c5c2a4731",
     "news:16995e5d339af51e",
     "news:de5f2fe82c4dbeec",
@@ -674,11 +659,26 @@
     "news:431e4c695437cf54",
     "news:f0ea3339d1c068f7",
     "news:6e3b06a7170cc132",
-    "news:048644ab073eefca"
+    "news:048644ab073eefca",
+    "news:8dabf154230899d2",
+    "news:a82c4a597f08ebb0",
+    "news:29663d7b94935432",
+    "news:0c0aecf5824010f7",
+    "news:6998264730cabd1d",
+    "news:115d95451d791a79",
+    "news:7567a2299273e393",
+    "news:18ad1df67766dee3",
+    "news:e17efb54cb6ffbea",
+    "news:bcc48f9fd5a062be",
+    "news:6730eb4fd52795ca",
+    "news:49a2172a163c502f",
+    "news:91c16ce160d36cbc",
+    "news:0f165a13b62bc651",
+    "news:9328d96f468b1f63"
    ],
-   "last_success_at": "2026-12-24T07:42:16+00:00",
+   "last_success_at": "2026-12-24T15:07:47+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-24T07:42:16+00:00"
+   "last_new_item_at": "2026-12-24T15:07:47+00:00"
   }
  },
  "digest_queue": [
@@ -735,6 +735,48 @@
   },
   {
    "text": "Noc oslavující krásu tradičních etnických krojů v Da Latu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilwFBVV95cUxQRnhfMW1md1B5emNleWZxNTQyZVFiLVluWjFhamxCRS1oQWNNNnVWd0pjaE1ad3paSVRnb04teTR6QjJGVnZsTHV0bW9ySGhheW01S2I4Z0NwRi1FZndvT1N6OG9qTi10TXQ5TXRzaXluUmVSckNSSkFrUVM4ZXZmZlJmTTBqeWpZNi1tajd1dXZTTWYyeHQ0?oc=5"
+  },
+  {
+   "text": "TOP domácí články Respektu roku 2026: Babiš proti spiknutí, Klempíř sjednotitel, víc než Bardotka - RESPEKT\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnRYYVV0YlJIRmlQSnpjc3RDWE1hTTVueWRYb0tMNkRYN3pnT2ljMlNzUzgyODJvdGxmNjNrQ2FYVDdHZm9pb0ZtU0puTGpNdzMxRnAtQVdFUHdYdGlrb0NnalZTVkxzRzlGdEVKNHBieGc3Z18teG1qdmkzdHJLUWhKcmp3TU5PZkVsWjh5S0dCRnZxa2JGZ3RHNmVIYVk1N0Z3Vm1ZQjhMaGxza0NaWHFVU000LS12cW10UmZFdWt1azg?oc=5"
+  },
+  {
+   "text": "Nepopularitu si zaslouží, má jasno známý zpěvák. K... - forum 24\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqgFBVV95cUxPWGhvd0dLWlZHS0IyMDdKYlBfMl8yQ0pmaDNUSWk5MFZUS3Q5S3B6N2s1UVRlWkcxdWRZVlNXdGV5V3RYYjVjUGtLSXZZYVN0VjMwY0F5M25iV25uXzVHcU1VRExoT1d3bmVLSTBlRFJMUlppOTFTMUo4amxrUW9PdWc5WkxUdFlvRE94RkNZUEtZWGszcFFjaVIwU2d1WHctSEpOMkNvNGd1dw?oc=5"
+  },
+  {
+   "text": "Bizarní spor o zadní strany obrazů. Badatel narazil u soudu, galerie se bojí padělatelů - Česká justice\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijgFBVV95cUxNQjVZZFJCVTZMZk0wcGJvTXpiLTVwUmlzVTFtcnpOWTJMNy1XUWhkekd3MmFuZFhyOUU0YmZMOE1XVm5GNl9ZdDV4MFpQY0lLLVh0aUxINjdKdXM4X1d1RnhCQmtOWHFKV1lKWjRoa3F1eXV0MDgwYjRmYk1nWVVJZHEtbE1vVko1VUdnc1Rn?oc=5"
+  },
+  {
+   "text": "GALERIE: Zeman vzkázal do Varů: „Snobská sebranka a nadlidi.“ Odložení roušek prošetřuje hygiena | FOTO 34 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3AFBVV95cUxPWDhpZXFNNElJeldtZFBlVGlJYkIweFpTOWhqN2RJVTUzVkk2TW9qejA1VEliQlNVVWpkN3owX3ViZFYzc2xNcXRRajNscFBCQ3V5cWplNHFNVm5wYnlFdXJ1Z3lJOGpzZjNLa1I3TmhBay1IVk9wZlBKbHBwYWdSN2RWYjZtMDhXbUQ3cjVQZU91akxFZmpoTnMwX09Idk5ON3hYeFFwNnl1REF4ZlhnaGdWc3hLSGZ5bkpTWi1WdVQxeW1aSzdqckNTa1BMbmY3N0NONWFSQmpnWjNy?oc=5"
+  },
+  {
+   "text": "GALERIE: Forman, Zaoralová i Ajvaz: Zaorálek udělil ceny osobnostem české kultury | FOTO 15 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixwFBVV95cUxNVy1fOUM5OEt0MDV5MGhHNzZXMThweFpBQVBiT1J4azNteEpSTU93NWVSMjNPWnBRSXh6S2Q3bFNTWkhkck0ybzNiazdrc0xLcjJKTVlBc2RqNTJGYVAxbUw1SDM3RzNQRUxxZHZLdm1NTlI0bk1FeEtFNElhaTkxUk5BWFFVNG5oT0RhRnZSQjZobjMxcEtCSE5CWlFIaC1rZ3NZTXJHSFdZa1djdDlKLXlXdno2T1VIaTl6bkxYY05HRm5CVkZ3?oc=5"
+  },
+  {
+   "text": "GALERIE: Zemana naštvala „snobská sebranka“ ve Varech. Přistižený epidemiolog Smejkal připustil chybu | FOTO 8 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4AFBVV95cUxOdEFjMHJHMWpoVXd3anhlcVFXNmtQV3Z0Mzh1MTB4M2ZPeWlvaDBBSEQ1OUtmdlJ1azNfbjg1SElTVU9ZbTZuNXRQR21ZQktxUmVXUFZMLTRod0JFamZrOE1QanU0VHNFU1Y2VjBMU1M0V0swS0NndHhiVXpMVFhqOWE2MmlydHhIVi1VSUpaMjY5YW1tcG56RUM1Mlg0WE0yVUg2bGxqaDdNX3VubUtGRmM5amwxNEFWdENLTVozb3JUcDg3UkRwWV9qT3R5T2Jzc0JXcnBBVGNuMUp4UmFvQQ?oc=5"
+  },
+  {
+   "text": "GALERIE: Do Prahy přiletělo deset uprchlíků. Uvítání jim přichystaly české děti | FOTO 3 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwgFBVV95cUxQcjRwcDFCQ25nSWNpS2dRYTVyUWxucG1vRGx6YlczMEpBWC1DZG8zaTdRTjBlWWcweTBORkVWSjdaTE4wWFFyOVpwcFFTV1hwcWpoM3VsN2o2SG5yR3FHc3h2ODZHRVNsa19QMUl4RlVsQ0NKTmdmNHNxeTd1TkkxMm9jNWtpNmt0bEVRXzVIQ09abnN1U2dhS2czU0hKaUtvZkc4MVVIM0YxZnVXcHpmQjRZWTRBWE1OU2RfM3RSTlFNUQ?oc=5"
+  },
+  {
+   "text": "Vánoce: Babiš a Schillerová zvedali cedule, Macinka se zamýšlel - ParlamentniListy.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitAFBVV95cUxPWW1vVXkxQlVta1pyTlBiQUVWc2Y4YVJJQk1aOUVkTl9iaFZEcFhDR29fc3I5X2h4MmoyMjJLR2dyZDhxQkwxaTJVcDFYcXkwT2hQdlZwOVo5dndNZnp6dHpTVWk5XzVhRVJmRUdtU19OWWZJQ1dpajlhU0NtVUpqUlhCVzhnTzRybWIzQjZCQThUckZQeGtFNGNlc2x2NHVVTGhqVEdEWXNCM04zMlZJa1BfS0w?oc=5"
+  },
+  {
+   "text": "„Vedení o tom vědělo.“ ÚVN znovu zavřela sporný parkovací dům - Odkryto.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilAFBVV95cUxPOW96N0R3T3BUamNtc3FnZk41NFVQekhGcUtheGhXYnpsZTh2b1pDemtXZXFnVEV2NmNsTmtDc05IOGpXeUpIYkNxRElUejh3WmFnTDVpSlZ6M3NlMkJIYUtVdW5nRXVKd3ZlMks3cm4wT3g3TldaVnl2eU5Lb1RHTGJNdkJBbF8yMFk4UVlGNEo0cXVZ?oc=5"
+  },
+  {
+   "text": "GALERIE: Zůstane zbytek uprchlíků v Česku? Nedá se jim věřit, ví člověk z Generace 21 | FOTO 6 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiygFBVV95cUxNenpTbDRyUjQtWHVwaVVaX0xXX0VocFBGWlBKQzFHRGZ6a1M3RjdSRjVCdWlTTHBwamxaWGtTLXdYS3VLc3ZBQVI4VVl0RHB5aHFGWF9fS2JKalZrV215SzFfOEtJaUIzX1ZJeFhSc0JnQUw0cW9XQjJfRk15UjZIZGFoSFAwaGxLTkEwOHdOaTY5YzUtanV4bnRpUHFQM3NzNTZiRmQ1X2tFQk5TM1lhWnNRQkg4UTRHSk41MUphQTdMSjhGNWM2N2tB?oc=5"
+  },
+  {
+   "text": "Včas a komplexně zavést specifické mechanismy a politiky pro rozvoj cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipgFBVV95cUxNLUdYRjdvYXhHSlZPOWgzOWVuLW5vVGxHX0JHV3I1UDFGMG14N1dCZFJLdXpKOG8wLVFPZW5pWW40Y2ZlX3VNZGZ4SXhIUVhPYUhrcU8xNHdzaHlRWGs0bEFWM1MxcXRVWWdETXJPLURxaHdfWjBCT0o2SFRSZXJuR2RWbkRxRElXZTdoSnE4WFBoT2Y4elEwdWw0Nk5IVlludVRuc2x3?oc=5"
+  },
+  {
+   "text": "Šíření obrazu Vietnamu jako mírumilovné, humánní země bohaté na kulturní identitu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiiAFBVV95cUxPNjNmYU1Od1hGZ296aVhhdGhSWnhCbmxWSjRoaE51dVBiQm9HbHplRHlRNHNrRGhXakoxSzQ0Z1ItUDVtTnlxX3c4dVFEY0RQbkxyTE1uNDNlbUR0eUZ2LUF5X1ZOT0JmdXpOZS01dlpnY3RkQVBSb1FwNFkwTHU1RTFCTl8xWHJp?oc=5"
+  },
+  {
+   "text": "Co nejdříve zavést do praxe konkrétní mechanismy a politiky pro rozvoj cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipAFBVV95cUxNcHlsUHJBT0IyM3d5TjAwMjFXY3hPS25hcE9JXzd1eEVabDREV0JqVGZJdjdPUmUyQXo3NEZnNzhOcFZqTDBrMG5nU3drRnRyTndLNGROU01qVXJFenFyX3VnTTZLZDZhbDBSWVhScnpWS1RVaWVZNXZzSHhqaTdRNnhxVXlrSW1rcXBpb25QWTI5YU1qM3JpWVZIWWtZV0pncmcySg?oc=5"
+  },
+  {
+   "text": "Obyvatelé Da Nangu jsou vyzýváni, aby hlasovali pro 3 vynikající rekreační sportovní taneční vystoupení. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqgFBVV95cUxOQXdtVlhtTEhYRlN5YXMtSi1qNzBTLXdRYVFmQjNjbHh2VEpPeVhOU0ZXeDREZWxrWDZFQ0FoLXB4bU5NRXJhU0dxQUdrbG43OW9mYzhBNmpxWHdOWldkb2lHWktFUzliSUtlNU5VOXdjU2dQaEhHemtITWpKcm5hV05FcXBYeHZ2dzFVZ1JLM0xkaG1hNmhBUVRqclpKUHY1OUZESW9kd0d2dw?oc=5"
   }
  ],
  "last_digest_date": "2026-12-23"
