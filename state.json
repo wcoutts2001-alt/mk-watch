@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-23T21:01:18+00:00",
+   "last_success_at": "2026-12-24T01:26:27+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -160,7 +160,7 @@
     "instagram:dd974dc4223323a6",
     "instagram:a4901e59e6399ce2"
    ],
-   "last_success_at": "2026-12-23T21:01:18+00:00",
+   "last_success_at": "2026-12-24T01:26:27+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-23T15:55:14+00:00"
   },
@@ -168,17 +168,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-23T21:01:18+00:00",
+   "last_success_at": "2026-12-24T01:26:27+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:0e01757df11a95d5",
-    "news:011acd007eedc7de",
-    "news:264dfd3e38d4e7f2",
-    "news:8cbe5167fc313bdd",
     "news:752b039e0f30b967",
     "news:808c4b89a5bb3e0e",
     "news:a71d3f5264508caf",
@@ -674,13 +670,30 @@
     "news:5218449716bc6c3c",
     "news:5fe1916913e82fcf",
     "news:565d8eb6765cbfe4",
-    "news:0fc6d02d7c254340"
+    "news:0fc6d02d7c254340",
+    "news:020cf76a6bc7a994",
+    "news:ed04a40819340e75",
+    "news:a82a6da63572da03",
+    "news:fa66486f9b6b8c7d"
    ],
-   "last_success_at": "2026-12-23T21:01:18+00:00",
+   "last_success_at": "2026-12-24T01:26:27+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-23T21:01:18+00:00"
+   "last_new_item_at": "2026-12-24T01:26:27+00:00"
   }
  },
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "text": "Praze došla trpělivost, opraví Libeňský most: „Na ministerstvo kultury nebudeme čekat,“ říká Dolínek - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi6AFBVV95cUxNdzhRQWstR2ppWkt4ZFdHR2tZMzgwUzB4MGxQUmhWZnJ4ZWVFRjNIVUdxQXNyMUhJakUwWmhqTFdUMjluVU5qNTJrMjZsLW9pRE1MbV8xeXRJcTJtMWY5Mmc3UlhzMUVheDZSekZGR0RDYm9SUFpuZ3hRS1pyUGlNQ0tDTC1MZVZsVzBtSVNaMDRYSzVZRl90NnlPYU05ZWxoOUJXeUtvaGpmNXZfT3VxQjhDdE42bEIxazVVd1pENktkZUxQNnBoODk1R05VVG9VZ19KYzJzeUN3blIzZ01aMXZsV1I4OUls?oc=5"
+  },
+  {
+   "text": "Vedoucí představitelé města Hue poukazují na to, co je třeba udělat ihned po sloučení odvětví cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiogFBVV95cUxOdzdxOGVxeHdqMWx6NkQ5azkwZXZiSXlIWTd6d1hZV0RlRjBKcldiREpWV0FSeFZkM2lZNHBaWTU5Q3JOT2tJMGxQTm5tQ0l6cVl5YTVvU3NQQXJGNlBPdHZYRTBzOW5ZLVRUbVdTVi1XRl9naTJURDVlcVlJdUJEYWlENlk5VU5DdzZlRjJ6bExsTlZlQko5OFlHYmN1a1FCWHc?oc=5"
+  },
+  {
+   "text": "Hue si klade za cíl přivítat 9 milionů turistů a rozvíjet svou historickou ekonomiku. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikgFBVV95cUxPMXFmMzhCajhsNUhFLVVGQmZjZFJ1MVM3MkNMWm5HRTFXdUdCQVFIN2YwRVdIQVhnd0VEUjFPRFpNWGpoRXNLdlpGLVBzcnZDdElKUEYtdzZaaHZucm1KZmJ6UlJmN1ozS29xcFRDNVhPdTU1VHpzcHdCeDlyMk5nNjlYLVRSeHpyM3VHTmQ4U3VBQQ?oc=5"
+  },
+  {
+   "text": "Premiér požádal o urychlené zavedení konkrétních mechanismů a politik pro rozvoj cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiygFBVV95cUxQUzFsdVE2bFJUNGYxMmFJVUVwemZTWHNSR2RNR1hLWE50U2tubTI2a19XVDAwb3o2R1ViZ0UxN1AwaWtiLTQ1SWQ0aFFKMVZiWGNMQ1RXM0k0dXpnUThVSk50M29SWXFmWTFKTFVZTnVjaFBhdzFaZVZrM2tWWmNnUmVVNEdSMEJHa21fRWtsRHVjaHFONndIR2d1ZzZzYUlVY1EzLTJKT1RsMEZWQUpNdnBXMUIzbnVqSVhNdTgxbUIxTkJSQzZNOTd3?oc=5"
+  }
+ ],
  "last_digest_date": "2026-12-23"
 }
