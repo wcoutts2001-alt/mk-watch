@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-25T00:46:37+00:00",
+   "last_success_at": "2026-12-25T07:19:47+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -160,7 +160,7 @@
     "instagram:dd974dc4223323a6",
     "instagram:a4901e59e6399ce2"
    ],
-   "last_success_at": "2026-12-25T00:46:37+00:00",
+   "last_success_at": "2026-12-25T07:19:47+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-23T15:55:14+00:00"
   },
@@ -168,20 +168,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-25T00:46:37+00:00",
+   "last_success_at": "2026-12-25T07:19:47+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:e9371a428058e656",
-    "news:4bc3887ca7303db7",
-    "news:991cf070a4830f81",
-    "news:412b9ec68c172e43",
-    "news:36b1cd97961b6705",
-    "news:eab4f33dcc7b2d55",
-    "news:6e2059d8167a0716",
     "news:e12f91c2cff80d1f",
     "news:52f63c4ed6986dea",
     "news:aed59e46214a5221",
@@ -674,11 +667,18 @@
     "news:10e4a0c0f8e692dc",
     "news:63999faf9e35558a",
     "news:711090c1291c558b",
-    "news:8dcedcd08be4637b"
+    "news:8dcedcd08be4637b",
+    "news:862fcfc27683dfd2",
+    "news:2bf2431c3351b894",
+    "news:7ff7dedd6b246b08",
+    "news:c96f6f140e4f172e",
+    "news:8213f4b0487a3575",
+    "news:8f1d257c6b318e07",
+    "news:cde15c681b1a0d43"
    ],
-   "last_success_at": "2026-12-25T00:46:37+00:00",
+   "last_success_at": "2026-12-25T07:19:47+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-25T00:46:37+00:00"
+   "last_new_item_at": "2026-12-25T07:19:47+00:00"
   }
  },
  "digest_queue": [
@@ -696,6 +696,27 @@
   },
   {
    "text": "Plán implementace specifických mechanismů a politik pro rozvoj cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilwFBVV95cUxPRHoydUNseHBmQ0oya1BwLTBDYjcwbEFQTzNSa2JEWGhrLXZ0SEZTM0VJbXVGdHhVUXl1dTZfdERULUh0RlQxTGpXc2RodEJGWTA4X2JxU2lyVE9sQWUtVV9OanZtaDF1b0VvNkROM0J4T0p5aFFTWGJXOFFLYV9zY25DQjdKZXNqVlBNSXpTRFpYcGpSUUtN?oc=5"
+  },
+  {
+   "text": "GALERIE: Zemana naštvala „snobská sebranka“ ve Varech. Přistižený epidemiolog Smejkal připustil chybu | FOTO 29 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4gFBVV95cUxPdDhrdjdUM3VxWGU2NUNOcUNpbGJxdE13bHRLYXE4cHcyRU1XVFlXRlNYSHdnaF81eWtOYVB6UEZoWnVOYkZsYnhFQWN0eUFyZTRobmtFSHNwSF82U2dULUdrbF9ycUlLRUVSa1VqYk9uSzFMdWluODZ6eTRLcnVyaDFiQVRRVzJPTnhqeTFjbmtxVTIzQUZzdHhxN2hqMnNLaFFGYmdsRFJyWWF5aENRWkVYOGViSWZoa3g2WEk2bDh3aXJpZExlVjI2XzRuRFhZUW02RUVpYVJ3Ukt1OXBZWXRn?oc=5"
+  },
+  {
+   "text": "GALERIE: Forman, Zaoralová i Ajvaz: Zaorálek udělil ceny osobnostem české kultury | FOTO 9 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixgFBVV95cUxQWmo2TTdqVmcxcXpQdXNXV1N6QTlxYzlXOUljOG9oRWRwT054bjhSV0Z6amN2ZE9KQU43b0hxY2hudEh1TDJ2N3k4cUxuc0Yxd1dEOFJjcFJfUTBBMExhTG9vS0hEeXROZ1dRc3poNTRzdDdFMkxTdHVERTAxT0hDUnJuT3FVekRmdnU2RTlmdTFrbURtNE9WNHRuTThCRjN2VmV1aWRWbWdoRjFkYnVSal9lSEw4VWdrdDhtdnNvMzVWVU9xV2c?oc=5"
+  },
+  {
+   "text": "APEC 2027: Využití kulturních hodnot k vytváření turistických produktů pro veřejnost. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikwFBVV95cUxNaUZ4aVBzUWJIX2VMM1A5eVc5aDNnd1NOMW5fVl9vOVI1dUhta2k3LUdnRThWbnc3ZDhYQ2d0eDBkZVp1ZjMxTXpMeFJWVVRsQ21NMlBPYUxsVTJDcmxHT21PM0JvcTFjUFdhcTM0ZE1vTEpqUEVNcUtHbkN6a05vSVU5Q29BdjZkUExRQVhUTS1hLVE?oc=5"
+  },
+  {
+   "text": "Udělování cen v soutěži modelů Zelené Vánoce. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMid0FVX3lxTE5jYUplOXFYOXN3Nnl0MEYtNEFQbGZfSXhaWVE5ZkdUVncwOU1WNURIYnVBWThqOVdacFl2YlB0T1ZhWTJvblFCbklsY0Y3eHltVDhyYzQtMU1QSEoxRXpZN1J3Mmw0T2NJUkFGVXFkQTNLeDI2UWY4?oc=5"
+  },
+  {
+   "text": "Zavádění specifických mechanismů a politik pro rozvoj cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiiAFBVV95cUxPT3RxMmRrd09CRzh3VENKYkFXR09lTl8yQ1BaUEVlMU9zeGVjNm9uSkYycGFBOWVwU3B2SzFEcmlrUVl6VU1yR0tTdEdTT3JrMzk5dXhKalVQVVE0MGlOY2gwMzBFODVXTXNzVnJTUTNqTll6anFJdFNMQmJudlVyc2N5a05kVTZ2?oc=5"
+  },
+  {
+   "text": "V roce 2026 bude na dvou národních hudebních soutěžích uděleno 64 cen. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikwFBVV95cUxORl9RTC1tcFRQZFlUZDRmeHBaVHVTSDd6NDdzMHZlakdidGVGYnI3TXpUOUNGVk9yNm52RGlJbld6NDRYMF9qY3BPelk1QWxvQlBjMVdIdy1mTEZ2MXdSTUkxbEJSUW40aVhpQ2MyWWlfWjIxSnhmNDlpVXlXdVdUMnJMYk1wMG9aRDRVZ3kzcHFOUlU?oc=5"
+  },
+  {
+   "text": "Noviny, rozhlas a televize v Hai Phongu získaly 1 cenu A a 1 cenu C na 8. ročníku novinářských cen „Za rozvinutý Hai Phong“. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3wFBVV95cUxPSDcwZXoyZm1MNEFGQmd2T00tWnRra3JGZjZkSzZmZDA1MmZlN3c0eGNGS0FCdnpERGcyRU5BSDJWandwa2p3M1RJdE82VGN1ZVdlVURkUkpfMHd2TmRsZUtta29LTENhbTBCTnY3R2ZtQVl6NXFhTmJjWjJTZFYzMzB3ZlhxT29HVlZ6RlVlSG8wdzk0SjJUVTBSMHdiTkZybUdITm1vNFhxbDh3UEh0VmU0aTNfTm01Z2ZyVXo2MTUtblY2eFlWZE1sN2NQVWU1dmh3VlJjYUNDRUFTbmdj?oc=5"
   }
  ],
  "last_digest_date": "2026-12-24"
