@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-25T14:58:54+00:00",
+   "last_success_at": "2026-12-25T20:27:50+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -160,7 +160,7 @@
     "instagram:dd974dc4223323a6",
     "instagram:a4901e59e6399ce2"
    ],
-   "last_success_at": "2026-12-25T14:58:54+00:00",
+   "last_success_at": "2026-12-25T20:27:50+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-23T15:55:14+00:00"
   },
@@ -168,21 +168,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-25T14:58:54+00:00",
+   "last_success_at": "2026-12-25T20:27:50+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:7f2b57ca6c2edea7",
-    "news:602889763c2a1154",
-    "news:83398caf03d9b7ab",
-    "news:10725dca1f356c88",
-    "news:04e341af2d5b0766",
-    "news:7faea89c9133b892",
-    "news:b53ebe653ebf9bc1",
-    "news:bb2d3766cfbffccb",
     "news:213f0f4a75f27436",
     "news:24ad8817141b00af",
     "news:6b77b7d2c55757ad",
@@ -674,80 +666,21 @@
     "news:50092ff3ad205278",
     "news:0ce4ce7631377894",
     "news:6b3536a803f5c402",
-    "news:a1e34b066cbd9a42"
+    "news:a1e34b066cbd9a42",
+    "news:e0c37471a121e08e",
+    "news:d80dd5b2dae217c1",
+    "news:ff22b75d6e37605a",
+    "news:bd9ae01d69710e03",
+    "news:25a737eb4c20af37",
+    "news:c34f317785c510e1",
+    "news:6789174f126e1969",
+    "news:1509f45bf2261c41"
    ],
-   "last_success_at": "2026-12-25T14:58:54+00:00",
+   "last_success_at": "2026-12-25T20:27:50+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-25T14:58:54+00:00"
+   "last_new_item_at": "2026-12-25T20:27:50+00:00"
   }
  },
- "digest_queue": [
-  {
-   "text": "Ministerstvo kultury a sportu Ho Či Minova města představuje 12 vynikajících úspěchů za rok 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMifkFVX3lxTE4tNHF0NmQ4dXlkQmQ1Skt2VC1lOXNBSmJmdDVobkJSdHFONEJRRldvalZ4RW42LW5QRHlZZG5ISFE5eHl5R09XckhiRWNhTjJ5ZlZ2elNRekVOOE9MQUtZNHZidGZfNnpMa1RXbTd6bmhtcnNRYXRDM3J1YVhEQQ?oc=5"
-  },
-  {
-   "text": "GALERIE: Zeman vzkázal do Varů: „Snobská sebranka a nadlidi.“ Odložení roušek prošetřuje hygiena | FOTO 36 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3AFBVV95cUxOdWdndUNfWEdvQk1MakRaX2ZSdk96TVo1ZXVRSmFURW53d0F4S0ZxLUJIa3VpZFNXbk1pX09qVjc3cWs3dDRKVGhHRVRRV0ZMZTd0OTRzcU9WVXNLRFRka2NWYWRtN1BpWV8tOElVMUdVdWsxQ0JKcVFFMS1XdnliQzRFQWQ1NTJEOHdMNlZnbk1qQlY5OXVQX0NhTmdZVlRBMXlqSnpsQTQzcjEwYjk4WGZpNEZTNFNxbmZycDZZLUtRRXVDN2VORnY0Xy1TNGJTNm5HVGs1aU5vWElk?oc=5"
-  },
-  {
-   "text": "Slavnostní zahájení Národního turnaje ve stolním tenise pro vynikající hráče - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMihAFBVV95cUxQenNfV1JWNk9LbkxIcnNGZVpRM2xWNU53S1BsM0x2LTUwVTV5MW5oSGJPY0o3XzNhQmFHcXVvU1lPZl9rZkl3U2tUSVFQdDZLTndVZWMzMjh4NDdjQ0VCaEhtSGkxNHZBaUVfTzNISVFKejFNNlF6aDRSWHVtTGtLVUNEOGw?oc=5"
-  },
-  {
-   "text": "Implementovat usnesení o zvláštních mechanismech pro rozvoj cestovního ruchu od prvního čtvrtletí roku 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipgFBVV95cUxOcHdockVQQkxoNm1BQ2cxUHY2SXZXUktmM1NNb2otakZ4aV84WXpnNERlcGxBOUwtY1hFand2cklZeVNrbE5kUnhVUjdLUzhBVHBPbE5VaDhLMHZ0NUE1U3FKRG14c1pIOEtkZmVqbDZ5SHZEazZWdm8wU1dVM2lOWTlwaW93U3BmN29lZG5sUG51TkN1UmZRNkREREVJMkVmS2k5ak9B?oc=5"
-  },
-  {
-   "text": "Plán implementace specifických mechanismů a politik pro rozvoj cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilwFBVV95cUxPRHoydUNseHBmQ0oya1BwLTBDYjcwbEFQTzNSa2JEWGhrLXZ0SEZTM0VJbXVGdHhVUXl1dTZfdERULUh0RlQxTGpXc2RodEJGWTA4X2JxU2lyVE9sQWUtVV9OanZtaDF1b0VvNkROM0J4T0p5aFFTWGJXOFFLYV9zY25DQjdKZXNqVlBNSXpTRFpYcGpSUUtN?oc=5"
-  },
-  {
-   "text": "GALERIE: Zemana naštvala „snobská sebranka“ ve Varech. Přistižený epidemiolog Smejkal připustil chybu | FOTO 29 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4gFBVV95cUxPdDhrdjdUM3VxWGU2NUNOcUNpbGJxdE13bHRLYXE4cHcyRU1XVFlXRlNYSHdnaF81eWtOYVB6UEZoWnVOYkZsYnhFQWN0eUFyZTRobmtFSHNwSF82U2dULUdrbF9ycUlLRUVSa1VqYk9uSzFMdWluODZ6eTRLcnVyaDFiQVRRVzJPTnhqeTFjbmtxVTIzQUZzdHhxN2hqMnNLaFFGYmdsRFJyWWF5aENRWkVYOGViSWZoa3g2WEk2bDh3aXJpZExlVjI2XzRuRFhZUW02RUVpYVJ3Ukt1OXBZWXRn?oc=5"
-  },
-  {
-   "text": "GALERIE: Forman, Zaoralová i Ajvaz: Zaorálek udělil ceny osobnostem české kultury | FOTO 9 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixgFBVV95cUxQWmo2TTdqVmcxcXpQdXNXV1N6QTlxYzlXOUljOG9oRWRwT054bjhSV0Z6amN2ZE9KQU43b0hxY2hudEh1TDJ2N3k4cUxuc0Yxd1dEOFJjcFJfUTBBMExhTG9vS0hEeXROZ1dRc3poNTRzdDdFMkxTdHVERTAxT0hDUnJuT3FVekRmdnU2RTlmdTFrbURtNE9WNHRuTThCRjN2VmV1aWRWbWdoRjFkYnVSal9lSEw4VWdrdDhtdnNvMzVWVU9xV2c?oc=5"
-  },
-  {
-   "text": "APEC 2027: Využití kulturních hodnot k vytváření turistických produktů pro veřejnost. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikwFBVV95cUxNaUZ4aVBzUWJIX2VMM1A5eVc5aDNnd1NOMW5fVl9vOVI1dUhta2k3LUdnRThWbnc3ZDhYQ2d0eDBkZVp1ZjMxTXpMeFJWVVRsQ21NMlBPYUxsVTJDcmxHT21PM0JvcTFjUFdhcTM0ZE1vTEpqUEVNcUtHbkN6a05vSVU5Q29BdjZkUExRQVhUTS1hLVE?oc=5"
-  },
-  {
-   "text": "Udělování cen v soutěži modelů Zelené Vánoce. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMid0FVX3lxTE5jYUplOXFYOXN3Nnl0MEYtNEFQbGZfSXhaWVE5ZkdUVncwOU1WNURIYnVBWThqOVdacFl2YlB0T1ZhWTJvblFCbklsY0Y3eHltVDhyYzQtMU1QSEoxRXpZN1J3Mmw0T2NJUkFGVXFkQTNLeDI2UWY4?oc=5"
-  },
-  {
-   "text": "Zavádění specifických mechanismů a politik pro rozvoj cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiiAFBVV95cUxPT3RxMmRrd09CRzh3VENKYkFXR09lTl8yQ1BaUEVlMU9zeGVjNm9uSkYycGFBOWVwU3B2SzFEcmlrUVl6VU1yR0tTdEdTT3JrMzk5dXhKalVQVVE0MGlOY2gwMzBFODVXTXNzVnJTUTNqTll6anFJdFNMQmJudlVyc2N5a05kVTZ2?oc=5"
-  },
-  {
-   "text": "V roce 2026 bude na dvou národních hudebních soutěžích uděleno 64 cen. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikwFBVV95cUxORl9RTC1tcFRQZFlUZDRmeHBaVHVTSDd6NDdzMHZlakdidGVGYnI3TXpUOUNGVk9yNm52RGlJbld6NDRYMF9qY3BPelk1QWxvQlBjMVdIdy1mTEZ2MXdSTUkxbEJSUW40aVhpQ2MyWWlfWjIxSnhmNDlpVXlXdVdUMnJMYk1wMG9aRDRVZ3kzcHFOUlU?oc=5"
-  },
-  {
-   "text": "Noviny, rozhlas a televize v Hai Phongu získaly 1 cenu A a 1 cenu C na 8. ročníku novinářských cen „Za rozvinutý Hai Phong“. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3wFBVV95cUxPSDcwZXoyZm1MNEFGQmd2T00tWnRra3JGZjZkSzZmZDA1MmZlN3c0eGNGS0FCdnpERGcyRU5BSDJWandwa2p3M1RJdE82VGN1ZVdlVURkUkpfMHd2TmRsZUtta29LTENhbTBCTnY3R2ZtQVl6NXFhTmJjWjJTZFYzMzB3ZlhxT29HVlZ6RlVlSG8wdzk0SjJUVTBSMHdiTkZybUdITm1vNFhxbDh3UEh0VmU0aTNfTm01Z2ZyVXo2MTUtblY2eFlWZE1sN2NQVWU1dmh3VlJjYUNDRUFTbmdj?oc=5"
-  },
-  {
-   "text": "Destruktivní ministerstvo kultury, retrospektiva Anny Zemánkové a slopaganda. Události roku ve výtvarném umění - Deník Alarm\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi1gFBVV95cUxNR3h2ekpwSjQ2QkUxd0NTaHJkZWVBUnh4RkMyQ0VJUlFBaUZ6amRuUnZYSW5hQ05SaHc1dVRaQ2pqY3pxRTZadVowaDdtQ213alF2TmJMNTQxQnpCZFVmWFBlRzhJV1J2X3lGb3JiXzVzY0xzb1FoQldqVkJ3LWF2Wk5xeHBRdG95UEJzaEkzQjFhb01YeklMQndnLWNKakN4YTBkNmNIdGFOM3FyZFlFSS0waVhYU2xUM3dPZUFNWUxRZzN0anh0bkhSRFhFLWVaNkx2ZjN3?oc=5"
-  },
-  {
-   "text": "Desetimilionové škody po požáru v Museu Kampa: Zůstává zavřené, ministerstvo kultury mu přidá miliony - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi7gFBVV95cUxNVkNLOHNBMmNzNG0yRFhmZlh1Z3Fxb2lzZGtmQXdvQnRMZ0xOWVM1TjhoZnMzVzN1VTRMd2FvcDRWa2QtQ293cmpnMGFPM2Q2SThKRkY1VUFzV2JpdnZlZV9KTXkzQ0tBSU5qV0xqRVZiYTVrTC1lZTFlMDk3X0JIeWF4VS1vaW9WaW9VMG5KbWFwSUxRYUo0OTYzWGREdS1HbGxBUWdNd1ktbFlvUTBWMm9PX0Ziam43NEp3cUNneU14eG9TM0pVUURuUWtENTdSY2ZHMG9lUk5sTGptMjBMVjQ5azNHa2w2REF0YjhB?oc=5"
-  },
-  {
-   "text": "GALERIE: Zemana naštvala „snobská sebranka“ ve Varech. Přistižený epidemiolog Smejkal připustil chybu | FOTO 32 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4gFBVV95cUxOdmZ3bkNMVURreXUtdHo2Z2liNjBIY0JUNkV3UmR1U2tBcE5FaVVLMUY5M1ZRWFh2N29nN1hMTm1PSzFHM1FyaUx0bGIwbHFqVGswVG9uNnVZc0hIcWlwdzROZ28zU19TZ3dQTi1zWm5uOEVRU0FwcVN4dVQwdnlfendxMjFXMzFNYzdoREtMZEgzQkZYMUFhZHllRE53SVFwNDlELUV6TzFGem9rcnM5dTlYa1RydlFXbm5BRk9BbFFVbktrVm5YSGd3ckV2OElrRjJjQlJpRmlqaXZOTzRNY3p3?oc=5"
-  },
-  {
-   "text": "Praze došla trpělivost, opraví Libeňský most: „Na ministerstvo kultury nebudeme čekat,“ říká Dolínek - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi6AFBVV95cUxNZDEtSm5TZ01SblBQTHp6aUczN29CaTJ1Y0JhZDNXb3lPdmptQURWb2pUaGJFNkozbVg3ckItOGI4blhxSTRUekYxQlgyRGh3WjFCYTg4TFcwbThQb2pfd1V1UkxIdkh1UkdaTFBQNDRtTVk1MmRIR0MzVHVZcXdNNHp2bTlaaFVRRzktYkZsTXpqYkd3UWtfOVJicm9ubHgwRlhLQ045MzdSa3FDWWlqTUs0a2xZbVJRc0t4RnVhYjYxV2dqTkNvMnEycmxtbHlhMmFMQS1YOXc3ckpnTnNyZ3BnczZpdEs2?oc=5"
-  },
-  {
-   "text": "Volné vstupy do státních muzeí a galerií o prvních nedělích budou pokračovat - archiweb.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirgFBVV95cUxQdm1mNE1lTkFBNXJUWjIxZDhnTnFqUHZEdG9yMXRwOThIVWdtajl2bVJsWXFtMVZNbW0xckhDSFVOMTVVemJZSEstOFp5UGltWjc5NzdmcHZfaG9Ga2hSbUZFUFNQRXQtalFyTERaT2V5aUpLcWd6QmkyOXQxazhaTi1fVGYwQ05EenBSMEFpeHFjTWZCNGlKcTJEYkRZdlRZRW9oSEZkRGFTakJSVXc?oc=5"
-  },
-  {
-   "text": "[Obrázek] Konference shrnující práci Vietnamské národní správy cestovního ruchu za rok 2026 a plnění klíčových úkolů pro rok 2027 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizwFBVV95cUxPS2xFTThYVUt3ZlUxVFhuWDRHV3lIa3BZVXMxcHc0UlFPaU5ua2QybjNWOGtIdWJKUFhYZVlCaXd4YmJBRGFSUS1ncDVtTDFoVzd0Z09rYWJlcmpLRGd0UjY2eUc0YTE5OE1ja2xQbnpKUXhpa3huYk9JREFqUHI4TWZVMnpwWVNxZkV4emlqZHRqaVY3R2RTZlNRTldnOTBkOWVvQ29aU0pNY1hjUXhQMS1EOThHdTBqWVdqc3NGdGw1eGVONExDZ05pX3UyNEU?oc=5"
-  },
-  {
-   "text": "Shrnutí aktualit o aktivitách v sektoru kultury, sportu a cestovního ruchu k 25. prosinci 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimgFBVV95cUxOX3RkTVlfYmJ2VmFzYmhjUzROYWVQeG8yNGR5NDVpYUJUcWtxeTZiM2VFSDNmdGFNRTdQM2twZzA0MmlwM3FBNFczZVAtNmNyancyVGg2VjlnLTNHOXVtOXFlNndwMWNLR1RSZmd6U3V4X0lFV21UX1Nrc09BRGV3LUJqSXMyQVdNdzNWM3MzX1BHbktZZXF6aGJn?oc=5"
-  },
-  {
-   "text": "Učinit z kultury, cestovního ruchu a sportu hnací sílu rozvoje. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijAFBVV95cUxPVUhoLVRSLVdCeWUxSmRMNkNmZ2J2Z3gxOS1qR2QySnFrd2pxSkZNZ2VZZUJDdFh3OGdJUVRQRHd4Uk03SkQzRHdaU1ljRmc5T01INFR1V2t1dTY4dVN5U2hEeTZEOVZfT0RBYnhHQnV6YzlneTVraUdRbFFlMVlneDZzOExOWnZ2WUtSaw?oc=5"
-  },
-  {
-   "text": "Zavést balíčky stimulačních opatření pro cestovní ruch na konec roku 2026 a na lunární Nový rok 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipAFBVV95cUxOSjBKbFZmZG11NVF5TVZlbVpMbzVsbVVTYllpdkRxaDYtRmlOU2Q4aDFjM0tuRE5hRDVoMlg3ZnpON0VPVjlDSTVjbVd6N244aGRXQlJaMENoQzQ2Q1Y5cDJwZDVBLTNkajItUmJObW9QM2RKWmc4UlNkWF8wYll4M0NHZFRfSG5QQl9FSkVOcE1HNTBPYlhCZ0ZhaWt3Zy1mbGNMaQ?oc=5"
-  },
-  {
-   "text": "Provincie vytvořila místní rekord za nejvíce přírodních písečných dun ve Vietnamu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilwFBVV95cUxPUDhvTXBrOU5OVWV0X3ZsdWNmRU5Gdl9FSXdldjdQeVpDNjNGNll0akp1bThneHBiLVhVTGtwT0VXR2dGWjFmR0tNZnRON01xQWkyNjJZOHhXSW1BZVhjcFd3b1FMSFFjWUp1dWZKNGdNakkyTlRWWkFhc2hVRGZEQXpITm9IOHNVcWxrQTBtdzZWbkl5czJn?oc=5"
-  }
- ],
- "last_digest_date": "2026-12-24"
+ "digest_queue": [],
+ "last_digest_date": "2026-12-25"
 }
