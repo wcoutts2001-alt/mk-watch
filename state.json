@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-24T20:38:23+00:00",
+   "last_success_at": "2026-12-25T00:46:37+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -160,7 +160,7 @@
     "instagram:dd974dc4223323a6",
     "instagram:a4901e59e6399ce2"
    ],
-   "last_success_at": "2026-12-24T20:38:23+00:00",
+   "last_success_at": "2026-12-25T00:46:37+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-23T15:55:14+00:00"
   },
@@ -168,19 +168,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-24T20:38:23+00:00",
+   "last_success_at": "2026-12-25T00:46:37+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:e7cf1b563274a292",
-    "news:143be0147adaa44f",
-    "news:c5ba6bce03255286",
-    "news:17a3c82ca47ebfd8",
-    "news:8bdb1d26987b0e74",
-    "news:a4b69bb3207264c8",
     "news:e9371a428058e656",
     "news:4bc3887ca7303db7",
     "news:991cf070a4830f81",
@@ -674,13 +668,35 @@
     "news:78d65b9cfe6cb34e",
     "news:2a39ef3a75d45349",
     "news:9f82d9c7f2b444b9",
-    "news:3521a748738d0d42"
+    "news:3521a748738d0d42",
+    "news:952ec87903801606",
+    "news:a4d7be8d521f8bc0",
+    "news:10e4a0c0f8e692dc",
+    "news:63999faf9e35558a",
+    "news:711090c1291c558b",
+    "news:8dcedcd08be4637b"
    ],
-   "last_success_at": "2026-12-24T20:38:23+00:00",
+   "last_success_at": "2026-12-25T00:46:37+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-24T20:38:23+00:00"
+   "last_new_item_at": "2026-12-25T00:46:37+00:00"
   }
  },
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "text": "Ministerstvo kultury a sportu Ho Či Minova města představuje 12 vynikajících úspěchů za rok 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMifkFVX3lxTE4tNHF0NmQ4dXlkQmQ1Skt2VC1lOXNBSmJmdDVobkJSdHFONEJRRldvalZ4RW42LW5QRHlZZG5ISFE5eHl5R09XckhiRWNhTjJ5ZlZ2elNRekVOOE9MQUtZNHZidGZfNnpMa1RXbTd6bmhtcnNRYXRDM3J1YVhEQQ?oc=5"
+  },
+  {
+   "text": "GALERIE: Zeman vzkázal do Varů: „Snobská sebranka a nadlidi.“ Odložení roušek prošetřuje hygiena | FOTO 36 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3AFBVV95cUxOdWdndUNfWEdvQk1MakRaX2ZSdk96TVo1ZXVRSmFURW53d0F4S0ZxLUJIa3VpZFNXbk1pX09qVjc3cWs3dDRKVGhHRVRRV0ZMZTd0OTRzcU9WVXNLRFRka2NWYWRtN1BpWV8tOElVMUdVdWsxQ0JKcVFFMS1XdnliQzRFQWQ1NTJEOHdMNlZnbk1qQlY5OXVQX0NhTmdZVlRBMXlqSnpsQTQzcjEwYjk4WGZpNEZTNFNxbmZycDZZLUtRRXVDN2VORnY0Xy1TNGJTNm5HVGs1aU5vWElk?oc=5"
+  },
+  {
+   "text": "Slavnostní zahájení Národního turnaje ve stolním tenise pro vynikající hráče - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMihAFBVV95cUxQenNfV1JWNk9LbkxIcnNGZVpRM2xWNU53S1BsM0x2LTUwVTV5MW5oSGJPY0o3XzNhQmFHcXVvU1lPZl9rZkl3U2tUSVFQdDZLTndVZWMzMjh4NDdjQ0VCaEhtSGkxNHZBaUVfTzNISVFKejFNNlF6aDRSWHVtTGtLVUNEOGw?oc=5"
+  },
+  {
+   "text": "Implementovat usnesení o zvláštních mechanismech pro rozvoj cestovního ruchu od prvního čtvrtletí roku 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipgFBVV95cUxOcHdockVQQkxoNm1BQ2cxUHY2SXZXUktmM1NNb2otakZ4aV84WXpnNERlcGxBOUwtY1hFand2cklZeVNrbE5kUnhVUjdLUzhBVHBPbE5VaDhLMHZ0NUE1U3FKRG14c1pIOEtkZmVqbDZ5SHZEazZWdm8wU1dVM2lOWTlwaW93U3BmN29lZG5sUG51TkN1UmZRNkREREVJMkVmS2k5ak9B?oc=5"
+  },
+  {
+   "text": "Plán implementace specifických mechanismů a politik pro rozvoj cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilwFBVV95cUxPRHoydUNseHBmQ0oya1BwLTBDYjcwbEFQTzNSa2JEWGhrLXZ0SEZTM0VJbXVGdHhVUXl1dTZfdERULUh0RlQxTGpXc2RodEJGWTA4X2JxU2lyVE9sQWUtVV9OanZtaDF1b0VvNkROM0J4T0p5aFFTWGJXOFFLYV9zY25DQjdKZXNqVlBNSXpTRFpYcGpSUUtN?oc=5"
+  }
+ ],
  "last_digest_date": "2026-12-24"
 }
