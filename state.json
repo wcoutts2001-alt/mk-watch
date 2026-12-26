@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-26T18:24:41+00:00",
+   "last_success_at": "2026-12-26T22:14:03+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -160,7 +160,7 @@
     "instagram:dd974dc4223323a6",
     "instagram:a4901e59e6399ce2"
    ],
-   "last_success_at": "2026-12-26T18:24:41+00:00",
+   "last_success_at": "2026-12-26T22:14:03+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-23T15:55:14+00:00"
   },
@@ -168,16 +168,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-26T18:24:41+00:00",
+   "last_success_at": "2026-12-26T22:14:03+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:6582a7eaf2806f17",
-    "news:995f646f2e6709fd",
-    "news:5782807d2e1dd618",
     "news:35cbf2f80239c8ce",
     "news:45d81d58c689c950",
     "news:0aa294c05264f2e5",
@@ -674,13 +671,23 @@
     "news:965a488afec45157",
     "news:84e7a8b411f9b8dc",
     "news:e4f0bd99bd2f5a92",
-    "news:08fe79ddb77fd699"
+    "news:08fe79ddb77fd699",
+    "news:7e27a091bb7abbeb",
+    "news:7bb6cd13abb2e298",
+    "news:824821bab5440f4b"
    ],
-   "last_success_at": "2026-12-26T18:24:41+00:00",
+   "last_success_at": "2026-12-26T22:14:03+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-26T18:24:41+00:00"
+   "last_new_item_at": "2026-12-26T22:14:03+00:00"
   }
  },
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "text": "Praze došla trpělivost, opraví Libeňský most: „Na ministerstvo kultury nebudeme čekat,“ říká Dolínek - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi6AFBVV95cUxNNjNZUk14T2Q2QktHbkh6SXRBVmVRODFScy1VaDRsWV9oUktGWWdvbDZmZ01XaEMxRVh5a1B4X2tTWTBwMllkTTRKMjRBeGJ6Zk9OaExqQjRzWWViVEd5bHZXTFRnQ0NlSHRFNHZGbFU5dzY5SE1fcjhLZ2hPQ18ta29lNEJZbUFsWkZUWjAzTUJwcmFMZGZOWHhFM2FBYjNmN29VOGpTTlFia0U0clY0OGluMTZqT25rTkpzR05HSXFnME5SRzRuUEtvbjR4aWQ5LWRvNzdPTHB6Vm5SMVhpUkJfNGQzdDBv?oc=5"
+  },
+  {
+   "text": "Gia Lai hledá řešení, jak zabránit šíření falešných zpráv a škodlivého obsahu o kulturním rozvoji na internetu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxPR0tNLS1fVXphTXJkYnJURTlMOXNQMG96eWlVM2xwQnRLdXo2VThFdTVZVG55UXhfdGZwNVhQY2h3S3JGX21yZXBhYkJwWGVzRmNhdkhzemZ4TFdpWmp1WDkxOVNWeWdacUJ6LTE4YzlQTTd3VjIwTzNZTzhTaGJaRkIwd0dFWEtKbHBFMEdMVUNYMG9hOE5qSXhWV3N4LV9oMXRnR0FXaWROQ3ZUZUYzaTBzWGZkSm8?oc=5"
+  }
+ ],
  "last_digest_date": "2026-12-26"
 }
