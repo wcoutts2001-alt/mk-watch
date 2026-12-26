@@ -44,7 +44,9 @@
    ],
    "last_success_at": "2026-12-26T06:24:54+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-14T16:46:16+00:00"
+   "last_new_item_at": "2026-12-14T16:46:16+00:00",
+   "first_error_at": "2026-12-26T13:34:59+00:00",
+   "last_error": "HTTPSConnectionPool(host='www.mk.gov.cz', port=443): Read timed out. (read timeout=30)"
   },
   "facebook": {
    "seen": [
@@ -160,7 +162,7 @@
     "instagram:dd974dc4223323a6",
     "instagram:a4901e59e6399ce2"
    ],
-   "last_success_at": "2026-12-26T06:24:54+00:00",
+   "last_success_at": "2026-12-26T13:34:59+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-23T15:55:14+00:00"
   },
@@ -168,27 +170,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-26T06:24:54+00:00",
+   "last_success_at": "2026-12-26T13:34:59+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:f34e612ec1736f45",
-    "news:8a48f9735669453d",
-    "news:9197d8b2136e8852",
-    "news:2ef8be725942e9bf",
-    "news:b160e5046adf70e1",
-    "news:c61c77ef56a3fc1b",
-    "news:ea25e9edf7b2fcb8",
-    "news:40ec3f86e7487412",
-    "news:997ff01e0e97309a",
-    "news:7ae55687e91af1b2",
-    "news:93a24ed2f6885321",
-    "news:b8d3b0c98a5c0d30",
-    "news:b82ea27971896893",
-    "news:31dce4beebb2b479",
     "news:997b867c2a8e00c5",
     "news:773ac7dfa9787674",
     "news:288eb6806d341178",
@@ -674,11 +662,25 @@
     "news:4700e55476a6a49b",
     "news:398c4bba71bbf3eb",
     "news:7339337aaccdd4bc",
-    "news:3f10bacaaf6d2152"
+    "news:3f10bacaaf6d2152",
+    "news:47e2c3e3b83d3608",
+    "news:4ac62f31fd5c6074",
+    "news:9b5071c8ef8b45cb",
+    "news:f5ab763f2aa7b965",
+    "news:1c90ad84abf4f842",
+    "news:44b992b6695809eb",
+    "news:6a9e7b4659157ef8",
+    "news:28ca9e0116070071",
+    "news:38a78ba834bda6f9",
+    "news:024ef00e77eb117c",
+    "news:062240bb6c86abaa",
+    "news:436c9b3bf4123d82",
+    "news:00e1b2d65c403727",
+    "news:02c54a20c6bc7e09"
    ],
-   "last_success_at": "2026-12-26T06:24:54+00:00",
+   "last_success_at": "2026-12-26T13:34:59+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-26T06:24:54+00:00"
+   "last_new_item_at": "2026-12-26T13:34:59+00:00"
   }
  },
  "digest_queue": [
@@ -741,6 +743,48 @@
   },
   {
    "text": "První charterový let společnosti Shenzhen-Phu Cat přivezl do Gia Lai čínské turisty. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqAFBVV95cUxQUkctcGxXSkt5WnBUNFlQbnEyRm5lNS1mQS0taXliWDBYajlJN0xqUEh0VG9yemxEV05yR2dZelcwV2dOTmM0Tmk1NXBBb2xtNnhWal9wYVhtYXBWNlVFSWptXzVJbENEWWF2OGNMeTNIV1FoZ1gyODFHWllrU0hrTlVjMTl4RjgxYmhmMnBvb3U0ckFiTjEtcjhpOEh5VEhaelRkQUkxVEM?oc=5"
+  },
+  {
+   "text": "Provinční ministerstvo kultury, sportu a cestovního ruchu předalo chrámům 14 sad tradičních vietnamských pětitónových orchestrů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2tsYlhlOEdyQkNaY0VmbEJybHhmTHZUNFhSYUw0OGJoTkZNQzhrRFhQZks2MWt0LWZqSXhHODV1SkdvZ3NmdFp3WlpwRTdTbUNKU3FHcklYRUxPMzJuY1c5VWJwUlBqZlpYaFRNTXQ1VUtUdS1RRTlrQTBDZmtLU1YwdVJuOFFNUVpfeU4zWWVTQ0plT01ocUlfcHBGZXU1UFJ6eg?oc=5"
+  },
+  {
+   "text": "GALERIE: Zeman vzkázal do Varů: „Snobská sebranka a nadlidi.“ Odložení roušek prošetřuje hygiena | FOTO 51 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3AFBVV95cUxPQUllcDJKUmgzVjRudTJtMnNBZi1TelV3bGZHNXF2eHlOQUhPN2NLQU9neFNweFEwcER2MzBqN08wYTh3alJRendiQTNxOW82RXRZYnBZMFdnVF93MHNEUWc0NHFnQ0w4bHVSRFJUWGZvMTlINXdVbEZITVZYOXpMYzFvTnN3UG1HZzFpME83WEVVaTJ0YWtueDl0WVNMUHdEdVoyUlVWNEZjejhxUjRid3VVY2hQUkhPN1lsYkpmWnlxR19oMnJ0dmVxX2RQUHNiNUtSX2FuNFp6cjZi?oc=5"
+  },
+  {
+   "text": "Překlenutí propasti mezi znalostmi a praxí v magisterském studiu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimwFBVV95cUxPS3pfR1VxQVJZWExXc3pWbGk1cmpuZmNwdTVVOU8yMGtEMVpuRXV5aWRJSGZqYTh1TXdKLWM1bk50cUtLeTBqd19pcEdRYmhEMDduRjhUUVd1M25BUnBsNDVkY09sU2FYeGQ2UVFoU3pLOUhrN2tHSFhVOHhROXhUWnNhU3pEcU5OLTlOVmFGd2djb2dITUFCalNaYw?oc=5"
+  },
+  {
+   "text": "Kulturní průmysl – Vytváření ekonomické hodnoty z kulturních zdrojů - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikAFBVV95cUxPVGZ5VlJiWFYxTF83d29tZVJEc3U0cG1yZzBoOU55bWl0bWpQTUtseXYyTnVSU3lNV0UwSWhLM2pCQXRSOEp1dFNMZFcxZ010OXNpcmotZjBJV2ItcVpfWUdyWDVsc0daSE5UejVseDlxT29WZV9rVG1acko0WUp1eWtQQ0NyYjVCYXkxUlhXalE?oc=5"
+  },
+  {
+   "text": "Vietnamský sektor cestovního ruchu si klade za cíl v roce 2027 přivítat 28–29 milionů zahraničních návštěvníků. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimgFBVV95cUxNMS11eXhWMmgxZERnZmprdVdyMkhmODJPNUZRX3dwZVdCMWw2cENfaWVhUVhBeEQxMGRVMWN4SGhqVDlwZGJLMUFhbmNlbGxzS3BLMkcyQTY0bk12V0h0OTJRZVN5Qk1KMkJSOUk3bE9TN1RzWjMyOW5MZkdUaFkzaEFzRVdpUC16dXBiZkhkV0cxRUVTZjV0Zjh3?oc=5"
+  },
+  {
+   "text": "Văn hóa tạo sức bền cho sự phát triển của Cà Mau - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMif0FVX3lxTE1CQ2N2UHYtNUZKQWN6TnhVTWNsTEZaUVJrQmVQQ0tBSTRTUXJxeHZadTBYVnJ3T0kxUDJrUnhVdFloSi1OY0RhSWxMM29hWXlSZl9Gck80SGdWNDVpS0JybTVlbElYM3lxODdWek9VMFhaek1PYVF3dDVUNTVHT00?oc=5"
+  },
+  {
+   "text": "Kulturní management: Neponechávat prostor pro umělecké odchylky. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikwFBVV95cUxQQjlxMXE2aHpaX3NnV0QzSXBMUGFOZWVtLWo5cXFqaE5oRm9EVGtJME5jajJUQVZVbWxyeVFwbVdQaG9uLTc3MVBSdGhmWURyYktPb1E0bkwwSXZrMXhnM0kydjZxSGZqTmZXQlZpVU5MT3p4SHBiUFhhUVpUYlV2a0hEN293bEZDSnJqZy1xQVdES2s?oc=5"
+  },
+  {
+   "text": "Zahájení festivalu Ho Do 2026: Potvrzení osobité hudební značky Ho Či Minova Města. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimgFBVV95cUxPeDh2YVVCNjVLUEtEcy0xd1g2SkVMellyWGpDQWhjZDc3RmJCaFo5QTJBTGpRRE94TlI0cnFHbnhVVFBLUS0wdXRRSG5IdUpkbHczZEdvZFpfa01PTFhzbm9Ma3ByUzBaZ2V0MmZLZHhuUHZMOWV4SDhlTXk4TXltRlk1ZzEtTWhVTTdib05xbGRCLV9sczR2bEZn?oc=5"
+  },
+  {
+   "text": "Urychlit pokrok v aktivitách vedoucích k 80. výročí Dne válečných invalidů a mučedníků. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqwFBVV95cUxQMGJmRnF2RWZ4c056SWtQek5LQUxCbVhUQnRFWTJsbXJ4aUM4WWFzSzFiaXZYcXNHck1JdXE4MmZfdjB3aUIyd3k0Z3FNbzlVRVNWMS1FejdCSnpmZDdyejN4a0t6clI2cmdxNkJwMFFtajRmZVVHNWZHSWcydWo5c2dQRWZiaVdTWVRnd0ZyQllnbWRWX1pHNHZ6QklyV1F2dWxxbndWVURSMVE?oc=5"
+  },
+  {
+   "text": "Očekává se, že turistický sektor Khanh Hoa v roce 2026 vygeneruje tržby přes 80 257 miliard VND. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiiAFBVV95cUxOeWtLZTRmQ2huRkxqUlJWU2xUYXV6Z092Ul9tSnJyandqVDF6b2FEVHpIUjV1TkNKN2tXeGlud3J0bEU4OEFHSEFOeFZrOElkcGJNVHNERjVNUnRNb0RqX0F0cTg3WjF6T1R3ek1OWU5ZZHljR0R1WV83cGlZb0M3LWNkNVNPYzg5?oc=5"
+  },
+  {
+   "text": "Slavnostní zahájení 2. ročníku otevřeného turnaje v pickleballu provincie Thai Nguyen o Sypik Cup 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMisAFBVV95cUxNcjBudFEtX180NEpCbDlrZExiRGIxd1hLcDFJelFhYkxYN2lyUnoybXg4RjgyVzlWcm9hV0ZVMnh3U3FjZXpGWEctaU5DUG82aFZLSnFyT252N25ycmRJYk5XNTlFWTdTTkFtUjJKS0ZEUkFtaElHY1B4YzY0VGNfOHpHNXM3REtTaWZreUVSeTYtZGxQSmxaeE1xZDF4S19obkZqUC1TLWRXdERvZUdoZw?oc=5"
+  },
+  {
+   "text": "Školení k implementaci Národního cílového programu kulturního rozvoje horských oblastí. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuwFBVV95cUxPaFJuZ050dkNwMjJZczFjTHFxTzdzZUJ6VXZMU3lpa3dhNVJNSWVFeUxqc09ONENLVDhNeHlVeTlXZUhBRW44UE1KY0JETmRxTW1RNl9hRnR6eVoxcWk0aWd3bmlFNjRaUFp2NWhwbGhacXhjTzRCeUtCWjQ4STVULXRPUi1jRk14XzI4ZlRoUU0yUHk3MUdGcnZIRlNWTG1lektzYXJHY1lTSWpVaWJuUF9EMWZ1OV84QmNZ?oc=5"
+  },
+  {
+   "text": "Obec Tuyen Binh uspořádala kulturní a uměleckou výměnu s okresem Kampong Rou v Kambodži. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMioAFBVV95cUxQcENDRjhvNEkwYldfdG4ycmpMcjZsLVY5cGdCVkl6MTJwRTNGQkxoVVRmR1plNmFyY0lZaUI3YnBJWldVNjlya2N1Q1ltZXRKVUJGdjEwRHhXcWJXdm13blctM1VnWVN6azVQbnlOdmVnOHFvYU9NUVVfUVNFOGNWbWNvX0lYcnRLM0hnenliWThWN05zVHdLcGZYRzN4RVR1?oc=5"
+  },
+  {
+   "text": "Ca Mau podporuje propojení a rozvíjí jedinečné turistické produkty. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikgFBVV95cUxQRXVSdmdCenRKQXIycVVSVlNjLTFoa3c1U3g1YWhScFZBR3Q0QnpUbUpRWXhPcHBZQkxNTWV0eUUwbjFjS1lGQmRHOUJCMVpGUEhGRWxoWHdLWjdXX2QwTFRBVkxHdDY0WnRLQ295QmEtLTlfWmgxU3pRMUdHNTM1MmVHemdSd1g1SjlnSHFqMmhldw?oc=5"
   }
  ],
  "last_digest_date": "2026-12-25"
