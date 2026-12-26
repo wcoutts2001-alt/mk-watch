@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-25T20:27:50+00:00",
+   "last_success_at": "2026-12-26T00:25:08+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -160,7 +160,7 @@
     "instagram:dd974dc4223323a6",
     "instagram:a4901e59e6399ce2"
    ],
-   "last_success_at": "2026-12-25T20:27:50+00:00",
+   "last_success_at": "2026-12-26T00:25:08+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-23T15:55:14+00:00"
   },
@@ -168,18 +168,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-25T20:27:50+00:00",
+   "last_success_at": "2026-12-26T00:25:08+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:213f0f4a75f27436",
-    "news:24ad8817141b00af",
-    "news:6b77b7d2c55757ad",
-    "news:c3046253781d14ad",
-    "news:0beb64fe38c0a3b9",
     "news:9545fcc65fbbf807",
     "news:9cdd4d427f299416",
     "news:2b971aa601dacf50",
@@ -674,13 +669,31 @@
     "news:25a737eb4c20af37",
     "news:c34f317785c510e1",
     "news:6789174f126e1969",
-    "news:1509f45bf2261c41"
+    "news:1509f45bf2261c41",
+    "news:52d103333680b242",
+    "news:238801d3160ec773",
+    "news:ce171859d3bbdabe",
+    "news:94cf70c8dd04368b",
+    "news:cc8e974c35e9148e"
    ],
-   "last_success_at": "2026-12-25T20:27:50+00:00",
+   "last_success_at": "2026-12-26T00:25:08+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-25T20:27:50+00:00"
+   "last_new_item_at": "2026-12-26T00:25:08+00:00"
   }
  },
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "text": "Turistický průmysl potřebuje zásadní změnu myšlení, aby dosáhl průlomového rozvoje. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilAFBVV95cUxOd2JtTFdIWC1QdklsT3dPb2lFSlFxWGZQME5JbnVtU3hKZU9MbFgxcjBRWGotX1JDUFFENWFqRzBISEtUTVBiTk85ZWJJRnlCWVY2OTdsU0tlbEFtNVVCTzJIUjNlMjJSdVhGT0Z3QW4yY1ctVFBaZlpTQ1FUeHA4QnMtNmQ1YkVacVBINmUtbExTTjRY?oc=5"
+  },
+  {
+   "text": "Slavnostní zahájení kurzu zaměřeného na zvyšování dovedností v oblasti provozu ubytovacích zařízení, ubytování v soukromí a rozvoje komunitního cestovního ruchu v roce 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4wFBVV95cUxQcWMzbUtvVVk0M0U1N0RDVkFZTlZoWEF5ZmpwWGl1SHJKQUxsVk5JN3MtVFBiT0J4WjdxX1hTQWx2aW1IcTkzeVJsa25NaktzVlJnRTJ3d29yM2Q0SS00ZWpzYlI2UEdlbUdnYWRDVFVCWHVnNG5qczBNZ0w4ak83X3FaQmkzVW0td1huVXRsa2xDQl9yZEtYelNnQmRKOG55WWpCVXFuN19aeFhnZ1RHQmRuR1lVR24tOWVpcjREd2RXT2tEWWQzcEpVOWpNYlFmaDRLdGMwaW1OcjZEZEROVmtQQQ?oc=5"
+  },
+  {
+   "text": "Hue si klade za cíl v roce 2027 přivítat 8,5 až 9 milionů turistů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijgFBVV95cUxQSGk4NGw3VVV6Yl9VaHdYaEw3eGJqZU5aYTUyRVBrOUdzZ3ZmVGtoR1NpclU3b1pNZXYxcjR0OVZ0dzFUQ08yYTFOVU0xZm5qamJCMTc0UGE2MkJXVk95VVdra0UycFBDeVRhaGtmSVJsVWJ3Q05scU4td0xLVU1XLU1QbUxkczFyRjZOeWhB?oc=5"
+  },
+  {
+   "text": "Letiště Ca Mau vítá svůj první let po rozšíření. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikgFBVV95cUxQSzRYeml2VFNYNEpjMlV0MUlIbTdFVU9yNmVvVTZHcUxKdlJMczF6RWp0cEtXU1NDb0RhT2MtVG9od2JNUjZPckU4MnNmOTNscFZmSlpYQ2pEUVhTaGp4Sk1hVDh3MlBkSmloU0pld3lGYnczem53bU9QWXBpdGNLOV85TWtaSzNrNVlZc3J3emFnZw?oc=5"
+  }
+ ],
  "last_digest_date": "2026-12-25"
 }
