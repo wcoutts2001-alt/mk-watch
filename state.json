@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-26T00:25:08+00:00",
+   "last_success_at": "2026-12-26T06:24:54+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -160,7 +160,7 @@
     "instagram:dd974dc4223323a6",
     "instagram:a4901e59e6399ce2"
    ],
-   "last_success_at": "2026-12-26T00:25:08+00:00",
+   "last_success_at": "2026-12-26T06:24:54+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-23T15:55:14+00:00"
   },
@@ -168,29 +168,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-26T00:25:08+00:00",
+   "last_success_at": "2026-12-26T06:24:54+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:9545fcc65fbbf807",
-    "news:9cdd4d427f299416",
-    "news:2b971aa601dacf50",
-    "news:2f2b30aa080b12d2",
-    "news:764eb8732d7634d7",
-    "news:dc9355ac93004a3e",
-    "news:4de94c0e8849da14",
-    "news:a6fb8fba58115c0d",
-    "news:cf83acc642cd6552",
-    "news:8847c158bca376f7",
-    "news:3da5b47643332492",
-    "news:7b6976a23ad4a780",
-    "news:1efd719e29435cb4",
-    "news:1a4e9916bc1394f6",
-    "news:76dd610f6b6ad874",
-    "news:73d0fa1ed946edf6",
     "news:f34e612ec1736f45",
     "news:8a48f9735669453d",
     "news:9197d8b2136e8852",
@@ -674,11 +658,27 @@
     "news:238801d3160ec773",
     "news:ce171859d3bbdabe",
     "news:94cf70c8dd04368b",
-    "news:cc8e974c35e9148e"
+    "news:cc8e974c35e9148e",
+    "news:32d99f7ffd3b8edc",
+    "news:0d90e2b71eadff50",
+    "news:db66227af1d78787",
+    "news:9746b9eb096d32b3",
+    "news:181279186427547e",
+    "news:d07577e52d80628e",
+    "news:1cd31252746308a3",
+    "news:c182d6720a4dab7d",
+    "news:7beb33b1ecf03c4a",
+    "news:636695868b658260",
+    "news:bb652421d6790e54",
+    "news:e6e766a08e1a2d38",
+    "news:4700e55476a6a49b",
+    "news:398c4bba71bbf3eb",
+    "news:7339337aaccdd4bc",
+    "news:3f10bacaaf6d2152"
    ],
-   "last_success_at": "2026-12-26T00:25:08+00:00",
+   "last_success_at": "2026-12-26T06:24:54+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-26T00:25:08+00:00"
+   "last_new_item_at": "2026-12-26T06:24:54+00:00"
   }
  },
  "digest_queue": [
@@ -693,6 +693,54 @@
   },
   {
    "text": "Letiště Ca Mau vítá svůj první let po rozšíření. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikgFBVV95cUxQSzRYeml2VFNYNEpjMlV0MUlIbTdFVU9yNmVvVTZHcUxKdlJMczF6RWp0cEtXU1NDb0RhT2MtVG9od2JNUjZPckU4MnNmOTNscFZmSlpYQ2pEUVhTaGp4Sk1hVDh3MlBkSmloU0pld3lGYnczem53bU9QWXBpdGNLOV85TWtaSzNrNVlZc3J3emFnZw?oc=5"
+  },
+  {
+   "text": "Petr Pavel jednal s Babišem i opozicí. Na Hradě se střídali celý rok - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3gFBVV95cUxNZVNmVURxWmd0NXd1eDF0dmtzZDM0dmYwVmpJME1mVGQ1blJtb3JPTk9UNXVaX3V6NVB0WWRsdFBiSVNWeTZBaFBLZzMwRG9zVXAwZ2FTMGRycFhVQmlkdElranBoeDdDeUZGTmJRdjBwTjNNSjJzUUdwaWd1SE9ZaTBhWU9EVmNSVmN4RmN6eUhWTUFfYkM3bHpYWkFtNlM1SzRsa0JWT1Zfa2ZHMTBPbUhRWWVWSl9hMlNSb1k0WE1Oa2Vvc1RkX3RqS3M5RkxNZk5RZHZ1cDFRZGxSbEE?oc=5"
+  },
+  {
+   "text": "GALERIE: Praze došla trpělivost, opraví Libeňský most: „Na ministerstvo kultury nebudeme čekat,“ říká Dolínek | FOTO 6 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi5wFBVV95cUxPeE10V190UHYwTlN6ZXU2NG00cEJkMUZmcXl2Wl9BZktRM1Fzb012U1h3TWtQcDFCZGhqS0hiQWYzZjFQcGdXMDBycjluQVV1Z2tLRFkxNU9Yald0MTk0eXpQT0Z4RmotY2Vjc1hvTlFwajhsTzNqOV9Ud1d2bXZhTTlJZk0wNDJxelNGR21ZcTRxRWZ1ZEJnMFpleHEwekVpRm1GYUpWQzRidERXd3hxM3ctYTF0bTV0RmktMXR2OWJpdUJkZDZXN1ZpTDFvOXd1ZTBEVHFZWDNZUkJJQWk3YWtfTkxMZDQ?oc=5"
+  },
+  {
+   "text": "GALERIE: Zemana naštvala „snobská sebranka“ ve Varech. Přistižený epidemiolog Smejkal připustil chybu | FOTO 33 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4gFBVV95cUxQSFZ6QzFOYnJ5ekcydnQzc0tWTzJaVzIyTVFLZHVaUnhGZlI1Q1lVbHVxNVJlZU0tY09jeUNtbGNfLXF5aTZfaHVQOUpJbkx3OW9HQ3duM3RtZ051Rk1mX0RTblZyREdoZnVtV3BNNThGY1FUOHdMN2RaeC1Kc1VEU1BqaUhqeXJ0aVNDUWtkUVg4ZHJNWU1ZR0NKb1lNTENQbjVRRUQ1SFRzNUV4Zm1PeFFmMXJmdVpBeDJBZjFWekt6MDYtcWEwbV92M3hVTGQwQ3g2TllObTVXMjlmaGEtUTJR?oc=5"
+  },
+  {
+   "text": "Hrzánský palác zpřístupní lidem: Bydlel v něm prezident Masaryk nebo stavitel svatovítské katedrály - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi7gFBVV95cUxNN1I4WGJ5STZZbVVnZzBQMEJ6SU9zZnl2VDVwZFB5T1k4LTV1eHFCVFB4YWowb2JlSldqN3I0aDY5N1VPN01JQ1RveWRqSHdTeGVBYjhuVFI5Tm8tMUZ6bVZEekpLUE4ySDVxWjc0bEQxTU4td0NYRVVxbjVDM1JDOUVoUzVEYVNHU0hUUjFMT0pLSFlyNGhjUlZYSE5NTERiNEVmYmpOdy12Z00zVE95SkkyZ08yNUt2UWkzbE91NXl4NE1MLU5zdnRMbVNSd1dDNFNTTHFMZ2ltRTdiMjhxU1dCTU4xeTFYdUF3MkRn?oc=5"
+  },
+  {
+   "text": "GALERIE: Pohled z helikoptéry: Plameny ničí Národní muzeum v Praze | FOTO 5 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiswFBVV95cUxQSE1CMlMyWjdCQXdGdENpOHJ6TVNJV09lLV9IbmZlUEFyS1VHYVF1SU1TSS04ODRsVVRWOHMwU1FZM05pSi1ZSHo4cENvclV5bEZUTDNPMW1QMFp2cFVSRTlnekJrUERPemtTRVVrbWZta2Q4dUc2MkJDN1FOdUlTMHBYNndGYWRUSElMVUxPaTg2ODhCcmVoV2s4WWlXQlJsUGRNWkJBdkJhQ3dMdVhiSnR6cw?oc=5"
+  },
+  {
+   "text": "GALERIE: Vary se přesouvají do Prahy. Kina Aero a Světozor promítají festivalové filmy | FOTO 3 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizgFBVV95cUxOWVM5Y1luam1YOVVXcElPRzQ3OVJRNG83TldtYkR5RDFtNFE3d1h2eDROcVd4NUJPaTNSWmpEM1BtbTZrQ1FaUkpBaHBCbVktRUpaWUp3ODBlX1RQclk4UExaSUhCYW91TTZpY01yZDBOYS1uczBESEF1Z2xNOEp3d0tjS3dNVmhyU2NNa3lMZTBfcS1DeGNGY2JmVDhKb2hKWVpkM1Z4RlpoQjA4YW9SUjJxYkdtejZtd0J1RVRocmdtMlBFVFBBeVJ3LUl2QQ?oc=5"
+  },
+  {
+   "text": "Oslavte Vánoce se Sněhovou princeznou v Central Circus. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijgFBVV95cUxPS216R0xxT3l3WUVCZlE3VExZT3BqUFNSY2VkeXlWSXZYLUNKaTNTR21zOGlJRV84Y09aN3dhVEwxOVRwTWFpQVVPbzVGVms4cWRBMk51X1FEQkRMNThxb2tMZmlsbjRBcm9BMGw4d1lnTVllWEVUNUpiZl9Kc3k0dzZIRlB6SjFPalpZVjBB?oc=5"
+  },
+  {
+   "text": "Brzy vyjde speciální vydání na počest renomovaného malíře Trana Van Cana. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijwFBVV95cUxPVVRKYzBWWTFpWDFHeG9ZNTJEUU5nU0FOdm1mUVBwenBpeWhlQTFDaXlYc2NwdW05d2Y5ek1HOEkwUUVTbjJBbHBIRGVzNzFTNURkMzItYzVjV3JpRFQtQzNFbHE3UEpaQ1IwbnpqbklrbW1xN2gzMEpGZHVGNDR3ZEdEZ0Q1Vm4yZ0doQ3ZJbw?oc=5"
+  },
+  {
+   "text": "Rozvoj Phu Quoc v nové centrum růstu vietnamského cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilwFBVV95cUxQX29oWTVva012UTBUTV80QjRtR2NHQzh6b1M2ZEVja1JKbUx4aXFsTXllTWp0SjRRT3NOTmVQNlpVNkR0RVZGbjZFNVBlWVJGTFdqdUtxem40Ri1ZZWphSkRPY01LY05qck9XMDgyczJZRVl3UktMWERvOVFER2hDTFRXRjdnalFCNFg3ZWV0OWpucWRpMmdj?oc=5"
+  },
+  {
+   "text": "Provincie Khanh Hòa očekává, že v roce 2026 přivítá přes 23,7 milionu turistů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilwFBVV95cUxNTVg2Q2psNDU0WWI2S1hIalNMcmJ1Mlh3a2tDemJyYUlSV0pPQzhWUmgxNmtxSnZCTmhiRTBSVF9EdWUtTHlaQXNudmdiOTh2NldTWjdxaVFaa2MwSi13RGIyRnhGM09lRndhbjlNd0NoN1Utdkh3VVNxcTAtcXdHZXpfVTZZVDYtTjZGWVEwVWhhRkJ2R25r?oc=5"
+  },
+  {
+   "text": "Nenechte turisty přijet na mys Ca Mau jen proto, aby si pořídili fotky a ubytovali se před odjezdem. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiiwFBVV95cUxQSHZQT0hpSTRWSy1aZ0MtWHJHRW9HcDRoY0VkTFFqUDdlcjJaTDFaTTZtNEowZkJ2N09FRlJOYmJ2b21pYXR6a3p5cjVUeWpJOTR1ZTlZZDYzVkhBV2dzLUd5TmpiY1hyM2Q4ZVFCQnd3RmE4bUZGeHpyYkpVZGUwbTNGbFdoWFdwWmk0?oc=5"
+  },
+  {
+   "text": "Posílení kapacity pro implementaci Národního cílového programu kulturního rozvoje. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqwFBVV95cUxOQzEwQVBqWGppUDAtNjZDVURKMXBjOEpLRDVOSmt1REdsTTY4TWtDYkdqZFlBNjhuLUZvWTNBSUZkOWMxSkg3Rkc0QXZ3SHlTcXdNVUFzMzdFWDlNbEVqMTdJU1lsdHB6ak82UDhMbHpqYjVmMUhFamJUTDBVWW1qSS1MTXVxejRXU2pXQ1Y0RFRHRmt4S1FFLVNCbE84NXY3TUZaeWl5ZnQtS0E?oc=5"
+  },
+  {
+   "text": "Přezkoumat a dokončit plán na zachování národní historické památky povstání Ba Trieu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirAFBVV95cUxOYVREOVJaTnlRTndTcnpPT3phdGVlSFpVQXR2WkZzdTlHeklXSl9Pa0RneUM3X3FXZ0VoRkJqcHJKUUFkTVI1Mm9CQVlEc0Y5WVRzSGVxaGp4Rl9Ra09QcE1NZ1ZwaGtEa1V3ck5FNHAwLXBoZnBLZnFDdDR1bm5QR1VGbVhvMzRFTEI3SGs1ZEp4WWJ0QzNGODRoaEt5X25pXzFLNUI5X01sNnky?oc=5"
+  },
+  {
+   "text": "Vinh Long pořádá mnoho aktivit k oslavě oslavy Večírku a lunárního Nového roku Kozy 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimAFBVV95cUxQOVl2UEgzNklCME9PUmt5elRPbldVMU9VRWVNc3RtNTIybnY3bU5rUWwwQTJlanJMcFljSlV0c2NGOTl2YnpUTzZTSk5GWWNUNGFRT3dwM3RBX2ZYUXpNT0NpYnhYN01YcG82c2RTclZqZnRqaTM5a2djM2syQ2xuN1EzUzVFSjlRRnVzYzRCYlFmU2pjOGxKbg?oc=5"
+  },
+  {
+   "text": "Hanoj ​​pořádá na pěší zóně u jezera Hoan Kiem festival Countdown 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiigFBVV95cUxQYjlyTEpUWGNzV1lfX2E3MUdVR3lodjlJcTNDcndLeWpZQVRMSkY0TWR2dFpScEZSZGFGOWJCbkZMRXBxQnFxR1ZMdHBNaDJYWGI2dmVUZVpxV0JGOU5KVHlaR0dfRVU5Vk11MFVmQjN4MEctdDhRRl8zRm9nZlRnRWx0b3VZZnVyRkE?oc=5"
+  },
+  {
+   "text": "První charterový let společnosti Shenzhen-Phu Cat přivezl do Gia Lai čínské turisty. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqAFBVV95cUxQUkctcGxXSkt5WnBUNFlQbnEyRm5lNS1mQS0taXliWDBYajlJN0xqUEh0VG9yemxEV05yR2dZelcwV2dOTmM0Tmk1NXBBb2xtNnhWal9wYVhtYXBWNlVFSWptXzVJbENEWWF2OGNMeTNIV1FoZ1gyODFHWllrU0hrTlVjMTl4RjgxYmhmMnBvb3U0ckFiTjEtcjhpOEh5VEhaelRkQUkxVEM?oc=5"
   }
  ],
  "last_digest_date": "2026-12-25"
