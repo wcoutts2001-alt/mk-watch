@@ -42,11 +42,9 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-26T06:24:54+00:00",
+   "last_success_at": "2026-12-26T18:24:41+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-14T16:46:16+00:00",
-   "first_error_at": "2026-12-26T13:34:59+00:00",
-   "last_error": "HTTPSConnectionPool(host='www.mk.gov.cz', port=443): Read timed out. (read timeout=30)"
+   "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
   "facebook": {
    "seen": [
@@ -162,7 +160,7 @@
     "instagram:dd974dc4223323a6",
     "instagram:a4901e59e6399ce2"
    ],
-   "last_success_at": "2026-12-26T13:34:59+00:00",
+   "last_success_at": "2026-12-26T18:24:41+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-23T15:55:14+00:00"
   },
@@ -170,17 +168,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-26T13:34:59+00:00",
+   "last_success_at": "2026-12-26T18:24:41+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:997b867c2a8e00c5",
-    "news:773ac7dfa9787674",
-    "news:288eb6806d341178",
-    "news:ea1515e5094ee684",
     "news:6582a7eaf2806f17",
     "news:995f646f2e6709fd",
     "news:5782807d2e1dd618",
@@ -676,116 +670,17 @@
     "news:062240bb6c86abaa",
     "news:436c9b3bf4123d82",
     "news:00e1b2d65c403727",
-    "news:02c54a20c6bc7e09"
+    "news:02c54a20c6bc7e09",
+    "news:965a488afec45157",
+    "news:84e7a8b411f9b8dc",
+    "news:e4f0bd99bd2f5a92",
+    "news:08fe79ddb77fd699"
    ],
-   "last_success_at": "2026-12-26T13:34:59+00:00",
+   "last_success_at": "2026-12-26T18:24:41+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-26T13:34:59+00:00"
+   "last_new_item_at": "2026-12-26T18:24:41+00:00"
   }
  },
- "digest_queue": [
-  {
-   "text": "Turistický průmysl potřebuje zásadní změnu myšlení, aby dosáhl průlomového rozvoje. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilAFBVV95cUxOd2JtTFdIWC1QdklsT3dPb2lFSlFxWGZQME5JbnVtU3hKZU9MbFgxcjBRWGotX1JDUFFENWFqRzBISEtUTVBiTk85ZWJJRnlCWVY2OTdsU0tlbEFtNVVCTzJIUjNlMjJSdVhGT0Z3QW4yY1ctVFBaZlpTQ1FUeHA4QnMtNmQ1YkVacVBINmUtbExTTjRY?oc=5"
-  },
-  {
-   "text": "Slavnostní zahájení kurzu zaměřeného na zvyšování dovedností v oblasti provozu ubytovacích zařízení, ubytování v soukromí a rozvoje komunitního cestovního ruchu v roce 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4wFBVV95cUxQcWMzbUtvVVk0M0U1N0RDVkFZTlZoWEF5ZmpwWGl1SHJKQUxsVk5JN3MtVFBiT0J4WjdxX1hTQWx2aW1IcTkzeVJsa25NaktzVlJnRTJ3d29yM2Q0SS00ZWpzYlI2UEdlbUdnYWRDVFVCWHVnNG5qczBNZ0w4ak83X3FaQmkzVW0td1huVXRsa2xDQl9yZEtYelNnQmRKOG55WWpCVXFuN19aeFhnZ1RHQmRuR1lVR24tOWVpcjREd2RXT2tEWWQzcEpVOWpNYlFmaDRLdGMwaW1OcjZEZEROVmtQQQ?oc=5"
-  },
-  {
-   "text": "Hue si klade za cíl v roce 2027 přivítat 8,5 až 9 milionů turistů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijgFBVV95cUxQSGk4NGw3VVV6Yl9VaHdYaEw3eGJqZU5aYTUyRVBrOUdzZ3ZmVGtoR1NpclU3b1pNZXYxcjR0OVZ0dzFUQ08yYTFOVU0xZm5qamJCMTc0UGE2MkJXVk95VVdra0UycFBDeVRhaGtmSVJsVWJ3Q05scU4td0xLVU1XLU1QbUxkczFyRjZOeWhB?oc=5"
-  },
-  {
-   "text": "Letiště Ca Mau vítá svůj první let po rozšíření. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikgFBVV95cUxQSzRYeml2VFNYNEpjMlV0MUlIbTdFVU9yNmVvVTZHcUxKdlJMczF6RWp0cEtXU1NDb0RhT2MtVG9od2JNUjZPckU4MnNmOTNscFZmSlpYQ2pEUVhTaGp4Sk1hVDh3MlBkSmloU0pld3lGYnczem53bU9QWXBpdGNLOV85TWtaSzNrNVlZc3J3emFnZw?oc=5"
-  },
-  {
-   "text": "Petr Pavel jednal s Babišem i opozicí. Na Hradě se střídali celý rok - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3gFBVV95cUxNZVNmVURxWmd0NXd1eDF0dmtzZDM0dmYwVmpJME1mVGQ1blJtb3JPTk9UNXVaX3V6NVB0WWRsdFBiSVNWeTZBaFBLZzMwRG9zVXAwZ2FTMGRycFhVQmlkdElranBoeDdDeUZGTmJRdjBwTjNNSjJzUUdwaWd1SE9ZaTBhWU9EVmNSVmN4RmN6eUhWTUFfYkM3bHpYWkFtNlM1SzRsa0JWT1Zfa2ZHMTBPbUhRWWVWSl9hMlNSb1k0WE1Oa2Vvc1RkX3RqS3M5RkxNZk5RZHZ1cDFRZGxSbEE?oc=5"
-  },
-  {
-   "text": "GALERIE: Praze došla trpělivost, opraví Libeňský most: „Na ministerstvo kultury nebudeme čekat,“ říká Dolínek | FOTO 6 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi5wFBVV95cUxPeE10V190UHYwTlN6ZXU2NG00cEJkMUZmcXl2Wl9BZktRM1Fzb012U1h3TWtQcDFCZGhqS0hiQWYzZjFQcGdXMDBycjluQVV1Z2tLRFkxNU9Yald0MTk0eXpQT0Z4RmotY2Vjc1hvTlFwajhsTzNqOV9Ud1d2bXZhTTlJZk0wNDJxelNGR21ZcTRxRWZ1ZEJnMFpleHEwekVpRm1GYUpWQzRidERXd3hxM3ctYTF0bTV0RmktMXR2OWJpdUJkZDZXN1ZpTDFvOXd1ZTBEVHFZWDNZUkJJQWk3YWtfTkxMZDQ?oc=5"
-  },
-  {
-   "text": "GALERIE: Zemana naštvala „snobská sebranka“ ve Varech. Přistižený epidemiolog Smejkal připustil chybu | FOTO 33 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4gFBVV95cUxQSFZ6QzFOYnJ5ekcydnQzc0tWTzJaVzIyTVFLZHVaUnhGZlI1Q1lVbHVxNVJlZU0tY09jeUNtbGNfLXF5aTZfaHVQOUpJbkx3OW9HQ3duM3RtZ051Rk1mX0RTblZyREdoZnVtV3BNNThGY1FUOHdMN2RaeC1Kc1VEU1BqaUhqeXJ0aVNDUWtkUVg4ZHJNWU1ZR0NKb1lNTENQbjVRRUQ1SFRzNUV4Zm1PeFFmMXJmdVpBeDJBZjFWekt6MDYtcWEwbV92M3hVTGQwQ3g2TllObTVXMjlmaGEtUTJR?oc=5"
-  },
-  {
-   "text": "Hrzánský palác zpřístupní lidem: Bydlel v něm prezident Masaryk nebo stavitel svatovítské katedrály - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi7gFBVV95cUxNN1I4WGJ5STZZbVVnZzBQMEJ6SU9zZnl2VDVwZFB5T1k4LTV1eHFCVFB4YWowb2JlSldqN3I0aDY5N1VPN01JQ1RveWRqSHdTeGVBYjhuVFI5Tm8tMUZ6bVZEekpLUE4ySDVxWjc0bEQxTU4td0NYRVVxbjVDM1JDOUVoUzVEYVNHU0hUUjFMT0pLSFlyNGhjUlZYSE5NTERiNEVmYmpOdy12Z00zVE95SkkyZ08yNUt2UWkzbE91NXl4NE1MLU5zdnRMbVNSd1dDNFNTTHFMZ2ltRTdiMjhxU1dCTU4xeTFYdUF3MkRn?oc=5"
-  },
-  {
-   "text": "GALERIE: Pohled z helikoptéry: Plameny ničí Národní muzeum v Praze | FOTO 5 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiswFBVV95cUxQSE1CMlMyWjdCQXdGdENpOHJ6TVNJV09lLV9IbmZlUEFyS1VHYVF1SU1TSS04ODRsVVRWOHMwU1FZM05pSi1ZSHo4cENvclV5bEZUTDNPMW1QMFp2cFVSRTlnekJrUERPemtTRVVrbWZta2Q4dUc2MkJDN1FOdUlTMHBYNndGYWRUSElMVUxPaTg2ODhCcmVoV2s4WWlXQlJsUGRNWkJBdkJhQ3dMdVhiSnR6cw?oc=5"
-  },
-  {
-   "text": "GALERIE: Vary se přesouvají do Prahy. Kina Aero a Světozor promítají festivalové filmy | FOTO 3 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizgFBVV95cUxOWVM5Y1luam1YOVVXcElPRzQ3OVJRNG83TldtYkR5RDFtNFE3d1h2eDROcVd4NUJPaTNSWmpEM1BtbTZrQ1FaUkpBaHBCbVktRUpaWUp3ODBlX1RQclk4UExaSUhCYW91TTZpY01yZDBOYS1uczBESEF1Z2xNOEp3d0tjS3dNVmhyU2NNa3lMZTBfcS1DeGNGY2JmVDhKb2hKWVpkM1Z4RlpoQjA4YW9SUjJxYkdtejZtd0J1RVRocmdtMlBFVFBBeVJ3LUl2QQ?oc=5"
-  },
-  {
-   "text": "Oslavte Vánoce se Sněhovou princeznou v Central Circus. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijgFBVV95cUxPS216R0xxT3l3WUVCZlE3VExZT3BqUFNSY2VkeXlWSXZYLUNKaTNTR21zOGlJRV84Y09aN3dhVEwxOVRwTWFpQVVPbzVGVms4cWRBMk51X1FEQkRMNThxb2tMZmlsbjRBcm9BMGw4d1lnTVllWEVUNUpiZl9Kc3k0dzZIRlB6SjFPalpZVjBB?oc=5"
-  },
-  {
-   "text": "Brzy vyjde speciální vydání na počest renomovaného malíře Trana Van Cana. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijwFBVV95cUxPVVRKYzBWWTFpWDFHeG9ZNTJEUU5nU0FOdm1mUVBwenBpeWhlQTFDaXlYc2NwdW05d2Y5ek1HOEkwUUVTbjJBbHBIRGVzNzFTNURkMzItYzVjV3JpRFQtQzNFbHE3UEpaQ1IwbnpqbklrbW1xN2gzMEpGZHVGNDR3ZEdEZ0Q1Vm4yZ0doQ3ZJbw?oc=5"
-  },
-  {
-   "text": "Rozvoj Phu Quoc v nové centrum růstu vietnamského cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilwFBVV95cUxQX29oWTVva012UTBUTV80QjRtR2NHQzh6b1M2ZEVja1JKbUx4aXFsTXllTWp0SjRRT3NOTmVQNlpVNkR0RVZGbjZFNVBlWVJGTFdqdUtxem40Ri1ZZWphSkRPY01LY05qck9XMDgyczJZRVl3UktMWERvOVFER2hDTFRXRjdnalFCNFg3ZWV0OWpucWRpMmdj?oc=5"
-  },
-  {
-   "text": "Provincie Khanh Hòa očekává, že v roce 2026 přivítá přes 23,7 milionu turistů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilwFBVV95cUxNTVg2Q2psNDU0WWI2S1hIalNMcmJ1Mlh3a2tDemJyYUlSV0pPQzhWUmgxNmtxSnZCTmhiRTBSVF9EdWUtTHlaQXNudmdiOTh2NldTWjdxaVFaa2MwSi13RGIyRnhGM09lRndhbjlNd0NoN1Utdkh3VVNxcTAtcXdHZXpfVTZZVDYtTjZGWVEwVWhhRkJ2R25r?oc=5"
-  },
-  {
-   "text": "Nenechte turisty přijet na mys Ca Mau jen proto, aby si pořídili fotky a ubytovali se před odjezdem. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiiwFBVV95cUxQSHZQT0hpSTRWSy1aZ0MtWHJHRW9HcDRoY0VkTFFqUDdlcjJaTDFaTTZtNEowZkJ2N09FRlJOYmJ2b21pYXR6a3p5cjVUeWpJOTR1ZTlZZDYzVkhBV2dzLUd5TmpiY1hyM2Q4ZVFCQnd3RmE4bUZGeHpyYkpVZGUwbTNGbFdoWFdwWmk0?oc=5"
-  },
-  {
-   "text": "Posílení kapacity pro implementaci Národního cílového programu kulturního rozvoje. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqwFBVV95cUxOQzEwQVBqWGppUDAtNjZDVURKMXBjOEpLRDVOSmt1REdsTTY4TWtDYkdqZFlBNjhuLUZvWTNBSUZkOWMxSkg3Rkc0QXZ3SHlTcXdNVUFzMzdFWDlNbEVqMTdJU1lsdHB6ak82UDhMbHpqYjVmMUhFamJUTDBVWW1qSS1MTXVxejRXU2pXQ1Y0RFRHRmt4S1FFLVNCbE84NXY3TUZaeWl5ZnQtS0E?oc=5"
-  },
-  {
-   "text": "Přezkoumat a dokončit plán na zachování národní historické památky povstání Ba Trieu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirAFBVV95cUxOYVREOVJaTnlRTndTcnpPT3phdGVlSFpVQXR2WkZzdTlHeklXSl9Pa0RneUM3X3FXZ0VoRkJqcHJKUUFkTVI1Mm9CQVlEc0Y5WVRzSGVxaGp4Rl9Ra09QcE1NZ1ZwaGtEa1V3ck5FNHAwLXBoZnBLZnFDdDR1bm5QR1VGbVhvMzRFTEI3SGs1ZEp4WWJ0QzNGODRoaEt5X25pXzFLNUI5X01sNnky?oc=5"
-  },
-  {
-   "text": "Vinh Long pořádá mnoho aktivit k oslavě oslavy Večírku a lunárního Nového roku Kozy 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimAFBVV95cUxQOVl2UEgzNklCME9PUmt5elRPbldVMU9VRWVNc3RtNTIybnY3bU5rUWwwQTJlanJMcFljSlV0c2NGOTl2YnpUTzZTSk5GWWNUNGFRT3dwM3RBX2ZYUXpNT0NpYnhYN01YcG82c2RTclZqZnRqaTM5a2djM2syQ2xuN1EzUzVFSjlRRnVzYzRCYlFmU2pjOGxKbg?oc=5"
-  },
-  {
-   "text": "Hanoj ​​pořádá na pěší zóně u jezera Hoan Kiem festival Countdown 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiigFBVV95cUxQYjlyTEpUWGNzV1lfX2E3MUdVR3lodjlJcTNDcndLeWpZQVRMSkY0TWR2dFpScEZSZGFGOWJCbkZMRXBxQnFxR1ZMdHBNaDJYWGI2dmVUZVpxV0JGOU5KVHlaR0dfRVU5Vk11MFVmQjN4MEctdDhRRl8zRm9nZlRnRWx0b3VZZnVyRkE?oc=5"
-  },
-  {
-   "text": "První charterový let společnosti Shenzhen-Phu Cat přivezl do Gia Lai čínské turisty. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqAFBVV95cUxQUkctcGxXSkt5WnBUNFlQbnEyRm5lNS1mQS0taXliWDBYajlJN0xqUEh0VG9yemxEV05yR2dZelcwV2dOTmM0Tmk1NXBBb2xtNnhWal9wYVhtYXBWNlVFSWptXzVJbENEWWF2OGNMeTNIV1FoZ1gyODFHWllrU0hrTlVjMTl4RjgxYmhmMnBvb3U0ckFiTjEtcjhpOEh5VEhaelRkQUkxVEM?oc=5"
-  },
-  {
-   "text": "Provinční ministerstvo kultury, sportu a cestovního ruchu předalo chrámům 14 sad tradičních vietnamských pětitónových orchestrů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2tsYlhlOEdyQkNaY0VmbEJybHhmTHZUNFhSYUw0OGJoTkZNQzhrRFhQZks2MWt0LWZqSXhHODV1SkdvZ3NmdFp3WlpwRTdTbUNKU3FHcklYRUxPMzJuY1c5VWJwUlBqZlpYaFRNTXQ1VUtUdS1RRTlrQTBDZmtLU1YwdVJuOFFNUVpfeU4zWWVTQ0plT01ocUlfcHBGZXU1UFJ6eg?oc=5"
-  },
-  {
-   "text": "GALERIE: Zeman vzkázal do Varů: „Snobská sebranka a nadlidi.“ Odložení roušek prošetřuje hygiena | FOTO 51 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3AFBVV95cUxPQUllcDJKUmgzVjRudTJtMnNBZi1TelV3bGZHNXF2eHlOQUhPN2NLQU9neFNweFEwcER2MzBqN08wYTh3alJRendiQTNxOW82RXRZYnBZMFdnVF93MHNEUWc0NHFnQ0w4bHVSRFJUWGZvMTlINXdVbEZITVZYOXpMYzFvTnN3UG1HZzFpME83WEVVaTJ0YWtueDl0WVNMUHdEdVoyUlVWNEZjejhxUjRid3VVY2hQUkhPN1lsYkpmWnlxR19oMnJ0dmVxX2RQUHNiNUtSX2FuNFp6cjZi?oc=5"
-  },
-  {
-   "text": "Překlenutí propasti mezi znalostmi a praxí v magisterském studiu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimwFBVV95cUxPS3pfR1VxQVJZWExXc3pWbGk1cmpuZmNwdTVVOU8yMGtEMVpuRXV5aWRJSGZqYTh1TXdKLWM1bk50cUtLeTBqd19pcEdRYmhEMDduRjhUUVd1M25BUnBsNDVkY09sU2FYeGQ2UVFoU3pLOUhrN2tHSFhVOHhROXhUWnNhU3pEcU5OLTlOVmFGd2djb2dITUFCalNaYw?oc=5"
-  },
-  {
-   "text": "Kulturní průmysl – Vytváření ekonomické hodnoty z kulturních zdrojů - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikAFBVV95cUxPVGZ5VlJiWFYxTF83d29tZVJEc3U0cG1yZzBoOU55bWl0bWpQTUtseXYyTnVSU3lNV0UwSWhLM2pCQXRSOEp1dFNMZFcxZ010OXNpcmotZjBJV2ItcVpfWUdyWDVsc0daSE5UejVseDlxT29WZV9rVG1acko0WUp1eWtQQ0NyYjVCYXkxUlhXalE?oc=5"
-  },
-  {
-   "text": "Vietnamský sektor cestovního ruchu si klade za cíl v roce 2027 přivítat 28–29 milionů zahraničních návštěvníků. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimgFBVV95cUxNMS11eXhWMmgxZERnZmprdVdyMkhmODJPNUZRX3dwZVdCMWw2cENfaWVhUVhBeEQxMGRVMWN4SGhqVDlwZGJLMUFhbmNlbGxzS3BLMkcyQTY0bk12V0h0OTJRZVN5Qk1KMkJSOUk3bE9TN1RzWjMyOW5MZkdUaFkzaEFzRVdpUC16dXBiZkhkV0cxRUVTZjV0Zjh3?oc=5"
-  },
-  {
-   "text": "Văn hóa tạo sức bền cho sự phát triển của Cà Mau - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMif0FVX3lxTE1CQ2N2UHYtNUZKQWN6TnhVTWNsTEZaUVJrQmVQQ0tBSTRTUXJxeHZadTBYVnJ3T0kxUDJrUnhVdFloSi1OY0RhSWxMM29hWXlSZl9Gck80SGdWNDVpS0JybTVlbElYM3lxODdWek9VMFhaek1PYVF3dDVUNTVHT00?oc=5"
-  },
-  {
-   "text": "Kulturní management: Neponechávat prostor pro umělecké odchylky. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikwFBVV95cUxQQjlxMXE2aHpaX3NnV0QzSXBMUGFOZWVtLWo5cXFqaE5oRm9EVGtJME5jajJUQVZVbWxyeVFwbVdQaG9uLTc3MVBSdGhmWURyYktPb1E0bkwwSXZrMXhnM0kydjZxSGZqTmZXQlZpVU5MT3p4SHBiUFhhUVpUYlV2a0hEN293bEZDSnJqZy1xQVdES2s?oc=5"
-  },
-  {
-   "text": "Zahájení festivalu Ho Do 2026: Potvrzení osobité hudební značky Ho Či Minova Města. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimgFBVV95cUxPeDh2YVVCNjVLUEtEcy0xd1g2SkVMellyWGpDQWhjZDc3RmJCaFo5QTJBTGpRRE94TlI0cnFHbnhVVFBLUS0wdXRRSG5IdUpkbHczZEdvZFpfa01PTFhzbm9Ma3ByUzBaZ2V0MmZLZHhuUHZMOWV4SDhlTXk4TXltRlk1ZzEtTWhVTTdib05xbGRCLV9sczR2bEZn?oc=5"
-  },
-  {
-   "text": "Urychlit pokrok v aktivitách vedoucích k 80. výročí Dne válečných invalidů a mučedníků. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqwFBVV95cUxQMGJmRnF2RWZ4c056SWtQek5LQUxCbVhUQnRFWTJsbXJ4aUM4WWFzSzFiaXZYcXNHck1JdXE4MmZfdjB3aUIyd3k0Z3FNbzlVRVNWMS1FejdCSnpmZDdyejN4a0t6clI2cmdxNkJwMFFtajRmZVVHNWZHSWcydWo5c2dQRWZiaVdTWVRnd0ZyQllnbWRWX1pHNHZ6QklyV1F2dWxxbndWVURSMVE?oc=5"
-  },
-  {
-   "text": "Očekává se, že turistický sektor Khanh Hoa v roce 2026 vygeneruje tržby přes 80 257 miliard VND. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiiAFBVV95cUxOeWtLZTRmQ2huRkxqUlJWU2xUYXV6Z092Ul9tSnJyandqVDF6b2FEVHpIUjV1TkNKN2tXeGlud3J0bEU4OEFHSEFOeFZrOElkcGJNVHNERjVNUnRNb0RqX0F0cTg3WjF6T1R3ek1OWU5ZZHljR0R1WV83cGlZb0M3LWNkNVNPYzg5?oc=5"
-  },
-  {
-   "text": "Slavnostní zahájení 2. ročníku otevřeného turnaje v pickleballu provincie Thai Nguyen o Sypik Cup 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMisAFBVV95cUxNcjBudFEtX180NEpCbDlrZExiRGIxd1hLcDFJelFhYkxYN2lyUnoybXg4RjgyVzlWcm9hV0ZVMnh3U3FjZXpGWEctaU5DUG82aFZLSnFyT252N25ycmRJYk5XNTlFWTdTTkFtUjJKS0ZEUkFtaElHY1B4YzY0VGNfOHpHNXM3REtTaWZreUVSeTYtZGxQSmxaeE1xZDF4S19obkZqUC1TLWRXdERvZUdoZw?oc=5"
-  },
-  {
-   "text": "Školení k implementaci Národního cílového programu kulturního rozvoje horských oblastí. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuwFBVV95cUxPaFJuZ050dkNwMjJZczFjTHFxTzdzZUJ6VXZMU3lpa3dhNVJNSWVFeUxqc09ONENLVDhNeHlVeTlXZUhBRW44UE1KY0JETmRxTW1RNl9hRnR6eVoxcWk0aWd3bmlFNjRaUFp2NWhwbGhacXhjTzRCeUtCWjQ4STVULXRPUi1jRk14XzI4ZlRoUU0yUHk3MUdGcnZIRlNWTG1lektzYXJHY1lTSWpVaWJuUF9EMWZ1OV84QmNZ?oc=5"
-  },
-  {
-   "text": "Obec Tuyen Binh uspořádala kulturní a uměleckou výměnu s okresem Kampong Rou v Kambodži. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMioAFBVV95cUxQcENDRjhvNEkwYldfdG4ycmpMcjZsLVY5cGdCVkl6MTJwRTNGQkxoVVRmR1plNmFyY0lZaUI3YnBJWldVNjlya2N1Q1ltZXRKVUJGdjEwRHhXcWJXdm13blctM1VnWVN6azVQbnlOdmVnOHFvYU9NUVVfUVNFOGNWbWNvX0lYcnRLM0hnenliWThWN05zVHdLcGZYRzN4RVR1?oc=5"
-  },
-  {
-   "text": "Ca Mau podporuje propojení a rozvíjí jedinečné turistické produkty. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikgFBVV95cUxQRXVSdmdCenRKQXIycVVSVlNjLTFoa3c1U3g1YWhScFZBR3Q0QnpUbUpRWXhPcHBZQkxNTWV0eUUwbjFjS1lGQmRHOUJCMVpGUEhGRWxoWHdLWjdXX2QwTFRBVkxHdDY0WnRLQ295QmEtLTlfWmgxU3pRMUdHNTM1MmVHemdSd1g1SjlnSHFqMmhldw?oc=5"
-  }
- ],
- "last_digest_date": "2026-12-25"
+ "digest_queue": [],
+ "last_digest_date": "2026-12-26"
 }
