@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-27T07:46:42+00:00",
+   "last_success_at": "2026-12-27T15:00:08+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -160,7 +160,7 @@
     "instagram:dd974dc4223323a6",
     "instagram:a4901e59e6399ce2"
    ],
-   "last_success_at": "2026-12-27T07:46:42+00:00",
+   "last_success_at": "2026-12-27T15:00:08+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-23T15:55:14+00:00"
   },
@@ -168,36 +168,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-27T07:46:42+00:00",
+   "last_success_at": "2026-12-27T15:00:08+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:12e77db4598e24df",
-    "news:8c64ff6de9fcc193",
-    "news:570b83912d8d87eb",
-    "news:41369fb4fd22065b",
-    "news:0632b7889c23fc57",
-    "news:c768314cf8227711",
-    "news:2f4e656fb5633828",
-    "news:35574a6a5a05ffc6",
-    "news:5cd948c56e089a9f",
-    "news:501f9c342ef4b59a",
-    "news:6e3f26fe721ecc6b",
-    "news:cf4c3831c953efbc",
-    "news:2cb941c376e94c8a",
-    "news:c8d33e5b2e08f327",
-    "news:e0abf11587c3efe6",
-    "news:497d8e97bedfebc7",
-    "news:25f513b287f08cc6",
-    "news:77cb7a4f5aa5789c",
-    "news:26eb007d022afe75",
-    "news:c0c90edf309dfc74",
-    "news:70bb4885c8d27c03",
-    "news:e8d224d0d372de39",
-    "news:668b6956b2151b9b",
     "news:6ae8f87ea439a249",
     "news:27fa9e77a002f7e1",
     "news:9d3a1e9b50011885",
@@ -674,11 +651,34 @@
     "news:269d1c64d3a3c38c",
     "news:8e5c1cf9f7d4734c",
     "news:ef9f06ef6aeef40b",
-    "news:b14f8d0a2117eada"
+    "news:b14f8d0a2117eada",
+    "news:a99fe52ce8c1700e",
+    "news:59b587a9c7247876",
+    "news:a8a7ab0764c20cae",
+    "news:c1a0c3e41ac367a7",
+    "news:437741ef88537497",
+    "news:37aa4284bf65ce87",
+    "news:0665c7c9aa602d74",
+    "news:a4da7f7b49253568",
+    "news:22ed59ff94bff4f6",
+    "news:93e669828f71898a",
+    "news:bf7eae2704086ddb",
+    "news:38bd43bcdcfb79b0",
+    "news:4a653aae00f9f9b4",
+    "news:c6e67baee230cbbe",
+    "news:e5c1a6cda5418bb7",
+    "news:0d373f96b64ca126",
+    "news:637d3dec66517578",
+    "news:bc0b48773bc4fec0",
+    "news:c4bbbc0f150e452d",
+    "news:32eb162baeec36f8",
+    "news:1a8ec43ebf7b6b5f",
+    "news:e629d37c23c660e1",
+    "news:9006d9831aadf555"
    ],
-   "last_success_at": "2026-12-27T07:46:42+00:00",
+   "last_success_at": "2026-12-27T15:00:08+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-27T07:46:42+00:00"
+   "last_new_item_at": "2026-12-27T15:00:08+00:00"
   }
  },
  "digest_queue": [
@@ -753,6 +753,72 @@
   },
   {
    "text": "Slavnostní zahájení 1. mistrovství klubů provincie Quang Tri v pickleballu - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMinwFBVV95cUxPa2pJTEFhc20yT0dsaEg0WUF1eldWeTdBU2xZQ0tQUktMRFQ2VFpqLUhuOVZvRU04VzhmSG5BcnBBQlRzN1VBeVU5SDRKWlgwNFFRVVNlRldlYUY3dkZxV1FtUkRmWjVObzRnVmFpOHgwbEtFT2JzVkJqSUZYQnBqdk5IeHRUSkJlYXNoLXNzUE1va1ZNLUlDRWRqYS1oNTA?oc=5"
+  },
+  {
+   "text": "Desetimilionové škody po požáru v Museu Kampa: Zůstává zavřené, ministerstvo kultury mu přidá miliony - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi7gFBVV95cUxQRGUzbUV6ZFVXLXdIMmhhclgxc21LRzgwd29WSXBnRkZOdUVwN3QycEY5MGxjVXMwMW1HMmVPVkhNYjJEdmw1cFgyazV6aVlpQVZNWjBkbkRIMnVBRmJXaVE5UDg1UDl4WWJ6U0VOaUs3UnRMdmp3VlJNVmF1YmdLNVI5UGpqR1VjaWRUUHVyZ09HVFU4NDQtejBxUndJRVdzbzYyVXlITGFSVlE4Sjd0bWE4Q3ZRTkY1S0RZWGFvWjlNN0tBS0RsMGdHaUwtTllGUEl3VGlpV1VXUktOZk5CRWNCbVBtNEV4ODBuZkRn?oc=5"
+  },
+  {
+   "text": "Andrej Babiš - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiWEFVX3lxTE9UN3VlaUxWVUNnRVFDYmg5dHlyUHJEazQyelR3RWsxa2xQSjBVcXdpLVFqVV90SDd4WHlWN3kwb05WczY1N2loWHZDWko0NWJ6SWRLeTRmLUY?oc=5"
+  },
+  {
+   "text": "S tebou mě baví svět: Satinského zase museli vycpat a Postránecký zničil lyže manžela Balzerové! - Aplausin.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxQVTFGNDlyTmlOUDR4MkdpVWxxa0VpQ2xpOERFR0YzYmhFdTVXNU1kcm92Rm5EVDQwanRseG9hT29NNUtDNlo2Wm1kaFdrWGEtM0lpUlBZajhaWUNVeXo3NmJfUHFXaEJ3S3VBa3ZnaUNxbjJpcFRGLWVUdldHTWNmOVoxUFpsUU8ydEJUQ1hTZ3pFOWJpdkRiLW1XU2NfTnRiVmNLNnctZ0NVX1ZEUTBVakRfb3NWRkU?oc=5"
+  },
+  {
+   "text": "Karel Černoch vydržel kvůli rodině až do Vánoc: Jeho poslední přání dojímá dodnes - Aplausin.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi7AFBVV95cUxQa0R0cjRreXJZREozblN0QWh5cUFTZDJvaHNfdlhzeGEyZGFRRGJwUkJvTjF0a2VuRzl2bVo4dnUxOGF1cWd3UTFmYllmdFdUdzJMaU5IeVN2X2hUSjFRUG5aaXFVamZSdnRGNDlSajh5allKcjBBRzU0dW55VlRFNTBRdmFLM3drWk9pZnVfdVFrM1piS3B3eDBXUkRzVXl0SFFubTFiNjZPek5NZ1ZEcHBpTGwwZWI4SlI3NHRHbDliWUNsMDFqOUY5Rmx3Q3JwOWJNVjRsS0J3ck01WUM1V09Jd3NGVXhzQUhIMg?oc=5"
+  },
+  {
+   "text": "Slavnostní zakončení Mistrovství republiky ve stolním tenise pro vynikající hráče 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijgFBVV95cUxPNHFKUnJVRTlkUjBKenlBUWxvWnNnZzlyeWdVRzVVbk5JTk5mb0o3MEY5SjJZc0lRZzV5VkZMTl81LUpmWnkwMGdVbEl6WXAwRG1jRXJ0Q2kwMGpzbHdjV09kYVlJT0xtNHAwb0stT2c5Smw5MENNT3RJZk11SXhOU2FyOGplSWdHTHpHZFh3?oc=5"
+  },
+  {
+   "text": "Kulturní výměnná akce „Ozvěny hranice – prohlubování přátelství“ - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiiAFBVV95cUxPN3N4Uk0wM3JTYTRhWlNFVmcwTGpEZlh6RnZ6a2VRTGpnNDZ2RTE5ZFdnV0VOanNDTXRQT21wTVNfTmk2dmNnc3pZd2FWU05hMElhNXVldUpLcXRGcUUyR2ZNT0RYTW85eFN3R0xITlh2eTlla2hPNnNLY1JJMXVXb19XQnBwRGt5?oc=5"
+  },
+  {
+   "text": "Mistrovství republiky v gymnastice klubů a rozšířeného národního festivalu 2026 se zúčastní 300 sportovců. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3wFBVV95cUxQMDZhR1psTmJrYVhfRnlfODJBRkdvQmdmaFIyWkxyRjkyTkpEZ1hxQmdreXNYUjcta2ZVUExLekhhUWxydm1YQWhvSGJXaHJULXMxeFBlaEM1bDctUjlmdmZhamotZGhvS1M2T09RbnB6ZktCbEhNMjYwNE9uYm5FaTdSVS0wMlpWM1oxdDMzUDNINWZiWm5CZWZXTTI2bExrVjFObjJONkNBWWxWNFIzQklvRktNcTl0TkQ5eTZvMEdpaGR4ZlN6ay12MDYzeGUzTnhqSC1KRzZMeHBIZ05v?oc=5"
+  },
+  {
+   "text": "Umělá inteligence dláždí cestu k průlomovému výzkumu ve zdravotnictví | HTV Midday News, 25. prosince 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi0AFBVV95cUxOSEhZRG5VSzBzWGhNcTB0SUVNODk3OFQ2RTVFWnM0eUdJc2tYcjE4ejhNNHVlcmJOLVVFSWpON3NQQkNVaUprdGh3WU9hMGkwdW81M3dsNmdFZ3hrVFZTaTYwb0FuZGR3NjVWRjdkTXNQNWZwTFgwRzFhYUFOMURQUnZpQkUySDRPOXl2WnZQOTdEZEZOaGdUbHZJN2lEMFV5dmpITUY2dHRCZGhWZjJRa08xaEVjR2ZxQTBmRXRId0xOT21OSEFyTTV1Qm1mYnVm?oc=5"
+  },
+  {
+   "text": "Silvestrovský umělecký program 2027 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMidkFVX3lxTE5keko3YThuT3FoQXk1ejhwUVJqS0VyaXlERlNTZHd3bDZrY29Jd2lyRkZ0OF90dHlWUUJ6dUx5MWJkVTJmX3FvVEEyeTJIX1JxQ0dvUUsydVFnS3E5dTE2YkFXTWFxX3lXV1AzdHlOUUxqTDAwdXc?oc=5"
+  },
+  {
+   "text": "Setkání s turistickými podniky v oblasti Phong Nha-Ke Bang. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilwFBVV95cUxOY2FCUnZ6UHBORmlpTFRsU2RKc2xLeUx5SEg4QzlPbVNxby1faHVZcVdJZ0FFSG5nNUJvclIySTA0QWpvY3hwZExNdXgzc0pTdm9MRHFrVGRTWVNqbjRHcGNRSnpHOGVkUll0WE1VVkVXZDdlemkyTGF0cXhJZ1dPZkJTQl9NY1VqUTZ5QzgxYk9BOVY3YTVV?oc=5"
+  },
+  {
+   "text": "Posouzení proveditelnosti a rozvoje turistického produktu „Cesta kulturního dědictví a náboženské kultury“ - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuAFBVV95cUxOVU5LOWE0NjVzWXlUMVhHeW1pSEY3elpZWVdqdGdtbG12bDcydDBURFN1dG5wdi1ZNEF5X3liY2lfbFFQUGN3UjRWZVVGb0xxaHBrbjVTXzl5LVRBUlV6NDRGSHVrRjFlay1lbGg4LW5iOGM5ZnQ3WENKd3ZxQ25vcTk0RFg4V1FUV0dfYVpNVF9tRk9MdmFQZ3Fuc0d5VS1HN29VZnAwVl9WcW9EYTNqU29KRGpUR3ps?oc=5"
+  },
+  {
+   "text": "Představujeme tradiční khmerskou kulturu a propagujeme a propojujeme cestovní ruch Vinh Long v Ho Či Minově Městě. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMivAFBVV95cUxPd3NVbmlWZDNVWnZBOVhoeTlkWEs2RW1Ec3BXUS0tQm9pRU1QZEJpOUQzQVRob0xDTDlPSnNXc2ZfYUtwNGJJRDdhLTRIQWdqYmI1ZFRHdU1rN0x4TXpyd2pzVXpqQTAzSzhzYzV1QWFqNTlENU5rSUZfb2ZDWGRaaDk2M296Mzd3Qmxta2w5YldUYkVTZDQxemNuZ0JncXQxWnA4TEpuTjJiN2RTNlVJczk0Tng4TTAwNEVvYg?oc=5"
+  },
+  {
+   "text": "Can Tho: Slavnostní zahájení Mistrovství republiky v gymnastice a taiči klubů 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqwFBVV95cUxPS2xnaHUtcEVuV0k2TC0tNEY2T3IweU1hcVA4MU1OT09iYVdoejctSTBDUzVJRmJpM3RrU3kwX3FhejhiUHZyVldYYW11alI4NEZjdk1Wdml6ZTY2bmpxbHctYUowLWJnUDVIYlBMV1lwTk43d1o5NExDMnhtM25vbWpHckZhWm9kUVgxQUJmbV9zaXhMenFlZG5yMkh0UUEteTA0OXVkN19meEE?oc=5"
+  },
+  {
+   "text": "Formování turistických produktů v uhelných dolech - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMibEFVX3lxTE9NSFc4UHozdEZYeWh2M1R2YnZ5YXZuTTVHNFdpclhVZUYtU1drV1F5YUlLLTB0Q0tGblM1OG5OQ0FlVTNSWGFHVGZLNE1pcFNoWGdxcDV6d3QwTlg1LWUweVVzS0EwbWdTTVlMNQ?oc=5"
+  },
+  {
+   "text": "Hue zahajuje Festival 2027 řadou unikátních kulturních a uměleckých aktivit. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiowFBVV95cUxNUG81d2d1aE1CUUFvblJ5b0JVbTVxaDFhUG55cUhPSHRJQzZqdVE4RGtGMGNhMTNOb0NnbTNIc1pmSjRrR1VHT21QMlY3WUFyWFVtWnl5TXhBMWRfNmhrTXU1NU0yU1lkb1Vic1RSMkZHa0lMSkFyTXRpRmxJZUt2ZlFKd3ZiMlcwVjFJTFh5TGhqUThiUnRSVlR1U2p1SjR0YmVr?oc=5"
+  },
+  {
+   "text": "V závěrečném kole festivalu sportu a zábavy v Da Nangu soutěžilo přes 500 sportovců. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwgFBVV95cUxNOVdqTGVidVNkS0JfVmdGQl9OQ2lKWEJubEhSU2JxbUtnQzBpR2NJVWRTZlVkMGVnM0lsSi1PVWxnX0plQXVGQi1mOS1lVTlkZWdnd2YyQ2VmSWxLNEhmbmVHMXdhOXJHTlhJTWdUX2FGaXRhWDhRWEU5bElVUzc2RWhBOTBhTzRXZVA0eXR0RkZ1U1NKNWpYZWNtQWFral8wbzU3bGZRa0p5OHB3UEV2WFE5Vzh3U2w0WUZkeWlza2Y0dw?oc=5"
+  },
+  {
+   "text": "Harmonogram ohňostrojů na 5 místech v Hanoji na přivítání Nového roku 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMigwFBVV95cUxNX1ZmbG45ekZyRHBORnpXcTZLUFlzZkUwbjRuRWpIU2p4dXkwbEVCVFVlUkt4Nldac0RrMWViWUNHZG5YNl95aHhNazZTNkthbThDaFV2RHdQbXBYQnhONi1LVW1IczJPblBIS1JVX0tWOWtaczB4ODQzTk1vNzFfRHlrSQ?oc=5"
+  },
+  {
+   "text": "Na turnaji Thai Nguyen Open v pickleballu v roce 2026 soutěžilo 600 sportovců. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMinwFBVV95cUxPSVByZWt5Ymd3a2JVQl82NlhLVDVBSWtLMU1veWJoZzVuak9SNFoxajQ2YVZNZ2w0a3BXeWU3MVJEVkFZTW1ocFNUTnpWeFZnblQxUjRKNE9FbFBZUThPMkNueEdTWDdjWEFsRFAxbVo2M21VRDRQWXd2SmcwZXNDZUVDbFc2TWEyZE5SV2ZmaWY2RTYtSHJpLUQxMm9jUjQ?oc=5"
+  },
+  {
+   "text": "Da Nang: Na festivalu komunitního sportu a zábavního tance soutěží 27 ​​týmů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiowFBVV95cUxNbWpKT19RZE5CcVU2OVhxNTh6REx4N1l6dWpSTnpEb0ZSNXBNUWYwVk54b0VQSFNnTkZVbk1LaktENU42OG1vSHNsV0dFdEJMUkJtM1ZYTzFremJqV0VCenU5Wm9zVEtoMTBZcGJrQnpNXzZ5VFJBTG1oNllfS21YWWtlc21meDZoUEhXVU04UWdIM0hreGZXa1luZ3ZyYVRtTGdJ?oc=5"
+  },
+  {
+   "text": "Desítky tisíc diváků se ponořily do velkolepého hudebního festivalu na stadionu Lach Tray. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikAFBVV95cUxPMzV1bnI1SF9XcFlfN0hrMzdNQzR3Zkp6OTdVdTlGNE9hd1J5VGtrcmgzREJqWnQ5X2daWHAtdjBKWVRwUDdycnFoVUlYVG45WEo0ZnJGRW5ia2JrS1N0cDFfYVhMazBIQ3VKUmxmVFVNM1pPZ1VpTlFENVpfUjBXaTJIWm1Cc0RBVmdpQ0I5RjM?oc=5"
+  },
+  {
+   "text": "Vinh Long: Podpora khmerských kulturních hodnot ve spojení s rozvojem cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimAFBVV95cUxNUDllSEZXOFJrelZ1SUV2NDhhUTZTQXpMWUpZM0ZhTlJkNkdmQm5pdkpRc3RWV0hZc2FvR3BYTjQ5R1FaaTdfaWVSMDNBSDdVa2lGVWlwVVE1ZHlpZGd3bnp3NHVteWhnVklCQnoyRWwxT05XX25nRDdISjhzM0FqdXhWSkFRQkhqalpTY21rNURTVElaOWR4Vg?oc=5"
+  },
+  {
+   "text": "Quang Tri musí překonat sezónnost před začátkem turistického roku 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijgFBVV95cUxQWnUtNEdBekg2QWhUMVhEMDNkU3NuVWVmMHN0QjhBSzZvMS1OcDdmZWZFckd3NEpxLXRHSEhzQVVEekZQQWoxdDNic2pTbDV2VEMybF80TkZnVTU2MjJfNWVlSWF3X0g2YU1CQXZ5YTFoTHZzcTFCVllncHJfWXc3OFV2WVRDU0ZZbURqNWdB?oc=5"
   }
  ],
  "last_digest_date": "2026-12-26"
