@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-27T01:33:11+00:00",
+   "last_success_at": "2026-12-27T07:46:42+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -160,7 +160,7 @@
     "instagram:dd974dc4223323a6",
     "instagram:a4901e59e6399ce2"
    ],
-   "last_success_at": "2026-12-27T01:33:11+00:00",
+   "last_success_at": "2026-12-27T07:46:42+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-23T15:55:14+00:00"
   },
@@ -168,32 +168,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-27T01:33:11+00:00",
+   "last_success_at": "2026-12-27T07:46:42+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:58bbf8ba3969fa0d",
-    "news:043df0611e57dd22",
-    "news:b82b459a7600b34f",
-    "news:40a20c93d2f9898a",
-    "news:6f058e912580ce3b",
-    "news:7faeb64b05eb61c0",
-    "news:d08057b9f3f1c2b1",
-    "news:7825b9910a048cb9",
-    "news:7b6ad8638b756390",
-    "news:19b0a32ab4bf6bce",
-    "news:49f1d40a63544e44",
-    "news:6ad60f9aa729f605",
-    "news:9610aaacf441c06f",
-    "news:fa247e53a6e2dee7",
-    "news:fe71e8b88debad52",
-    "news:69837211bde3738a",
-    "news:752c3682b996d4de",
-    "news:0bf3576dd9382e6c",
-    "news:a09764bac49f69ab",
     "news:12e77db4598e24df",
     "news:8c64ff6de9fcc193",
     "news:570b83912d8d87eb",
@@ -674,11 +655,30 @@
     "news:fa698965345020fd",
     "news:8ed3417f3bb673c2",
     "news:2c9f05d3c5a6db34",
-    "news:158828677e54edf1"
+    "news:158828677e54edf1",
+    "news:4765265700ac2902",
+    "news:12262ee06524abb1",
+    "news:f0de934ef21b80b2",
+    "news:2eb73df4d21d2c02",
+    "news:092d37d2a6f3ef9d",
+    "news:02401f5b57b7e1a9",
+    "news:a97fc1591380014b",
+    "news:f76b4b3d75bb5e53",
+    "news:3fa39e859060d727",
+    "news:857608e7932330d9",
+    "news:73f96cb50b907cef",
+    "news:1f1974e2063a67b5",
+    "news:05069cea2f017aa4",
+    "news:21c448b8b8d70ef7",
+    "news:39d1a64095422b4a",
+    "news:269d1c64d3a3c38c",
+    "news:8e5c1cf9f7d4734c",
+    "news:ef9f06ef6aeef40b",
+    "news:b14f8d0a2117eada"
    ],
-   "last_success_at": "2026-12-27T01:33:11+00:00",
+   "last_success_at": "2026-12-27T07:46:42+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-27T01:33:11+00:00"
+   "last_new_item_at": "2026-12-27T07:46:42+00:00"
   }
  },
  "digest_queue": [
@@ -702,6 +702,57 @@
   },
   {
    "text": "Policie v Da Nangu získala první cenu na Festivalu komunitního sportu a zábavy v roce 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirwFBVV95cUxPNWI0Rm44T0ZRZ2cxMHJWNW9sUlRrbUd1bW10WGNqdUxoNWZTdDNvOUhWZWdqLXhHblZmckRyRzQtdE1NVnY0VERQNmFQWGlfQ0tXQUZPMVB6VXRCaklxSHpzVlZINnl5VW56cURlT2o2WVZjbkc5YlE4bkFDSnZvV2QwUUZXS21yR0p1UHlKMjhiczhla2kzQUhTOGJ5YnBjVUlMM3RKR0pRZ2VKa2ZR?oc=5"
+  },
+  {
+   "text": "Státní muzea a galerie budou i v roce 2027 první neděli v měsíci zdarma, poprvé 3. ledna - Centrum.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwAFBVV95cUxNcjhxeVh0bEJRTXU2N0pOVUpGZjQ2RWZxaGRxVDVmNXdxdmYyaVZURGg2RXJRalAxYkR2Zk9iUGxDc2Y0dE15SmtycURCa0MxdlhPQzNsRUJ1Z1lYYVNjUTFLYUhRdVFhX1VTcXhDTTV5ZTNSNS0tLWtzdjRsTlZzVU92ZVdDSm16UWx3alZvQkpidHlfOFFmNkw0VVgwZWdtZ3QzSGpnZmo1UTByUmdkcFJaREs1S3lGUnR3Q2k1M3Q?oc=5"
+  },
+  {
+   "text": "GALERIE: Vary se přesouvají do Prahy. Kina Aero a Světozor promítají festivalové filmy | FOTO 22 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizwFBVV95cUxNMjRETEVpNDV6bVVzcGI2dGNiX3BzZENkZkd0R3owOUdJRDFNNjVOX0pEN2Y2UkNEREprcllhWXFha05IVG5abk5nVUpZMThRVDRTc3JPWTM0cGRUc2F2RmZyZDV1NS0tUG43aVdpdE9JaGVoWHBRa2xvOE1LUEF6QU5DVXR0SXFqeDhXeGo2anJrd3ZzSmFVSTRUeG5UZXN5SnRLSm11cmx0VXF6clp2amdxTGROaEVwcnkxaVA4ZHBneVhFLWoxbjVMV2hVMXc?oc=5"
+  },
+  {
+   "text": "Duch nesmrtelnosti v „Posvátném znamení Hanoje“ - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMidEFVX3lxTE1mcFRZZk9sUnZBRlZDSURnRHNXQktKbnBTYnF4TTZTeXBhdnRpZDAwTUs2aHpGMG5XcVphLU9VbGJOdzVvOEVzVFJORVNocFVaYlBieWpVSFJQbVRDVW5Ib19iU2RyMC12cXR1TnMwdzJTYXJf?oc=5"
+  },
+  {
+   "text": "Konvice Tbrơt byla navržena k uznání za národní poklad. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMigAFBVV95cUxNYjU1TGdJTzc4ZjVOMDRxQmNtU0JoX2JkMnVvQ2o3X2Z2U0d0VjY1TUVnZXJfV21GTlBqUG1lNWhtdzZsZWpmSk9tc1R1c3VveXg5a29HNkJWN0E5V3RhVVBOZkxoOGNaMjBpRnkyVWFjZk9PY3I1WS1fMl9TcjBIZg?oc=5"
+  },
+  {
+   "text": "Předpokládá se, že stavebnictví v roce 2026 poroste o více než 11,8 %. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiiAFBVV95cUxNazRNRjc5T0hid1Z2c0NWbEpreVkwRm9OSDVRMllDMm5yS0txM19aV0RsR3BoY0VhYndBaDFXWXlWQUZ4SGFpMk5DcUUyR1VfRFNxelB0QUtGN0d1Z2UycTZwRkRSdmlzRm9RbVNubUt2VGFxSzFpQXI2SkJfdWhYek9zV1RRV1Zp?oc=5"
+  },
+  {
+   "text": "Více než 200 účastníků školení se zúčastnilo vzdělávacího programu zaměřeného na rozvoj agroturistiky. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiogFBVV95cUxObm90YW43aHBGT3pza0VlVWdFM3pZRnBMWG84LWdZR2VadC1aNjdXSkM4cWlVZEh2dFNyZDR1VWVHWlljX3ppMFhnUEJrN1ZYUElkZHBLSk53Mm9URVE5UVY0OU1wc1RDeXh0OTRfMnQtR0FkSzQ5amk4aWUtcm1qSnlSRE9ZaUhnQlN3dFBsdlFQbVJhaENMYkpoWFo2VFRKUUE?oc=5"
+  },
+  {
+   "text": "Coolmate spolupracuje s hnutím fitness a sportu v Hue a šíří ho. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikgFBVV95cUxOWEtXRGJLa1dQMkIxeXV3U3lyZE5EOTc3NnpoTWNtSmNHRVNyeEdIZzhaaXgxZjlyWEJLdGhYN0dPbENEOE55TDN1UDZhOG4yem54dWhMRXlqdzhqYVh4dmNlZ213UFZlbmdjUzl2T09pLVQ4NDVGaF9OQVFBclV6enJOUlhhanRwZWx3R3JWYm9zQQ?oc=5"
+  },
+  {
+   "text": "V otevřeném turnaji v pickleballu provincie Thai Nguyen soutěžilo 600 sportovců. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMinwFBVV95cUxNaW9GQlVDVUtwY29BUE5zak1kVW9QTzZoSWo5WUdmZktpbkN4d3Noc09saDIybHhDVUw5dkpYZlZ6WkMwb1ZmSTFPSVVHLVNrbVR5NXdEOXJHb0p3aGU4YUJaOWR5anlBUEp1blFoTWNMbndGd1RNeXVuRkQ0MFVSMEVtanRTc2wwa2FaeGZ3RUJuSXNxMWhyUGRrRjZSNzg?oc=5"
+  },
+  {
+   "text": "Na 1. mistrovství klubů města Hue v karate a taekwondu soutěžilo přes 400 praktikantů bojových umění. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixgFBVV95cUxOem9XdVRZTGtvOHI4ODkza1pYakRhc1loUV9UVDRRQVlWTVJIdFA3RHdkb1UtbGVLY1FpdGlFZHJGWHpWM0ZHdVVFOUFFMEJYaWo4WUJqZU1lYTgxdXdnWUdFS2EycWN6b3ctVzRCcWxMMi1tNlhPSGJsdGY2cjJIM0tFNTVVdDFaZlE0M0tqck96b0dpYjdDTmU4S1V3dm1Gb0JOaGhEZ3VhaEdVY28wVDkzU3M2ekNUcU1FZkV4enRLdWN4cUE?oc=5"
+  },
+  {
+   "text": "Sestavte vědecký dokument o renomovaném lékaři Tuệ Tĩnhovi a předložte jej UNESCO. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiiAFBVV95cUxOeDZpYXg0ZHFVbHJoclVTeXg0YTdNYUVvTnpzLTA5cTdHdTlsZmRTd19VS2FEU1VqNVpGbEJ5T2dOb2dPbmcyX3ozMk9YZGphdDNFZUVuQmdNNFpmcDNNUlUwQzdFUWFwcDBFQWg2eVJydFpadVk5NWNSemdtcTdGU2pOOUgyN05u?oc=5"
+  },
+  {
+   "text": "Tuyen Quang hledá příležitosti k propojení zájezdů a tras s cestovními kancelářemi po celé zemi. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiogFBVV95cUxNUWRNNm5COGpjNHRCRTN0U0V4ekp3aGs4cE1YaEI4d2lCWWJyZlM3bGdNMGlXelpCQUZacVpyTWZzSnNoVUJRb3J3enltaURxZnlNNHRKcDFfQWVmT1FndHNQYUJBS281YUllSTB3Y1k5MmRlZmJKcExoZm9vSENoLTdINXF3bDZzcXA3TjR3MWthaTEwWjhZZU0yTkd4Tk55ZEE?oc=5"
+  },
+  {
+   "text": "Kulturní sektor propaguje ducha „proaktivity, kreativity a odhodlání“. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijwFBVV95cUxOQkxrTndvVjJxSEdKMzdDY2JFeWlsU3I2M3J0dzhvMDdwekNpaDQ0S2k0X25FX0lYc3A0TFJBYmpYVW56T1RDbEt5UENwRVYyZnJjYzJ6TC1Sc1ZDck1URkVveVBMbTNwaG0zSE54X0YxclgtN1ZrOUxuTmhMWU0tZE5mWVFGN01NV1g5NHFTUQ?oc=5"
+  },
+  {
+   "text": "Zahájení festivalu Ho Do 2026 elektrizuje pódium v ​​srdci Ho Či Minova Města. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikAFBVV95cUxNU05pcjh2SndDak5kdWJNZ0trVVVuZjhUNFptZG9GYW0xUGR4V1loT2YwWVNRR1B2eWIxYmN6Z3hGX0UwVUlKY3ZXam4xMGRxdmwtS0VuSldOaUhtSDJGSFFNVTJuWHdVSnF3QjdMcW1XT3ItVk5zN05nUG9LMjBpNDFmZVdPY1VwSm52RjhsMGM?oc=5"
+  },
+  {
+   "text": "Klub Uyen Phong Ca Tru získal první cenu na 1. festivalu klubů Ca Tru v provincii Quang Tri. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMisgFBVV95cUxNLXpoQlBkckU1X0xDMlgyWThMNzZCTmhPbkVvZkZPOElyaTVsTHlSTDFSRURHcjhxMkdlRmlKQUYzNzJxT0hOdF93S0ZnaHRURmtTNDA3ZnVxazRxVlBEZVc3Mjd5VTNIeHJ3dExCR2J3dTc0MGxKTDVObTlnZWF1TGg4TUhtNUlYR3RyeU4zeDJaOU1kaC1EMV84OFZkb3FfU19Zc1kxYmMtLXNVQ2lic3ZR?oc=5"
+  },
+  {
+   "text": "[Video] Tuyen Quang propaguje cestovní ruch a navazuje kontakty s cestovními kancelářemi v Hanoji. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiogFBVV95cUxNcy1RNDdvNlRkV1RURUJsZ3Y4aVpKQ2dHbUdOSjdrTnhCTjFETTVESGttdU8tdFUyeG5odWx0TTZXamtzVEdURjFhVUhnQk05czA4LWJYZFp1UEpFdUxDNkdfV3ROY3UyT0V1WmQzTHUyRl9La1VJOUJueE5qZnlJdzJHTFBDZW5jT0hIVTdzMU1Hb2NBbE5oalZjSmhoZW1HWWc?oc=5"
+  },
+  {
+   "text": "Finále soutěže ambasadorů globálního geoparku UNESCO Dak Nong - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimwFBVV95cUxPMWxMVVhiLWoxaUxycXBjdkswMW5ybGJnaTZxczBRSUFCZDNfODVpRnNuR1NJVUI3ZHJQbF9mbXp2eFd3MWRxakYzSGhfNGtXazl6QnNkTE9ieVhET1IxQy1jOENpV2hlRzJfaHF1Z0VXNHRvRDBTcnd3ZVA0MEV6cUtDM3ZmNXN6NVN1ZVc2ZFdrN0tIUWRJZE9obw?oc=5"
+  },
+  {
+   "text": "Slavnostní zahájení 1. mistrovství klubů provincie Quang Tri v pickleballu - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMinwFBVV95cUxPa2pJTEFhc20yT0dsaEg0WUF1eldWeTdBU2xZQ0tQUktMRFQ2VFpqLUhuOVZvRU04VzhmSG5BcnBBQlRzN1VBeVU5SDRKWlgwNFFRVVNlRldlYUY3dkZxV1FtUkRmWjVObzRnVmFpOHgwbEtFT2JzVkJqSUZYQnBqdk5IeHRUSkJlYXNoLXNzUE1va1ZNLUlDRWRqYS1oNTA?oc=5"
   }
  ],
  "last_digest_date": "2026-12-26"
