@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-26T22:14:03+00:00",
+   "last_success_at": "2026-12-27T01:33:11+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -160,7 +160,7 @@
     "instagram:dd974dc4223323a6",
     "instagram:a4901e59e6399ce2"
    ],
-   "last_success_at": "2026-12-26T22:14:03+00:00",
+   "last_success_at": "2026-12-27T01:33:11+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-23T15:55:14+00:00"
   },
@@ -168,18 +168,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-26T22:14:03+00:00",
+   "last_success_at": "2026-12-27T01:33:11+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:35cbf2f80239c8ce",
-    "news:45d81d58c689c950",
-    "news:0aa294c05264f2e5",
-    "news:309f36a25cb31618",
-    "news:84b0ec7bb9865531",
     "news:58bbf8ba3969fa0d",
     "news:043df0611e57dd22",
     "news:b82b459a7600b34f",
@@ -674,11 +669,16 @@
     "news:08fe79ddb77fd699",
     "news:7e27a091bb7abbeb",
     "news:7bb6cd13abb2e298",
-    "news:824821bab5440f4b"
+    "news:824821bab5440f4b",
+    "news:a63a5d37764aa474",
+    "news:fa698965345020fd",
+    "news:8ed3417f3bb673c2",
+    "news:2c9f05d3c5a6db34",
+    "news:158828677e54edf1"
    ],
-   "last_success_at": "2026-12-26T22:14:03+00:00",
+   "last_success_at": "2026-12-27T01:33:11+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-26T22:14:03+00:00"
+   "last_new_item_at": "2026-12-27T01:33:11+00:00"
   }
  },
  "digest_queue": [
@@ -687,6 +687,21 @@
   },
   {
    "text": "Gia Lai hledá řešení, jak zabránit šíření falešných zpráv a škodlivého obsahu o kulturním rozvoji na internetu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxPR0tNLS1fVXphTXJkYnJURTlMOXNQMG96eWlVM2xwQnRLdXo2VThFdTVZVG55UXhfdGZwNVhQY2h3S3JGX21yZXBhYkJwWGVzRmNhdkhzemZ4TFdpWmp1WDkxOVNWeWdacUJ6LTE4YzlQTTd3VjIwTzNZTzhTaGJaRkIwd0dFWEtKbHBFMEdMVUNYMG9hOE5qSXhWV3N4LV9oMXRnR0FXaWROQ3ZUZUYzaTBzWGZkSm8?oc=5"
+  },
+  {
+   "text": "GALERIE: Ložisko koronaviru na Vysočině a Zaorálek v karanténě: Lidé znovu nasadili roušky | FOTO 22 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi1AFBVV95cUxOd00zUzJ3OEhRelR0NWtmdk9vRW1hWXVDWS1kUVQ0WHlRekR0U1BWbVE5aWRFQ2RTdEVqQlA1MlVHUmNORmcwXzRJYzdnYVZxREp2c1cwOEFFNU8yS0E5ZGJ1dDNGcVFYOWxDUmU3bHVZZkxqb29lVzlCTEYwY19aeENTTkpuNTQzSTZNS1hKMXFIdGJSdlhJaTg4MzBZM0NzX1JyeVdLTWpSR2xXcmdBVEwwQlFEdFFJNnJQLWtIeFRXYzJpNHZESjhGcmxaTFNwcXRXeA?oc=5"
+  },
+  {
+   "text": "GALERIE: Znojmo má novou kulturní památku: Weinbergerova vila je výjimečný skvost | FOTO 6 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixgFBVV95cUxOdHllMjBTNnYyQ0Y3UTljTGI0aXIyOTNlQ294RzJkUFJ6T0ZWZ2pyMHFkRG9FenM2eHVNOVlUampBSUR2R1A0V0tnZkJJSnU5eWJyU1ByUGJqbElSRlhzUEYwbTNoTE5LLWFCRUFWcXlKRGNpSG5WVlZNUHZJM0xPYTJFc2FZSzNoblI4RkZYQVRSWkg1eWI5SXUtT0E0SFJYcnhnM09OUy1zNzIzOXhuVDY4SllqdEw1SVJVbEZlTlFuQU1LeFE?oc=5"
+  },
+  {
+   "text": "GALERIE: Hrad Pernštejn: Dostane 120milionovou injekci! Opraví se zahrada a bude jako za Napoleona! | FOTO 14 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3AFBVV95cUxOTzVZdHRLaEptV0RIRGZtQjNZRzVyZzdJT0ZWZ2ZUZ2lMbnNmdzMwb3pvQjhQUzNjOGZfTncxR0E5d2w3blZZRFlSX0tPTHZ1UVNyMU5Kb1o4RTlwcTVweHd1UkdodDlEd2luRzh2blZ3WGRLUWd0eXE2QVpsY21aMkVKVkxlLTZIN0psQmRGbFJncW5tdjh1b3lodmswbXlyQXhpNEVCNzNUVV9fTlcxODM1ckNxYlBFeU9LbE9wZldVZWFtVHlZZXYtTy00YnRiOTMtUWg2X09Ta20y?oc=5"
+  },
+  {
+   "text": "Konec přátelství s Klempířem Dana Bártu stále tíží: v rozhovoru zazněl i pervitin a divná nedorozumění - Tiscali.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2AFBVV95cUxNd1BVa1d3TTZObTdLRmFtWXJqcXpuWXgycGJwdWk2N0RNdTdnbF9wVGlxYVdCQlBHbV95WFJpUlp6Y2p0V2E2MFZvQU53M3BhYjhZb0p0N3Q1ajItMTRjdXNCbElCTUNseHdaZkZQS3RaNUJ0UHl5cHQ5Zk9pUnVsTEhxeEMza1phRE5vMTNlOXVmM0dWdFZYeDJiSV9nT3V2RzFsS1VKVDhHQ0RuVWtzTGJiWUlIbjl2WWM3dTQ2TEYyRUxYYVhfWEJqOVRVWmthckNRbHNIUkY?oc=5"
+  },
+  {
+   "text": "Policie v Da Nangu získala první cenu na Festivalu komunitního sportu a zábavy v roce 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirwFBVV95cUxPNWI0Rm44T0ZRZ2cxMHJWNW9sUlRrbUd1bW10WGNqdUxoNWZTdDNvOUhWZWdqLXhHblZmckRyRzQtdE1NVnY0VERQNmFQWGlfQ0tXQUZPMVB6VXRCaklxSHpzVlZINnl5VW56cURlT2o2WVZjbkc5YlE4bkFDSnZvV2QwUUZXS21yR0p1UHlKMjhiczhla2kzQUhTOGJ5YnBjVUlMM3RKR0pRZ2VKa2ZR?oc=5"
   }
  ],
  "last_digest_date": "2026-12-26"
