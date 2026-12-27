@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-27T19:35:32+00:00",
+   "last_success_at": "2026-12-27T23:16:29+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -160,7 +160,7 @@
     "instagram:dd974dc4223323a6",
     "instagram:a4901e59e6399ce2"
    ],
-   "last_success_at": "2026-12-27T19:35:32+00:00",
+   "last_success_at": "2026-12-27T23:16:29+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-23T15:55:14+00:00"
   },
@@ -168,16 +168,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-27T19:35:32+00:00",
+   "last_success_at": "2026-12-27T23:16:29+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:efeefbeb3a774bbf",
-    "news:ddc3bbc5c5c40f6b",
-    "news:3346199ed0cc3718",
     "news:78600f62c81510e6",
     "news:e4e1766fd4bbee4c",
     "news:ec0627c8fd5a9f2c",
@@ -674,13 +671,26 @@
     "news:fcc88fe4565908aa",
     "news:1f51640f454cfbe0",
     "news:d911737920bb1b3f",
-    "news:f0451083f38c113a"
+    "news:f0451083f38c113a",
+    "news:246688e9743ea0eb",
+    "news:3579f59753dc7972",
+    "news:804762dbbbfc2e9e"
    ],
-   "last_success_at": "2026-12-27T19:35:32+00:00",
+   "last_success_at": "2026-12-27T23:16:29+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-27T19:35:32+00:00"
+   "last_new_item_at": "2026-12-27T23:16:29+00:00"
   }
  },
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "text": "Muzeum Hung Vuong přibližuje dědictví studentům. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ1I4OTRfYWttdFU1eDd1bmZNUlJNWjVIb1AyU2NFMTJrMkZkbWJnSUxFVkxPR3B4MjdhNWh2LTBjQnhFM2syeHNwSjc2UGh0SXJzdG53eFpTd3NEX2R0SmR6WTR6NHJrNTNYZ2tnc1hZRlZhMURJeFJxNGFWRXZSRjQ3Z1hrYjJf?oc=5"
+  },
+  {
+   "text": "GALERIE: Hrad Pernštejn: Dostane 120milionovou injekci! Opraví se zahrada a bude jako za Napoleona! | FOTO 15 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3AFBVV95cUxPRVZ4SE9pTzNnMlJ5dDhXNjYwaDNCcmM2UzhkTGNPZUVWdElGZ2xucDRudXZPRVlIZF95YXFZazVWMVR1WVo3MVhJSFZWZ1ZzWlNSd1FFcGhXOG10UGprb0diNVdPQUlPRS0zQ2JkckRWLW54elBSX0VjN0pUTEM1T2Iybl9CNnVJMFhKZXh4NEV2Y3BJRWVnVUFIVFJIQjI2OWdCZXkyS0JwbGczOGpBbWtCd3V4ZmhxcmZoYkw0SmdqY0g1TVY3NWdCYWQzMFl6WjZtMXlZcEIyQ0FJ?oc=5"
+  },
+  {
+   "text": "Faltýnkovy vášnivé polibky a roztančená primátorka: Praha má za sebou první velkou společenskou událost sezony - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi-gFBVV95cUxPTjdwSFhzNDFwaEFvSHJkVzJVTHc5ckJtV01mcG1JVkN2a2MzS2VmWWlqbS1OZUFzcEgyQTRRa2VLdkc0UEkzWmZfamN3LXBTcXlvNGVFV1RRWjdSUjVpWmZmY3FNNFE1RmgtTWloUVpJNGhVU1NTMURXSWxVblZ2ZHJXcmRfWnVxX0RUcjBHQXNkZEo4VXhjWkR4VEpQV2hyLUdRNHQtMjJSNzRtSy0tNXJzN1o5ZXhmSENxdFVsQWVhX0pvNjRlV3RibzljTHdtcGNxQmd1M2E2UnRmS1NBX0hiNGlhekMxZHozcGdweEROTXpvRHpFTHFn?oc=5"
+  }
+ ],
  "last_digest_date": "2026-12-27"
 }
