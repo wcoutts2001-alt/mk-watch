@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-27T23:16:29+00:00",
+   "last_success_at": "2026-12-28T03:03:13+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -160,7 +160,7 @@
     "instagram:dd974dc4223323a6",
     "instagram:a4901e59e6399ce2"
    ],
-   "last_success_at": "2026-12-27T23:16:29+00:00",
+   "last_success_at": "2026-12-28T03:03:13+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-23T15:55:14+00:00"
   },
@@ -168,17 +168,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-27T23:16:29+00:00",
+   "last_success_at": "2026-12-28T03:03:13+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:78600f62c81510e6",
-    "news:e4e1766fd4bbee4c",
-    "news:ec0627c8fd5a9f2c",
-    "news:bd1ff53dc06844e2",
     "news:f678744a787c202f",
     "news:35f9f57e4df4c4da",
     "news:e960e68491bffecd",
@@ -674,11 +670,15 @@
     "news:f0451083f38c113a",
     "news:246688e9743ea0eb",
     "news:3579f59753dc7972",
-    "news:804762dbbbfc2e9e"
+    "news:804762dbbbfc2e9e",
+    "news:4a8fd9552c883869",
+    "news:9e9daf53dc0f277f",
+    "news:353b485053a91621",
+    "news:8dcdbad9510ea9bb"
    ],
-   "last_success_at": "2026-12-27T23:16:29+00:00",
+   "last_success_at": "2026-12-28T03:03:13+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-27T23:16:29+00:00"
+   "last_new_item_at": "2026-12-28T03:03:13+00:00"
   }
  },
  "digest_queue": [
@@ -690,6 +690,18 @@
   },
   {
    "text": "Faltýnkovy vášnivé polibky a roztančená primátorka: Praha má za sebou první velkou společenskou událost sezony - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi-gFBVV95cUxPTjdwSFhzNDFwaEFvSHJkVzJVTHc5ckJtV01mcG1JVkN2a2MzS2VmWWlqbS1OZUFzcEgyQTRRa2VLdkc0UEkzWmZfamN3LXBTcXlvNGVFV1RRWjdSUjVpWmZmY3FNNFE1RmgtTWloUVpJNGhVU1NTMURXSWxVblZ2ZHJXcmRfWnVxX0RUcjBHQXNkZEo4VXhjWkR4VEpQV2hyLUdRNHQtMjJSNzRtSy0tNXJzN1o5ZXhmSENxdFVsQWVhX0pvNjRlV3RibzljTHdtcGNxQmd1M2E2UnRmS1NBX0hiNGlhekMxZHozcGdweEROTXpvRHpFTHFn?oc=5"
+  },
+  {
+   "text": "Znamení institucionální dokonalosti - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiYEFVX3lxTE1zQmFKTU9lRU5CLTRTalNMZ19VbXoyNDgyN0VNbm9vSC0wV0xyU0dfSzZjVXN5VV9xVWkweHhSd0xQWWVRM2dXaWR6dnVnUmZpMk9iUXd5SlFBa1F5bW1XVQ?oc=5"
+  },
+  {
+   "text": "GALERIE: Hrad Pernštejn: Dostane 120milionovou injekci! Opraví se zahrada a bude jako za Napoleona! | FOTO 12 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3AFBVV95cUxOTU5BbWJrSTFWZ2xpT3RKanpHbmdRTDQtRGVMbHVtX1RmUlE2Rk9qMklRaFZjdkxNc2prT3N0X09nbmhjQTlmRjBUSm42ZlVCWklrQ1RqT2t6bDAzeGd6UTBhLXJBTjBiazJpWkw2aGhFOE1RZEJEN1huSE9kTjgyU0JEUTUtU1dWVWtBMXNQbGVJOURjLTlGY0lfSTY1MlhUZXktNVFEWDNWYzNyMi1lcGJBZlhFQ2lpYWNhVWh5elZZUkFWWFRhNkFmTXlNZ0xkNXdpSlJESmJGdnVu?oc=5"
+  },
+  {
+   "text": "GALERIE: Zahraniční filmaři se vrací do Česka. Zaorálek láká i Američany, kteří sem jinak nesmí | FOTO 16 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2gFBVV95cUxQSnhJeXJvNDFRdVpTV3o3VGlqVVVySEVkaktjQ2hMYklKbjl4czZrVEZjYml0RnN3Q3IyT1JpMlZ6ZTNxRXF0bC1TT3FyNjJoNnp3ZDJIQ0xRMVFlbUlmeXlwNmI4ZURWUXBaWTRXRUhlVkRyUDZFNzVTMjBUTHJya3pPM2N0ejRkS1JnQnV5Y3dsRUZpUTQ5STF5TjFqblhlellIUWxCeTItS0VxZ2xpRDRGVXBVNEpmWEtEMEhGOVc2VUtlTlhPNmVhemdWLWhCZGFrcnVuRzYwUQ?oc=5"
+  },
+  {
+   "text": "Lao Cai začne přijímat žádosti o tituly Lidový umělec a Zasloužilý umělec od 4. ledna 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiugFBVV95cUxQaVU4SG0yaU9jVWhING45dy13QURiSEhGdDVmX04wYXA2b0RIVUZfeE1Td3RSMVVFcnRMeTk0NXBoazRNZFI2N19WRHlmX0tQYXg0czZoSE5jbnAwcTJsYjNOZzJNRUlyTU4zUHhGa2wxM0RQOWE3eENTczZsRzFXSGtqbklOTGRzd2R0OUtNUk9Oa1Q5Mm1HWU80SW1YbFZEbUdETkNJMXZ1M2lNRFUxQVlhT0xwdTdMYkE?oc=5"
   }
  ],
  "last_digest_date": "2026-12-27"
