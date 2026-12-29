@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-29T12:16:22+00:00",
+   "last_success_at": "2026-12-29T20:16:25+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -161,7 +161,7 @@
     "instagram:a4901e59e6399ce2",
     "instagram:50ab41586010054c"
    ],
-   "last_success_at": "2026-12-29T12:16:22+00:00",
+   "last_success_at": "2026-12-29T20:16:25+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-29T12:16:22+00:00"
   },
@@ -169,33 +169,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-29T12:16:22+00:00",
+   "last_success_at": "2026-12-29T20:16:25+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:97457ed2222fc750",
-    "news:0c3913bb701c1593",
-    "news:79501b66867d030e",
-    "news:48deca92de41ef19",
-    "news:ca0ee2b6237d55d6",
-    "news:ce7ff53e6a592035",
-    "news:e25e3dcb1e3c425e",
-    "news:0b2ba6663beb68e8",
-    "news:a2285b87d02bdd9d",
-    "news:2ff04a0a011d8b40",
-    "news:48d8e2e80b11fdd2",
-    "news:1f458160eb7e683e",
-    "news:e5dfc780516413a6",
-    "news:fc10b6bf8b1659f9",
-    "news:9b490ec9cd57ffca",
-    "news:092953f1c7ba44fc",
-    "news:9e8e8c9a3ce4a7b4",
-    "news:532f558360f004ff",
-    "news:369e2f2bf5f0040b",
-    "news:8d52c5bd37ecaa4c",
     "news:e0df646d1c5a0490",
     "news:661d36e45f2177e6",
     "news:e9c44ea83ce0974c",
@@ -675,137 +655,33 @@
     "news:5586e09e84c60cf8",
     "news:ce89f55ba9c43bbb",
     "news:ce59fcc647a8d292",
-    "news:427ed5fd28b208d3"
+    "news:427ed5fd28b208d3",
+    "news:58f02eded3a1a68d",
+    "news:8f12653c09e5116b",
+    "news:35bc3d0678f3b231",
+    "news:464ade5175d9d354",
+    "news:f36754cd97084db6",
+    "news:1299737c2024a33b",
+    "news:970ac716c6579bc5",
+    "news:54509369ef44caed",
+    "news:ebea8cdd399d88f7",
+    "news:60bafb90ee881ab1",
+    "news:28774158f4d85381",
+    "news:65350b759c9e8c64",
+    "news:0921cc3bf3657fe2",
+    "news:5efde6a1033295ac",
+    "news:9c2c5a21dabea895",
+    "news:bd00cdf25836abb2",
+    "news:f633493721338a98",
+    "news:8d96315a628d8901",
+    "news:a4a1b054ae7cbebb",
+    "news:ccc0cd39e70cd739"
    ],
-   "last_success_at": "2026-12-29T12:16:22+00:00",
+   "last_success_at": "2026-12-29T20:16:25+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-29T12:16:22+00:00"
+   "last_new_item_at": "2026-12-29T20:16:25+00:00"
   }
  },
- "digest_queue": [
-  {
-   "text": "GALERIE: Ministerstvo kultury zamítlo přestavbu paláce Savarin! Měla v něm být Muchova Epopej | FOTO 6 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2AFBVV95cUxPYUhoQm1SUFVHbjhyeHc0ckxxYmJFanZPdFNXLWpORVlQQTAxTklmaGNDV0t1ajZvWG42Zk91WlVFVE5rYW54aF85Q0hrLW9iNkJnbHlvdS1heVpLNjRjbVN4TDY2UDhtb0szd1pCLWZjaXNWOFZsNjZOUkJwcU9pU0Y0UHh2SkxpbHBBTmdDSzZyWUdfek82cHdsSlRvOEJtOEFqcXlQU2ZfR1lSMTBZZGxRRnpSMUFCQ0ZsQ2l5OU9leXhnTW5hV29DRjNTUnR6WDlfdGE5c2U?oc=5"
-  },
-  {
-   "text": "GALERIE: Zemana naštvala „snobská sebranka“ ve Varech. Přistižený epidemiolog Smejkal připustil chybu | FOTO 35 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4gFBVV95cUxQNEFUM2RQNVB1elNKVWtCejFMMGJ5NDU3WjdMYzlvVTFKS1dva2YtVlJrVXZNYXp2dFNaaEJEUGtSUUdsaVJpdGZGY01NdUc2bks3NWdTT3RDaFNBdmNCY0hhbnVfOFEzaDhtdDE4T20yTzJBSUZpeGxzY1pVNUFlR1VqQkVZYklpUVdhTUpQeWlqM0J5Z0xwaGd1eXdCSnJGQTNqZ1VncUVOTVI0OFBNSl9RQWZzTlYwU211dG9GYlRXQU15U1ZTb2JLaXpwMS0xUXNYYkdPaVhVckZ6SllRQktR?oc=5"
-  },
-  {
-   "text": "GALERIE: Po vraždě novináře skončil na Slovensku ministr, Ficova kráska i tajemník | FOTO 4 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiyAFBVV95cUxOTWlPS0hTTWd6b0tvT1JSMnpXdXdTQUJZalF4YWRnUGdTVTFSY2UwYTVoeW1tTnhRWHIxODV2OGRlTUtZQTBrcGptNjExWUI0eE5kdnFrOFdxV202VWQzSENBU1BROFhTTTlFYTNqTU1jZjBPNTN1SmZfeFRCcVFVVnA4STBrMDU4S0Y4ZGJDUTZ6bkw2V2ZLbjRtaGdWNVk0Wmlrem1IZ3ZRVkY3cVRSalJ2dTNDZy1vNjFKbkZUM00wSHpBcDZKZw?oc=5"
-  },
-  {
-   "text": "GALERIE: Forman, Zaoralová i Ajvaz: Zaorálek udělil ceny osobnostem české kultury | FOTO 11 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixwFBVV95cUxOWFk0a2h3aGpPWXhhM0tsdzJ2dmpGMWZxZzBnM2YyaXBCVGdob0oxSVpNVHVhdWZZTHFLdURQeEtfWWIwNWxQT1FKc2ZMYjdFQTYxNTItZXN0QWtlT3BaR3NlakpuOTgwTTJjN3kzTTRyMFEtb3ZxYVdEa0xULWpfR2dHNXgyQ2NaZ0d0dzdMR0JpMVNNeTFWRFhldmJBNURKTTNmcTVEZHQ2cW9XOU5MMnNvU0xEQjVaeTVSOHhKUHBHWHUwcXZz?oc=5"
-  },
-  {
-   "text": "GALERIE: Národní muzeum v zoufalém stavu: Stavaři převzali klíč a začnou s miliardovou opravou | FOTO 9 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2AFBVV95cUxQbjF1bVMtQ0hwdEpna0ZudEZsbXNacmYwVktBU2hQM2xwZzd1VlVXcjQxMHBKY1hscllKNTEyVGtaSHpYV2diNlNYcm9NQUNOeGNxbVBjTTBzVDF6NXpWTzZ0dTJFd29ja2NhLWlNMzNQdUYwMGFfX2lZem9NRmVaUF8yRU1YdVNBdHJWY014VEcySmdTa0hyWEdUdWpQUm5pZl9pWThQUmRkeUxGbU5ZS2hLWkhSYjc4a01LZ3RTSHRGSWV4Um1sX0NZNjZ0eGlFa1RKLUc0TVI?oc=5"
-  },
-  {
-   "text": "GALERIE: Zahraniční filmaři se vrací do Česka. Zaorálek láká i Američany, kteří sem jinak nesmí | FOTO 10 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2AFBVV95cUxNVU1DY1RrR0YtRU9PdEZkd3JMWUZMZDR1YUF3eXlKRVdMaHhKdDUyOHpzRHo1al9lNnluamZOUkUyZ3phQmZ2bTFzOV9UVzdQOHBGVzJMZkM3RFdWWjRrX195OERTTTZyeUtsQ0lmT2RmckpEVU1CeXp6dEZpYW5oSlpseVFrV3dZR2JYTkRkajFsbmh2NjZvNXdqVlAxWmlaVm9Ia081dXlTZTBqOFpIa05nTnRwVmdUUWM0Y1l6WlI0ZGhTOGZ5aTZNbjhMMWFhLXBEbndXRHU?oc=5"
-  },
-  {
-   "text": "Inovace v muzejním vzdělávání: Od galerií k živým prostorům kulturního dědictví - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMingFBVV95cUxNTmw3UkFtTFZFRTJZT1FNQnpEZXluR2hXODRXNkR5aWxQalpiTkhUZFRldEllTmU1c1A4NlRZZVNfWkR3UFRCUnF0ZFhtR3Bhc2drLXNJQlJhREh0cnRuTTZ4dm1aZzBmV2NObDRhZUx0TjY4ZnhvLS02SUZJVEp5VE9UT2pYV3UxeXFGNGpPRFBKemlkUDU0QU8xYXpjUQ?oc=5"
-  },
-  {
-   "text": "Ministerstvo kultury, sportu a cestovního ruchu provincie Dong Nai se zaměřuje na efektivní implementaci šesti skupin úkolů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirAFBVV95cUxOMW1xdWRyT0JObVJmM0tmbDYzVGxpNXYxNmx3MlJJVklrSVhtM19KUnV3NTJYU2NIWGozYkNwQ1R3WHU2UUxwTjQ5VXUyVDZqeDFNbXpCOTkyQV82ZnUwSkJ0MDFub29yT3ZRS2ZBbEd4bENNdFBvMGhlckxGamxCU0w4MlVCWk9Qc3c2b3pnZ0FCWUcySHNyekI2N1JfSS1fanY5ekw2NzNhaF9V?oc=5"
-  },
-  {
-   "text": "Včasné zavedení nových předpisů na ochranu životního prostředí do každodenního života. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMingFBVV95cUxNN2pzU2xNSk5YRVVYNkM5bGd3dEJEeS1uc2JLYkp5ekUxaVBBaDJDOGpUeUswOWh2WUVyeXg3WEYteGdaMmN6S1VyS0FJeURDbE5SMjd2OWFxMzBfdUszY25tNDE4S3hXQzZ6dXJIN2p4ZVN4WTg5MkhlTU56WV9GbDZzSWN6NVZ5Q3ZLYzN6UGRveURIMV8tZ0FKZ01rdw?oc=5"
-  },
-  {
-   "text": "Šíření kulturní vitality z místních klubů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiggFBVV95cUxNaUhVeGlCT01la3YybkxCZE50bHFfM3kzVnA0MGszdjVSSVp4dnYzWVRJa24ycjd5SmhqemRSWWd1bEVnQ3RHaW1uOUV3ajJkamZSa1BzQXNTX1FreU10U0ZhMEkyeTdWQ0tsNVBiYnh5bkpoUEwwa3lXb0txR0lzdU1R?oc=5"
-  },
-  {
-   "text": "Dláždění cesty pro rozvoj kreativních kulturních podniků. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMihgFBVV95cUxPSEJZV0tSU2k1cHduUXZneHBXc3oyWkhiNDJVTHFaY0tWWVpFQnJablRyS0tWdTc3dXRMdDRHRjEyZHM2T3YtRGlEQXdmUnQ1UEgtVnZZbk9pRDFaOERqZWVPRXNjS3lIc011MnJDOURsa1RvN2pvd0s1YVpNTnBsSzF6czcwdw?oc=5"
-  },
-  {
-   "text": "Bylo jednomyslně dohodnuto, že se uvnitř citadely Quang Tri nebudou stavět žádné další památníky. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimwFBVV95cUxNZ3dIbTh3Njl4Q05xZlVPQ2dJUUJWdkpIR3FSOVJYdW9ETkR2d1VmYzVpNFR6MXpYRjNXYk5XZUlsTVIwZnp5TW00SDdwT2xPQUxyaWJNUDhNaWVDX0pzUFdiU0JRc3JWQWN2aEpOWkNsMW1hT2dhbHNBbExCWVpoNndOZ1ZfemozMFFzNUk4bEltM2k3WWUxaGdicw?oc=5"
-  },
-  {
-   "text": "Národní muzeum otevře rozšířené expozice Bedřicha Smetany a Antonína Dvořáka....\n(Instagram)\nhttps://www.instagram.com/p/DhhbnrAIU9Z/"
-  },
-  {
-   "text": "Muzeum Smetany ani Dvořáka se neruší, obě budovy potřebují rekonstrukci, píše ministr Klempíř - iROZHLAS\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixwFBVV95cUxQRFdtM0loWXpSMm9hUWo3XzZNZml2UFBPVWZLemp4MFg1NDA5bXBwMGRIYVZyYmNaTzRvTkNmUm9xdHp4MUFCRzNYX3N1X0p6bGZ1NlJRQXZfY2Z3blhxMURna3ZHajV3MEVsbm90YzJwQUVtR3dhWUhGNC1kSlV1bkgxeDVUVzdvMHYwclVHZUpMZDNaZ2c1c3RlVkVjY1VxbjV0RDg4YWFSNEdlUmhmWERPeEo0a0EwNmNHc3R1WUxsWE5zUDNV?oc=5"
-  },
-  {
-   "text": "Klempíř: Ať Korzo Národní poděkuje, mají peněz dost. Díky patří lidem a dárcům, říká Stárek - Seznam\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi7gFBVV95cUxOTllLeXhEeE5wcnk0eVVkV0UzXzBkRVZvQ0lLajVUTV9yUTJud054ajZPRVJUbjNWMnMxWXRwaFdiRXpFblJyWGZVZkgwUXJuMnZ4UWV2RUpYc01CdFdJQlJ2MjEyem1oZFB1Q0phQTBxSVhmY252bkJMTmo2SjhRWWE2NDNwUDVvUGRBTkk4VHFSRWtrMkJ0Z09kZ1d4LVhLWGcweTlZR2Q2TFJ3Nm5nR1o0bEtiVUNYSlBsOUhibGFvakp3aWVfVDZUM0hjd3J4MGdaVkFJcV92dXJwdE1WdFl0T2s4R1R5QURIRkhB?oc=5"
-  },
-  {
-   "text": "Ministerstvo kultury, sportu a cestovního ruchu: Využití digitální transformace jako hnací síly rozvoje kultury, sportu a cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixAFBVV95cUxNRTExNjZCb1JXbVVQU01PYVhBajVyVWlRcVgxOU9LQUE0NktvOEtXRUY4djl0TEt2M214ZUVlWVBHX01IdFBjbjBNYVJpVG9TTldOSmwtSXlod1hoTElOaXlWY0J4c3c0Y0MxcGhlS0JqSTFMellrZGF5cDN2a1p0LVk2Qy1OVkowTFpQOFdsUTdKeUNrdWNYM0NiOTBPWHdMWFVXc2Fld3pLdGZFcnIxT241dHNIczZ6OW9lamNYLWJCYU1W?oc=5"
-  },
-  {
-   "text": "Ministerstvo kultury vysvětluje mizení gangsterských filmů a zvažuje „zablokování“ umělců ve vysílání. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimwFBVV95cUxPZW8zdUJLNkJ6d2Y0QVdkSTdYQ09EbnFNUEdnRGhQYU5NU1g0Q3NtaV92Wkg0aERsbWl0UVI0NHRqNDF6YWc1ZG5waTM4Wk82VF9yZzNIM01TbUtLMmdOQk9wV2R2Mjk4Qy1uR1JuOWgzakVDN0hjaXZZWFF4Z2JUYVczbjBZVXhfSGlrRllmOFVuSzBoRWZJSGRZSQ?oc=5"
-  },
-  {
-   "text": "Praze došla trpělivost, opraví Libeňský most: „Na ministerstvo kultury nebudeme čekat,“ říká Dolínek - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi6AFBVV95cUxOVmRrSUlaYW9GeW5uUVpHWDR1TVBwN1pVbThHOTB2ZzU1dVZtVkQxZnR5QWRBSWR3dmdtR3RmT2xOZXpPeXozbDkzcjZNZmVfdTM5cENkY0YzRmVTWWZzRHNLYjY4T2IwUFY0X3VKLTc0enR2b0JaVUZsYTA3OW5wTnNLX1NYZjZaTHpkMDZoaDlFamVRYk45MFRGS0MtMXNIWlJjd1Q2dm1oeU5uRUZnN2oyUUtrMTJNZHNEaUZOMmsxZU5RNXJUZ0k1M1A5NGhfeFcxanRtLUc2eTdHaEIteDMwd0pLSTZz?oc=5"
-  },
-  {
-   "text": "Ultimátní souhrn, co všechno jsme letos v kultuře prožívali: Klempíře, Farnou, Odysseu a ještě mnohem víc - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ0U0YlV6aVpaVFJGeHBnbm1aS1dwUldiR1czSkNoVDBTQzQ0bjhpeWVyV3JWXzRCUzAtVkhLLWNtcnBxOEc2LW5PSi02Z3dPVEt6SVdhc0RaYV96V3g0UHZmaTFoZEliS0ZlNENtaDQwLVB5YkFOcGVnd2ljWkNac0hKMWlsZTlUZTM4Nzd2VHFqa3o4TVJUdlItUWc4UW9vcmVhWWU0bnU1NzdOenVOVnNzS1dKYWI5OTZIVkV5VVVvYlBKYmNCcVpRZ0VXb21PQUFj?oc=5"
-  },
-  {
-   "text": "Premiér: Udělat z kultury pilíř rozvoje a novou hnací sílu růstu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMingFBVV95cUxPaEEzV1lHTVQxdWdkck1rZk51UkRLc2V2WTlzY1BfQkJwQ1cyNnhFazgzd1FiaTMydGdGX1RJOGdLY0g2RU94VFFwM2E5Rmk5UzQtY3dKdGppa1hyaGJiSW9GZmhkZWxrWl9LXzZELU1hbGUzQ1FvM3dja25SS2otSDhyNlByMk0wVzlVMGRJVVdFeWg4U18zQU1hd05MQQ?oc=5"
-  },
-  {
-   "text": "GALERIE: Ložisko koronaviru na Vysočině a Zaorálek v karanténě: Lidé znovu nasadili roušky | FOTO 20 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi1AFBVV95cUxNS0c1RjV6VW1WZzdCeGFERE50NVl2b2Exc080aE9IZnc0QXZwZnR4cHBPdFVPX1h3M1VXWVdodzYxMTBDVGNNNnRmaThhZl93M21fcXVTc1BGTXdXcnpuRzZBMUhqdzJJUmdKd0ZzR084N1MzTFMzcktxRm5KS1dXbnRDdUpfU2dTV051bGxseWtRTnVYZHRYa3RSdWJGbFIxR001RGJCVHNtbFBmUFFXNHlUaDVBYUxIYTVkU2FYdTVrTEV4TVNIbXRkMDF5Zjk2WkxPYg?oc=5"
-  },
-  {
-   "text": "Ministerstvo kultury, informací, sportu a cestovního ruchu je odhodláno dosáhnout v roce 2027 průlomu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqgFBVV95cUxNbERoVVZQX3NjWXJfaVZjVWxJRkloemw2ZlF6X2l0SHpSUkFoaC1RMDB1bDF1UDhIam5yZkZLSHJHbFplY2JoazhMbFVYOUl6djdhMW9PbkZ5QUR3ZDlKczItRVRPQ0dTSE9sNi1FQkZGRHNPT2lWcDZxYjZqdVJmekNqMGlTYTVrYzhMc3NWMXR4T3F6TV9HOUZlZW5ZNENKZXJyLUZrR0ZVZw?oc=5"
-  },
-  {
-   "text": "Kultura vytváří hybnou sílu pro národní růst a sílu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijAFBVV95cUxOVGFacEV5ZGUxRDgxYjNVd0cxNmlFcnBrUUVsOVZxWWwweVJQcFpMUTZ4ZC1xTWpyZHhIU3UwQkpWYUVPbXp2VzFwSVhuZmQ2ZzZsQmx2T25IVW1KZ0hrRUNrRnllRGoyTTZhQTlsX2hZb0ViYm03SXUxVW9iYmhqOHRhYzRMZmcxOTg4Zw?oc=5"
-  },
-  {
-   "text": "GALERIE: Forman, Zaoralová i Ajvaz: Zaorálek udělil ceny osobnostem české kultury | FOTO 23 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixwFBVV95cUxNcGhhcHhYTVo1cnlDMjAwbkl6RDdFWXg5Zldra2FYbWU4OHFTaXJPWGVXd1VIemFmMVJseEdBelFtTnp3QWJyYVFrSGZKTGp3Rm94SGV3OV9xWnEtenVqWGNUS29uVTBUYWJlck85bzlpNkdOX0hyRHVWZm04QmQ2aFBPckxWdVRNSndPUkE1VXJSZHcweUNGZGgzU3hhTHZmOERqT2ZiNHh4UkwzWkhFaFpEd25tVU5URkMybzFMLWVjdUdNNEh3?oc=5"
-  },
-  {
-   "text": "GALERIE: Národní muzeum v zoufalém stavu: Stavaři převzali klíč a začnou s miliardovou opravou | FOTO 6 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2AFBVV95cUxNbXgwZ3BFaUljOTljLVZYSGJNU3RVMk9rbzFpWTc0cG5zbi1iVW8tdDloN2Y4SWNRZ09sbk1Fb0R2U3pwTWt2RmRXY191MWtlSjBHNWF2aGozYURJQ25DZnZfOVVuem1JdDVJcUtudlAtMWI1d2Zkc3oxMzBVMXUxU1VGSG1OSV9NeDlGNFo5Z1ljUzBSVlRUdG1fcFZkLWVwakRndWdnQmJZdTV0WlkxT3Z0V0hGODRmMWZjTUZ0VE96QmlyWG9hS2RIMGVWWk9pMU5YN3NDUXU?oc=5"
-  },
-  {
-   "text": "GALERIE: Hrzánský palác zpřístupní lidem: Bydlel v něm prezident Masaryk nebo stavitel svatovítské katedrály | FOTO 4 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi7AFBVV95cUxOcEVRTjFaQWNreWhBR0N1ZUw5UGdNQ1kwQVZ0M3hJN282N0N5TnR2WVlSMkhnZm9OQnMxWUZYMzhEd3R2a0c0bzhIZkpHYlhnU2FIMkNMdnhvSVNpOHN4WF9WR1BxeXJCV1pPUk5yR3dNbHNMR0swU3ptd2psSlptaHVVbVZlaGJFcFBnYlJ5a1llS3QzOG5RRmgzWlFYWWxfQzB5OC1MTHQxWVltSUZ4SjY5MHc0VkVxMW9abVBuc0lOREJ5bmFlNlpVdVJ3LVdPaHFGc2ozRDcwLUw5V3BCMjlRd1BDSE42bndNdA?oc=5"
-  },
-  {
-   "text": "Zlepšení dovedností v organizování kulturních aktivit na místní úrovni. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiigFBVV95cUxQMTRJY05tVVMyUkRzRWp4TXgzakl6S1pIUDhrSzN4cTlaXzJua0R4QWdsZDFScjJNX2NTZ3ltUmFFb05ISW5VWHlzZmJ0bktub19mTi1aZEVnYjhNTFFTZkc4clV2YUlVcGpuWUY2dGhEUTM4Mmtlb2RkeFJNNUlJNlY5RDVUZC1ZeGc?oc=5"
-  },
-  {
-   "text": "Lam Dong se účastní celostátní konference o kultuře, sportu a cestovním ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilAFBVV95cUxQRnZSWmFSdDhHZEp4WmxXeGNsX2ZqSDdXNjkyTWlsbzdEdUpuWHFzbHpVR0g5bUI4eE9weHN4V2g0aHR2Wkhnb3Q1WHZ1Nk1EWUp1QUMybllaaWNyQi01TGs1RWNsWV9vdnhZRkdWVGtiOGwtNGY4SmlfUFp0N2xaSWZmbXRrcjI0eThnellnd2ItdzNS?oc=5"
-  },
-  {
-   "text": "Vytváření nových faktorů růstu a zvyšování statusu odvětví kultury, sportu a cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipwFBVV95cUxQUXY0RDZEZm11OEloemk2OUIwUWxPRDBIWHhXelpMb3BqeXNHbVNrVjA2Y3plcEpCeEZVaVV6X0o5eTFjdGxadGhIMmM0Nkd2RDNjZGo4TzNqMXFCN1g5ZlJFWFltREVydEt6QnRXcVY1SzVDREhxTlRyamdFU0tSWXFnSUhwX3RqNU9DREU3aFVIWnBTX2lQZml1anFjWkUzdTROTHpCMA?oc=5"
-  },
-  {
-   "text": "Sektor kultury, sportu a cestovního ruchu přispívá k posílení ekonomiky, posilování duchovních základů a posilování měkké síly národa. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3wFBVV95cUxQcy11ZG1UZk5pTU92bnVjMW1ZTXZQVVRhTlhOT0lVdnJfd2FWQXNmdG5idWVrTHFCUVZEMmZfdXIxYkpiNDlQUTJqVDRjejBZMjdtbUFENngzS0NPUjlJRkVhd3N4UDFacmdrd21semYwekpyWDVBUHdQb1AzMnVxVXo4MldhX2J3anE2LVR4WGNqZzUxYzJvN0prMWdOb095aUMtODhTeEZwb2NQbWFDSko0WUMwRzRWYzh6M2xWazFwcXgwZk5BVGdHcTJYbzRCMGk3Smg2dHc1d1oza3c0?oc=5"
-  },
-  {
-   "text": "Generování nových faktorů růstu z kulturního průmyslu, sportovní ekonomiky a cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiqAFBVV95cUxPeHFkR2J4YUthd3dKOG9lVVVuVGprYlRqdHdndjRnU3NWUTYxUFRaYW8wanZNcmtmQUdUVm5FdEs5aXpQSHBkSndJVnl5RjNnS2ZOdVRGYW1YaUpvamE2eUkyM1ZVOWFobEt4QXg0OXM5aTVDNjZxQ2p5bTBXbExiUzR6Y2E5QWJ4Y3RGVWNSWWpqa251ODNXeEpwWDBkN2ljZVp2d2Z3Mlg?oc=5"
-  },
-  {
-   "text": "Sektor kultury, informací, sportu a cestovního ruchu se v roce 2026 projeví v mnoha oblastech. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitgFBVV95cUxQZmwtVUVObEJaaEo4LVpYZER4TlkyOF95QkJJN1ppNmxLSVFSLUZHaWNnOGdxT2lIMnJDbmRDaEZ1TFU5UlJiQXBqWThYb0pXcnQ3WUFiUlctSDNnNzZ6NkhRc3hlZWhoNzJPQXVRSkNMWVdjeHY0REhkS2xNTmRuUzVRNXM2TUVjSThQNUZnaWFOLVVxcnk3MW1rR2s0SnNoX0dmLXZWbWYtS2JCQzFaV0NIcTNwdw?oc=5"
-  },
-  {
-   "text": "Premiér Le Minh Hung: Kultura je pilířem rozvoje a novou hnací silou růstu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipgFBVV95cUxOVzRNSDNLeExJa1NVNGkyN1licEpPaW91Ry16ZVpfLTNVOEk5Mi1QNk12NXlrWmVhaUswZmNvclBLMHFxSzdYTFdUX0F6VVBCME00dzJkazFGLVljWEdMMWpWbnNBSjA5OVAtMjVNZW8yZ0NYUkZIb1dDRTJVSDNaOHNVdXVWVEIwRUJWTWhsUFZTelEyclFiTGF4MG9GMjFxNzAtcWhR?oc=5"
-  },
-  {
-   "text": "Souhrn aktualit o aktivitách v sektoru kultury, sportu a cestovního ruchu k 29. prosinci 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimgFBVV95cUxPLW9EZHZEaWdiY01iU2tJQ2FER2hHcHQ5NXd6d3dmbkRaNUsxNkUzLVMyRUtkSGtGTjFULXNaclJOZ0hpNGg2MmFEaEk2Xy0tQW15SGJnS21la3Uzcm4yVnRkdGRFNGhteXIxSWtVWHk3ZzVDWlY0Q3pyQ0U3eGtSXzdxdTlhY1ZDS1BKdmw4THFYU0JDQXNpYmF3?oc=5"
-  },
-  {
-   "text": "Premiér Le Minh Hung: Do roku 2027 musí kulturní sektor vytvořit nové faktory růstu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMisgFBVV95cUxNVHdyOE1lOGoxaHB0VGtiSm91azc5NXBJNHBUUkY0bkltV3g4aWN5Ym9Xb0xGMGlDYjgtYUItNDdzb2IxZGM3UWZYdERscDFHdTJTZkszYjEtcnRRT2hpTUp0RERia3JnLWlaa1VXdDhIeG9aNmhPVURSU1ZIR1kwWHBxQUlISS1hRjBkbGJIVDhOd2UtNjZHN2pDYWQ2dk92aUxCQnR3Rmc0SWFkUXkyNkx3?oc=5"
-  },
-  {
-   "text": "Lidem bylo předáno přes 2 300 pozemkových certifikátů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMifEFVX3lxTE9JZDFTSDA2OUNTWnQySWFTTGdpbDBEbVZuVmN5V1dZcUxuUllnS2cwNlF2OXRZUkxVdWRqQ1VQSHcwSGg0a0hhZDNIUFNYU2dUMFZGZEZ3MEJRTnNmeDZVSEdvX09IUmpUbUZlS2FQbWNYSUFmZF9od3ZBOEI?oc=5"
-  },
-  {
-   "text": "Premiér Le Minh Hung se zúčastnil konference shrnující práci sektoru kultury, sportu a cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipgFBVV95cUxQY2pMMHVqTHR1TXYyT3pGbnV1Z2RuRjU3S1B5eGFFUklPRmVCMUh2bW14bmVhZ0ZnRkctVGtBc1VmUUlHZmptcklJV2l0bXlXUUxIZTVwNFdBcEktOEtVb2dmRXdjVWF2YlhKS2ZRNmlXR3dfQWc5SmZfWDVXMWNFMW1ldFA5UlNiRmw1OWFwQlVHTnF6bmkzU0VqZDhMWlRDMTJ1ZVZR?oc=5"
-  },
-  {
-   "text": "Odhaduje se, že cestovní ruch vygeneruje 1 125 bilionů VND, zatímco kulturní průmysl zaznamená dvojciferný růst. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimwFBVV95cUxPdWpjWEZGOFpBOHlMeGFOU04tMUZRS2dGSjdNYldyVEtRNzBWdkZ6U18zcGo5UU5OZl82azQ4ZDVFNUlyOUFuZmN6ZFE4ZENyc21fSUt2SEVHTk5LNFhUNFc5YUdNa1FXOFR1N0c1ZkItRVhQQVZXcS1ueTJyZFpVNG5wUjdHeEg4Vzd4WFRwSUQtSHdzZWpDcnE3VQ?oc=5"
-  },
-  {
-   "text": "[Foto] Premiér Le Minh Hung se účastní souhrnného zasedání sektoru kultury, sportu a cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirAFBVV95cUxPRGVYcE4yNlc1Q3Q1V2dGUmllUnRHZURiSlhtMlFVQ0V1dld3ZWNDaUVrMjhLUU5jYXMtZE5hX2ctM0VMS0NjN0RjYkRldTJUcW9Fd0xlcE04d0NoM3c3azFnRE83XzdjSUtVYjc4bndrNzE2UzNVXzJsaE5sd0tVclVEQ2tadVpfY0o3Uzh1cmprZS1kampETWVzYnV0cHVRakNOZDdGQVNiXzRx?oc=5"
-  },
-  {
-   "text": "Podpora role kultury, sportu a cestovního ruchu v národním rozvoji. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiogFBVV95cUxPVU54NnBLWWgwOG1tOTBmUl9nWjRTTTBuckx1alBVSmFRSGFnYnVwRmtjUk4wMmxxZjhpamF3U0tHbWxtYkhvM0VlM1lIZHBjNkNRWHpXY1c5VUlaNGgwNHp5bWVSS1lpTFlrRk5nclNiLWp1SXZ0bGdQTGRaLWFGalNKRHRkamRaa05lMzlrYjZmZ3BISGR2ZE96Zy1HNmU2a2c?oc=5"
-  },
-  {
-   "text": "Premiér Le Minh Hung se účastní souhrnného zasedání sektoru kultury, sportu a cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipwFBVV95cUxPR0cyb0Q3cUxzRFV2cTdyVmJoZThwZDhyNDk0VHp1U05abERfbkJybkVhaXNub0hDTzJqSUN5WXdibDlUekprOWZrdi1EMHVQUVh6QUZLWW0zc0hMMHQ4Z254U3hMc21YcnBPWm16U3VMcDVBZ3FGRFV4ZlpiS0h4SWI1Z3lOZHAtNnJLc05LaC1kSnhobUltWnJGVF9DLUFNUFBNTTh3aw?oc=5"
-  }
- ],
- "last_digest_date": "2026-12-28"
+ "digest_queue": [],
+ "last_digest_date": "2026-12-29"
 }
