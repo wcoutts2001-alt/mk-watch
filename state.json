@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-30T08:17:58+00:00",
+   "last_success_at": "2026-12-30T16:22:19+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -161,7 +161,7 @@
     "instagram:a4901e59e6399ce2",
     "instagram:50ab41586010054c"
    ],
-   "last_success_at": "2026-12-30T08:17:58+00:00",
+   "last_success_at": "2026-12-30T16:22:19+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-29T12:16:22+00:00"
   },
@@ -169,18 +169,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-30T08:17:58+00:00",
+   "last_success_at": "2026-12-30T16:22:19+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:0a03854f10a4a59c",
-    "news:3f7f630e320d6166",
-    "news:9f18489acfc477f3",
-    "news:3acc351f06e7a289",
-    "news:9b0f1a858c441b39",
     "news:612313f26464d7bf",
     "news:026d9770d4f6ebb9",
     "news:4058ce5338deb3f7",
@@ -675,11 +670,16 @@
     "news:5dbd725479241035",
     "news:7c75da467454e39a",
     "news:9eb5f23885addf7d",
-    "news:75c06f26b5221118"
+    "news:75c06f26b5221118",
+    "news:c00a4af77ecc0a46",
+    "news:8efc18d383179553",
+    "news:7d357ab01e519b12",
+    "news:52d89b77b9850ec2",
+    "news:ad0b8719c4de32d7"
    ],
-   "last_success_at": "2026-12-30T08:17:58+00:00",
+   "last_success_at": "2026-12-30T16:22:19+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-30T08:17:58+00:00"
+   "last_new_item_at": "2026-12-30T16:22:19+00:00"
   }
  },
  "digest_queue": [
@@ -718,6 +718,21 @@
   },
   {
    "text": "Pokud jde o případ předání bronzového bubnu, který dosud nebyl odměněn: Měly by se uplatňovat stávající předpisy, nebo bychom se měli vrátit k těm předchozím? - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMioAFBVV95cUxOWDYyX3BiLTFpZ3NQcm1oeHJUUGVCcFEyRC1iTlJCVGpIamdrMm4ycVVMT0Utd1NZaVluYnJJa3Exa2ZEY0lVWW1ScnJkMXhsYkFPaUY2UDhaYk1VNERkRkVELTVNVnB0dm9tWnRXOTFaVEJCUGJXVmZPRkw1WkpiZUhHOU1MT3RtakR6TlFmem9mTGZjd2pNTFZ3U1NmUUxG?oc=5"
+  },
+  {
+   "text": "Národní konference o tisku a publikování 2026 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiekFVX3lxTFAybERvSW5BdXBTWnpiTmVJYmNPR2lxUVJWeDFxM1lVZXJhM2ZzQmx1bHpIODJNQWFneThERk44MWp3ZWxrZEFQNHZHZU9ZUFkwWTZYNktzRmJxTm9vQ1R1SndYbXUzQ0U3MGxrMFZUMEpaZWtUZnVxbkl3?oc=5"
+  },
+  {
+   "text": "Rozvoj kulturního průmyslu založeného na vietnamské identitě. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiigFBVV95cUxPbmN0QlhXOENuSWRQQlJ4QXJST3hZS3g4ODdTQ0ljNFRQRU5yQmVfNS0zNktYc2pDakxXRFpCX1VjSEpsWHhZR1EteEIzNUZYLXZzOWdNbUlmdU5CSVduWW1VVTQ1d1hmc0dLc2VUZ19LWTJ1TFF0dU9QMXhkd04wZ3BkbnJDTk04UkE?oc=5"
+  },
+  {
+   "text": "Ozbrojené síly provincie Dien Bien se připravují na slavnostní vztyčení vlajky u příležitosti přivítání nového roku 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMioAFBVV95cUxOZTlKaGlMcENwSk8zSWU0Z1RPVUVpTS1qY1BtZnRhMUlSSlRiR0tUcEZrUTFFR0pYSmRDR25CY1YzRkFZWHZKZlFGaERhdHdTZTdFZEc1UkZYcjJTZzBiNzJ0U0JOUFNVMG9qc0t1QjRRV3E2RTJpUDhOMVVpY0dMbjVlSnluNlJLZ1FGdU81SFU5bG5DM0E1Q1dJQkxVNy1Q?oc=5"
+  },
+  {
+   "text": "Hanoj ​​spouští produkt zdravotní turistiky. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMibkFVX3lxTE5tOG5xWE44eGFaX3Q5Ui03eE1pQ1Y3d2ZCcC03MTUwdlVlSVVQYUlVZ3poMUtla3lVWTBmelFoYTlTLURMYk5lVTlsano5T0lIcmFoWWoxcDFOZHBRMHNHY1M1NUtyU3BudE5GVk1R?oc=5"
+  },
+  {
+   "text": "Gia Lai využívá své silné stránky v kultuře, sportu a cestovním ruchu k vytvoření hybné síly pro dvouciferný růst do roku 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitgFBVV95cUxQRS0yUXhKem9TSjlaRkNLR3JUMnVZMzJCOGxxdklPb2RZNEN5WnlQZzJ6MmdHejRxUUN5TU5VcVJjcTc1M09WRDNIbFVFcnBjTTRCR2ZHRXFmUVRfMXAzTDh1UXpiajNuX01NMFNKUE82R2R1UXoyWlBLaE55RkFSbTF6My1WMXYtMzJqa1lUWWtMNk53Mkl5YVNOTmRjUXlZam84QlZ6UkFxdDBaeVFXdFFDS0Fndw?oc=5"
   }
  ],
  "last_digest_date": "2026-12-29"
