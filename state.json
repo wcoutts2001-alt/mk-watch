@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-30T01:26:42+00:00",
+   "last_success_at": "2026-12-30T08:17:58+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -161,7 +161,7 @@
     "instagram:a4901e59e6399ce2",
     "instagram:50ab41586010054c"
    ],
-   "last_success_at": "2026-12-30T01:26:42+00:00",
+   "last_success_at": "2026-12-30T08:17:58+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-29T12:16:22+00:00"
   },
@@ -169,16 +169,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-30T01:26:42+00:00",
+   "last_success_at": "2026-12-30T08:17:58+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:2abc27241dd3e69d",
-    "news:385daf5c3d54af3a",
-    "news:2ab6f2041bd2f33a",
     "news:0a03854f10a4a59c",
     "news:3f7f630e320d6166",
     "news:9f18489acfc477f3",
@@ -675,11 +672,14 @@
     "news:a8a3cd4c50aa4d58",
     "news:16971e3664628770",
     "news:79dc8de23fae21db",
-    "news:5dbd725479241035"
+    "news:5dbd725479241035",
+    "news:7c75da467454e39a",
+    "news:9eb5f23885addf7d",
+    "news:75c06f26b5221118"
    ],
-   "last_success_at": "2026-12-30T01:26:42+00:00",
+   "last_success_at": "2026-12-30T08:17:58+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-30T01:26:42+00:00"
+   "last_new_item_at": "2026-12-30T08:17:58+00:00"
   }
  },
  "digest_queue": [
@@ -712,6 +712,12 @@
   },
   {
    "text": "Mnoho osvědčených postupů, jak učinit hlavní město zelenějším, čistším a krásnějším. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMihAFBVV95cUxQUUFfb0k4bEpOSEpCV1VFcUJ2M0MzX2dYNnFtdW1IMVZmVFFUbmxpYWZqRU9qR2Y3Z2hfVEpCUWtuNUlobFBqXzJJZm5oamVBUnRyM2ZXWnBiSVNnQlFEaWU5cXpjNURVT014a3YwaTV2MjI2SVdOMkRkTHozZnpjQ1cwSzU?oc=5"
+  },
+  {
+   "text": "Celostátní konference o plnění klíčových úkolů sektoru kultury, sportu a cestovního ruchu v roce 2027 - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuAFBVV95cUxObnBHdnNFZ3J1VTcxVDFxeVJPS2l4NndWaEtaeEk4WXA1SkdqMEs4THR6SVBWS2tMaDlfZG9tM1hSNEtGTUpvejVwZGRpRkp6WmdHZ3RwVkFTWll4RVhrOHRkRjluTEVaT0tuMWF0NHdrR0JFM0M2cUwwWXc2THRUT2N6WG9iQWt6Rm84M3U3aUVHQUhSOTVmdnVtUkN5UW5jblJKWXVXY254ZHJJbE45MGt0X2lWa1JN?oc=5"
+  },
+  {
+   "text": "Pokud jde o případ předání bronzového bubnu, který dosud nebyl odměněn: Měly by se uplatňovat stávající předpisy, nebo bychom se měli vrátit k těm předchozím? - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMioAFBVV95cUxOWDYyX3BiLTFpZ3NQcm1oeHJUUGVCcFEyRC1iTlJCVGpIamdrMm4ycVVMT0Utd1NZaVluYnJJa3Exa2ZEY0lVWW1ScnJkMXhsYkFPaUY2UDhaYk1VNERkRkVELTVNVnB0dm9tWnRXOTFaVEJCUGJXVmZPRkw1WkpiZUhHOU1MT3RtakR6TlFmem9mTGZjd2pNTFZ3U1NmUUxG?oc=5"
   }
  ],
  "last_digest_date": "2026-12-29"
