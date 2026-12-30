@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-29T20:16:25+00:00",
+   "last_success_at": "2026-12-30T01:26:42+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -161,7 +161,7 @@
     "instagram:a4901e59e6399ce2",
     "instagram:50ab41586010054c"
    ],
-   "last_success_at": "2026-12-29T20:16:25+00:00",
+   "last_success_at": "2026-12-30T01:26:42+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-29T12:16:22+00:00"
   },
@@ -169,23 +169,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-29T20:16:25+00:00",
+   "last_success_at": "2026-12-30T01:26:42+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:e0df646d1c5a0490",
-    "news:661d36e45f2177e6",
-    "news:e9c44ea83ce0974c",
-    "news:a8db8fc0eff394ee",
-    "news:f164fd23bb3c2ef2",
-    "news:697b7537786de951",
-    "news:08ad5b6b97c41207",
-    "news:fe8745b43197f370",
-    "news:419c08c23ad1f7d9",
-    "news:746f4ced66a1ac01",
     "news:2abc27241dd3e69d",
     "news:385daf5c3d54af3a",
     "news:2ab6f2041bd2f33a",
@@ -675,13 +665,54 @@
     "news:f633493721338a98",
     "news:8d96315a628d8901",
     "news:a4a1b054ae7cbebb",
-    "news:ccc0cd39e70cd739"
+    "news:ccc0cd39e70cd739",
+    "news:8e360e0f7c408f44",
+    "news:923c7c0304ee76e4",
+    "news:f2c175fe4a2bcbed",
+    "news:5cad0ee915dcb4d6",
+    "news:28b278a2ba4ea0d3",
+    "news:efe198e23258e2ec",
+    "news:a8a3cd4c50aa4d58",
+    "news:16971e3664628770",
+    "news:79dc8de23fae21db",
+    "news:5dbd725479241035"
    ],
-   "last_success_at": "2026-12-29T20:16:25+00:00",
+   "last_success_at": "2026-12-30T01:26:42+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-29T20:16:25+00:00"
+   "last_new_item_at": "2026-12-30T01:26:42+00:00"
   }
  },
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "text": "Ministerstvo kultury, informací, sportu a cestovního ruchu plní klíčové úkoly pro rok 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirAFBVV95cUxNcTAyREtWaUw3UzMwT21uT2ItLU8wOVpwVDBUUG5fNUZfZ2FiaUJCVmFVek5VZUhTNjFEVVNJbDFuS0c2UHIzSlNacjhqN0IzTTlWNWlvRFYtZUU1QTRjZHJlaFB0Z2RVT0NJcDlMTDR1ZkhyY25OWFB3RGMyaVNPU0Q1d2hlcDhmenRmOTZYSUdHUnQtY2dxcktwR2tWbnBaQnIwOFlXVUlYNzN4?oc=5"
+  },
+  {
+   "text": "GALERIE: Ložisko koronaviru na Vysočině a Zaorálek v karanténě: Lidé znovu nasadili roušky | FOTO 32 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi1AFBVV95cUxOd1czSEQzUW9jODhpSWxmd1RfLVJjX0dDUzdKUVVhUkkta0RidkoyTjd1Tk9pSWdnS2NrWnJYUTFSYm9iQXJqT3lEZXNZS2picjkzUzdPbV9EY0xXWEM2RFUzZnFiaUR3a0RTdUtzcUxDdDZ3NzI3a011d2Q1dHJlaHZFZVVVS0JiRHdHci1NR3RyZXRrSURVeHMyOFFrMGJOQTNtV3FDTjktNE9uVjdOTC04WE1hMVBhZ1pPdmFabE9OaGw2YUsxTWxQY1FLM0FqZ0VjVg?oc=5"
+  },
+  {
+   "text": "GALERIE: Zemana naštvala „snobská sebranka“ ve Varech. Přistižený epidemiolog Smejkal připustil chybu | FOTO 42 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4gFBVV95cUxNcE1zRHFPalFwVXpxZVVWSFU3UlZfT29qdU5nbDdmbTJibFFHcEx6bVBoSmtpOWFzdE1ld2x3NFUxSVdqRERaMzY2TFAtNDVaZFJQZGxkMjc1N3dMTmZnN05ldkF1S1V0bDY0UU5XMFZxa0s0QXpabFR5WTJxWUxvY18xLTBiVUhZWTJtc2xtMWlqVVdpMnpkZVhkYW9WcW1qYUZmQ0JDZUxRTDZLRDZIYkV0cWROeHhVQzlSUkZNWGtrd2Qzd2lFb3c5cmJKRzRnd18yQ1UzRDhtZ19EMDkwX0xR?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury, sportu a cestovního ruchu udělilo Řád práce a čestná uznání od předsedy vlády kolektivům i jednotlivcům za vynikající výsledky. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi4wFBVV95cUxNcXhMbEs2UlZCQXVIT1BXWjdDNlNCVTVocHlnelVQVEs2RXNSb0pEMjlYdEwyd3JNdzh6X0NDZTRVZ3lEUm9zTEJjWTBOdFNJbDdIZzU2azNyM2lmNER3YWthZnZaVnVVRF9zeTRiSUh2Y0FqVm4xRUU4U1J0RDJmVndwNmtoWFFoalQtZTU0UVd6aEluZVotT2YtTVZXb1RNX2ctRk41dzFZVDk0bEx2ZFNMUUg1eTg0Uk1objcxamJVSWlfUGZMYV9IV2lqczJ3STEyY2ZPcDJUZUR1VkRkVmgxcw?oc=5"
+  },
+  {
+   "text": "GALERIE: Vyhořelá Kampa se o víkendu opět otevře. Opravy muzea ale potrvají několik měsíců | FOTO 9 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi0wFBVV95cUxOaUNlZWotb3NSNHZtdjJPQ2d2RHJGSFJaODNhWGVXSXN3a2pFOTNZNVJjUlRCM3daYlJFQmVPeFBMOU5SMXk0VUpCLTIzTENOak9mVUl3eWU2aHhZRFFzZXl0UGwyMzcwV0VTWm54LVpMR3pIVDRGcTNJdHEzRk5nVEtzN1JaUEllV1RLd3BjODV5UjkxODBzb2lCZ1VNN0c5NnhIWUs2LUZ3V05DZFQ0NjBHamVqZ3E3UjM1aGs0bjc0X205UmZua095VVl5RHJTQWpr?oc=5"
+  },
+  {
+   "text": "Kulturní sektor usiluje o průlom a přispívá k růstu HDP 10 % nebo více. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipgFBVV95cUxPMlBxUFpja2hoaDViVTF2M05zcDk1MzRIQWlYVWtKODlQZ1lZdEZLRU1wcHBtd3RaUGdaSDhndDdmZk4xN2ZaVlJsTll5TTF3RGRMQ3dWblRSb01oTTU4RkpxU2pNY3RiQjdMTlZRQmk4RXFxRnluTmRiTE1XVUdndk1xNkd6TTJ0Q2pHM25acUFZTmtpTXl3bnllamZ3RUM5TFpnZkhB?oc=5"
+  },
+  {
+   "text": "Pokračovat v rozvoji kultury jako základu, endogenního zdroje a hnací síly rozvoje. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitAFBVV95cUxPS1c4akk3dmdWZ0hrMnVnczBwYW5JcER0cWtUalhWOGwzOTU5LVpKZVY2TUlFMy1oeXEyRHhyNVBpY3BEbklvSl9vSnJTRThxZVNiZzZSc2lETHptM0pTSHlEczUzWTlLNW9rNHdhV1J3OW43NlVacHFFV2Rnd0wxcVptZHRQTU40MDhGbkpZT2gyek1iWFE0NjVFdlljaHZ6ZmpOTnMzeUItTldsaWhBUUQyM1Q?oc=5"
+  },
+  {
+   "text": "Podpora kulturních hodnot a podpora udržitelného rozvoje cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikAFBVV95cUxPY20wMldSY0dpbmJaMTNqcUI1UEtsSGJHRU1mb29GLU4tVEpSYVh1azM5Ykw1ZWZOUndweExKbE1EM3JTWU1hQ1NiNXg3MHFTeFlydkR6NV9SMXhYcy1oZzY1Y2lrbnFGUktBVlZHa1Q4b3dlTUtkLTlCaFNTcGpVUWs2UEl4UzFIV3JrYUw3N2k?oc=5"
+  },
+  {
+   "text": "Hlasování pro vynikající trenéry a sportovce v roce 2026 v celé zemi. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimAFBVV95cUxNZ1FmRzctbU1YT2lKRkpOTTBUSThlaGV6RDgxRC1WX3ZzYkVnVzVzU1lsVU9WYnNGb2FPb1FxWjRINkJTeGpKcWF3VGpyeG1hX3JTZ1poRFp6OU10VzN1YkV3ejA2ZndBcnRidEdXQ3hNQnk4VHVRV2tPR2NLeVotLXNjcnE1ZXN0dDFqQzNBZHhORDlISU1OdQ?oc=5"
+  },
+  {
+   "text": "Mnoho osvědčených postupů, jak učinit hlavní město zelenějším, čistším a krásnějším. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMihAFBVV95cUxQUUFfb0k4bEpOSEpCV1VFcUJ2M0MzX2dYNnFtdW1IMVZmVFFUbmxpYWZqRU9qR2Y3Z2hfVEpCUWtuNUlobFBqXzJJZm5oamVBUnRyM2ZXWnBiSVNnQlFEaWU5cXpjNURVT014a3YwaTV2MjI2SVdOMkRkTHozZnpjQ1cwSzU?oc=5"
+  }
+ ],
  "last_digest_date": "2026-12-29"
 }
