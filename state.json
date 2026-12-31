@@ -42,11 +42,9 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-31T10:06:17+00:00",
+   "last_success_at": "2026-12-31T23:04:40+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-14T16:46:16+00:00",
-   "first_error_at": "2026-12-31T17:52:44+00:00",
-   "last_error": "HTTPSConnectionPool(host='www.mk.gov.cz', port=443): Read timed out. (read timeout=30)"
+   "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
   "facebook": {
    "seen": [
@@ -163,7 +161,7 @@
     "instagram:a4901e59e6399ce2",
     "instagram:50ab41586010054c"
    ],
-   "last_success_at": "2026-12-31T17:52:44+00:00",
+   "last_success_at": "2026-12-31T23:04:40+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-29T12:16:22+00:00"
   },
@@ -171,20 +169,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-31T17:52:44+00:00",
+   "last_success_at": "2026-12-31T23:04:40+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:832f1467db935a89",
-    "news:967317790535b565",
-    "news:5349a54b70d132b8",
-    "news:55ad046caf1dcee8",
-    "news:4ed824201b461fa0",
-    "news:f9a7ca2ae4e90e2e",
-    "news:4fd7d2def0361bc0",
     "news:34110b7ac4946ed0",
     "news:2cd568d7c3e4899f",
     "news:95c29ce77181ea5a",
@@ -677,13 +668,36 @@
     "news:9dbd65f6bd8abeb7",
     "news:dbdce1f64ab94cb7",
     "news:317f9b0bf5dfc851",
-    "news:17f4763dbd3b52bc"
+    "news:17f4763dbd3b52bc",
+    "news:5a167af1bf339faa",
+    "news:b5828012fc56d65f",
+    "news:76c2fc3efa215ff7",
+    "news:695f441bc459befd",
+    "news:a0b3657b64e86e24",
+    "news:972ca5a65aa6bacc",
+    "news:c355b80906234de2"
    ],
-   "last_success_at": "2026-12-31T17:52:44+00:00",
+   "last_success_at": "2026-12-31T23:04:40+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-31T17:52:44+00:00"
+   "last_new_item_at": "2026-12-31T23:04:40+00:00"
   }
  },
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "text": "GALERIE: Do osudu veleslavínského zámku se vložilo ministerstvo kultury. Připadne památka Praze? | FOTO 10 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2gFBVV95cUxOTV9QMmc5UVlOY0FPZElXQnZQTWhyNEU5WUU0dmdzN3ZTWUJWeVVMamxuWmp3aHlhYkZiNThReG9iaWtOYnNVVGJFMDZwNXctSXdINTNIVVUteE9JakhBUERjLW5ZbDJPMnhYVTBfRUtxYnQxVWVxcFdOcHQ4OEgtVG14VXV6THNSVkU4SDBGYTBvbXl2ZVZ4b05kWnRfUndsM0tfcUI3VU1EeW9xTGpsZXY4ZkhHYTlnM1QxMGFEcVJjdWFCMnhhTUZwVDg4cnBfS01DMEpRdWVBdw?oc=5"
+  },
+  {
+   "text": "Can Tho: Vernisáž výstavy „Zemědělské a rybářské nástroje – vzpomínky na říční region“ - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijgFBVV95cUxQeml3V3JRMWpxMFdlRmZMWWpXdWN2QW5nRGl1MFdkNWpDNVR4NnN6Q0Z0QTI4WjNUajVMOE1ocVBZRUNVQnVjRjBVSjd5dm02dE52a1FMNFphcF85WFR6S2x6N2pWUENvdTM3VWZaaUdHVU9XWTVCYV9yZ0JsRXFQRy1PaHMwazJfdERwdDdR?oc=5"
+  },
+  {
+   "text": "Každý šťastný jednotlivec a rodina přispívá k posílení pevných základů národa. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirgFBVV95cUxPaHZxM0FfNmZDQU9QV2VmN0VVYU1xREFCRGVwZFhDdDFPVC0xTzhqZWdHYVd4MV9VZzgyUGRlRmtld3VTWjFSSEdzcHpiUUxoNlJpM2NVNHhqQ1dIaFhVQzhnSVZrbENUd0ZjT0M5Q3ZKWDByakRKTUR3RWM4TGVxNjI3RTdFa0N2UFB0NmdQaTVESFdJczB3OEx3ekR5dkhKTHpHLTZwbmh1NUswLXc?oc=5"
+  },
+  {
+   "text": "Do státních muzeí půjdete zdarma každou první neděli v měsíci i v roce 2027 - Centrum.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMisgFBVV95cUxPQzQyejVrZ3NuN1o2SDR4U2RJZWVsRVYyYUNPdEJESUVIWGJnUHJObmNqckJ0Z1BCdEJ4NXYzU05SMVZYUG5lU0ZRc0tvLUcxVEZOOXMwZEFxS2t6ZG8xZUhZaUduamZLMTdKU0lwZURuV2lBSEFrQmVQQ3hlQkdhbXNMdmloV1hIWU1lTWFoOTlrSTA5ck9aVm1TUjBpcGdGT0hGWUlaaHowOG1DZGVhTkVn?oc=5"
+  },
+  {
+   "text": "GALERIE: Zeman přeživšímu holocaustu medaili nedá. Vynahradí mu to olomoucká univerzita? | FOTO 19 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ08xX3dSSVRrMXRYcjB2QS1IbEx0QzdlOExNWXhkRnc2X2RKY2ZRanRoeVVSNG5MOV9ySEdCVFdUcjVLcXdjS21fN0NlcWZyaDRUNGlUUE1EdXlWUnF2VmRwYkVUa2xpVTZVSUh0czkwTkxGVk9CLWk0V3lKem8xUjhUV1RJYl9wUTZacVlpQUs5T3UtOUpER0lROEM0TWd2M3BEeU5VSVlEWDk4aVdaU1lNRUxuZzdqVnJRbmk1NVNFb0I1TU54S202c0t3MnNZ?oc=5"
+  }
+ ],
  "last_digest_date": "2026-12-31"
 }
