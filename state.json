@@ -44,7 +44,9 @@
    ],
    "last_success_at": "2026-12-31T10:06:17+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-14T16:46:16+00:00"
+   "last_new_item_at": "2026-12-14T16:46:16+00:00",
+   "first_error_at": "2026-12-31T17:52:44+00:00",
+   "last_error": "HTTPSConnectionPool(host='www.mk.gov.cz', port=443): Read timed out. (read timeout=30)"
   },
   "facebook": {
    "seen": [
@@ -161,7 +163,7 @@
     "instagram:a4901e59e6399ce2",
     "instagram:50ab41586010054c"
    ],
-   "last_success_at": "2026-12-31T10:06:17+00:00",
+   "last_success_at": "2026-12-31T17:52:44+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-29T12:16:22+00:00"
   },
@@ -169,42 +171,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-31T10:06:17+00:00",
+   "last_success_at": "2026-12-31T17:52:44+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:678947bc43ac1fb9",
-    "news:81dd1f05fcf972e2",
-    "news:66fb4343b2e3f1a5",
-    "news:0a421cc65ef96b85",
-    "news:175f5074d59d44bc",
-    "news:31eac22787cc1718",
-    "news:e4cfe0f3c5e5d904",
-    "news:fe3d87a0a8729db3",
-    "news:86590d0d523f89b8",
-    "news:98b1e3dba069f56b",
-    "news:01a1689978bc8200",
-    "news:0f199ad8b08c9df7",
-    "news:b6a7c9e39502dc67",
-    "news:d48748a76d5d7734",
-    "news:848c33571303dd2a",
-    "news:366a2f23e4ed0dc3",
-    "news:8cadbdfd89ffddce",
-    "news:25581fb690dde7a7",
-    "news:cb4ed84c4647c925",
-    "news:7fa287129a013203",
-    "news:00b5ce3f25ced3cf",
-    "news:773d5b4358aced6d",
-    "news:761673d075e89645",
-    "news:e64ad83051a6e09a",
-    "news:bc41e9aedfbfda6d",
-    "news:c88751b87adf1ce0",
-    "news:1ee26b037654d7fb",
-    "news:0794343395260320",
-    "news:105b475f0f3e5675",
     "news:832f1467db935a89",
     "news:967317790535b565",
     "news:5349a54b70d132b8",
@@ -675,92 +648,42 @@
     "news:68cea0c11e73ee09",
     "news:e163d20efb3912dc",
     "news:e82c5c0532b8d2c4",
-    "news:f7916b63b7206b76"
+    "news:f7916b63b7206b76",
+    "news:9a7fd4208246d584",
+    "news:df90ec6861eb2ee2",
+    "news:64cb0741b7661cd4",
+    "news:4186074c6c1644ae",
+    "news:8c3a66dd60aa4212",
+    "news:f8b61d5f1d03b865",
+    "news:7774555fc88b6795",
+    "news:d36e2faaa0548bcf",
+    "news:d5c359ec764d3dac",
+    "news:c193e123941a5d6f",
+    "news:3f946a5eaaaaf224",
+    "news:d644ab0065130f11",
+    "news:abdf4f94d469de3d",
+    "news:982f86277baeb43f",
+    "news:4468216be5be7f99",
+    "news:202a70e33c7d1f3b",
+    "news:bcbefeb46132bc42",
+    "news:cf3fa635e7568041",
+    "news:aac1ba1d80da3ad9",
+    "news:a81f158b1626c7a0",
+    "news:8c8ba1a756fac02b",
+    "news:8a37743f474be95d",
+    "news:93a78967819bd18d",
+    "news:74a0fd0d7b9725b7",
+    "news:c0987077d199137f",
+    "news:9dbd65f6bd8abeb7",
+    "news:dbdce1f64ab94cb7",
+    "news:317f9b0bf5dfc851",
+    "news:17f4763dbd3b52bc"
    ],
-   "last_success_at": "2026-12-31T10:06:17+00:00",
+   "last_success_at": "2026-12-31T17:52:44+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-31T10:06:17+00:00"
+   "last_new_item_at": "2026-12-31T17:52:44+00:00"
   }
  },
- "digest_queue": [
-  {
-   "text": "GALERIE: Do osudu veleslavínského zámku se vložilo ministerstvo kultury. Připadne památka Praze? | FOTO 7 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2gFBVV95cUxQcWo1NlE2VW16ZFYyMkdqb2tGOTgyVXFSVGJ1UTJkR0hnSGQ1ZW9zM1lGZER2OUE3enlzVVJLVnpLUEw3RXdEMGpvQW5jeHp3ZlpOSjNBeld3MXUzY0dycnBjLUdpbENSZFVGUThHTUpVdndGWjhqQTFmRnNVN29YalRldzRyWVJZTkhXYnp6OGZGM1R1ODYxbjd6QmdkSW0wVUJRWTMxbkNqRVkxTnl3dGJVLXpKYm9oLVR1U0JlTi1CbzFtc3daUHRQR1BlTUhXXzhFQ1J6YWREQQ?oc=5"
-  },
-  {
-   "text": "Praze došla trpělivost, opraví Libeňský most: „Na ministerstvo kultury nebudeme čekat,“ říká Dolínek - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi6AFBVV95cUxOR2l3M1diSHRUc2xkWm9pc1BLTVZlVzVqYzAzR2FnMmhYZDByWnQ2YjJjUnQxclllNHZLRFRBbElaS3M1ai1Ea1hHZW8yUHlUT2g1eEtGSDdrSmZwVy1idEZINzNMdU9nVlF3QWQxMUNYcV9aZS01QUxwS214SkVfZ0xRaGc5U25zQmZfSG5XcF9FSzdCV2JKYzloRXZyU0c0b3hPc3BkVkhrX01wRDVodnl1YnM4WmVzS0xSSUctUTE3c2dSdXBYR05VMHFobjMzMk9kSWhmM3lMWEU4MGN4QTE0SlhGZ3FS?oc=5"
-  },
-  {
-   "text": "GALERIE: Zeman vzkázal do Varů: „Snobská sebranka a nadlidi.“ Odložení roušek prošetřuje hygiena | FOTO 20 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3AFBVV95cUxNR2QtZ0p0N1ZwMEdGMUxXZ0kxd1Y0WGppTTI3bFVPcE5rZjlOSjF1QWhDRXI1OVViUTFUMXpOV3QtMllURzNPMDBralpmOFlKSjdzd1BxNzRqOHFJN1NyS0hSSTA0dGhIM09jSzIzcnB4VzJsM1FKYVllTTlIeTZnbk5MSThXeE1samRlLWdvQVNBby1FdkV5c2hNMTFKckhvNHl4QnFxY0pkemNrYWRwaEhlRjVTdkZFa2hjQ1k1MFRSZHN3Sm83VFVwQlczNUh1d2Zvem9vekV2SE1H?oc=5"
-  },
-  {
-   "text": "GALERIE: Forman, Zaoralová i Ajvaz: Zaorálek udělil ceny osobnostem české kultury | FOTO 46 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixwFBVV95cUxOUElLT2JqVFVFMG1FanI4LW40WUV6OHFvR3M3N0RDZEpabWduRl9lVE9sUVdveEFDVERNbWw2TUVoaGFNZTBVYk5JTXdxb09Bb1NpWnY1alZBcVdMSWpPRFlKaUs5TTJuUjlGRmd5bDh2MVh6dGU3UGdmSnFvQlE0QS1FSkcxS0lmRkRiRF9sNWdZM0VmdTBNTG5TTUJhMHhXaExKUzRzUGtFOXZfX3VTNXRaanRPZjJCalZ4VERrRjkzbmdDcVRB?oc=5"
-  },
-  {
-   "text": "Desetimilionové škody po požáru v Museu Kampa: Zůstává zavřené, ministerstvo kultury mu přidá miliony - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi7gFBVV95cUxNVDh1OHU0UF9qOUhjUGFLQ19TQ1pCbnZVeVhoOVRJUWt0djc4cVJON1FCcmNNTFp4ekxsMU1LR2dXTnpNN2x6LW9ral9veVB3eHdwMVRsb2QwdXdwcnY2VXRSMGhGRWNhc3ROQXJvXzlpMURPcHBTdGRUQUJJX2dCZm1PQ3NaM2JSbUFJa0FpQTJjaWt0dVFUUVd1TWtNRFI4UElYRjhidWNDTW1QQlJ6eC1TYWZoT0dNUUE1Q2IwQzJrV2Y0LTRCWTFiLVdCZ05TRnMzcTZhSzVoRmJrYzVUTERzS2Jfd05RM3VJMDFR?oc=5"
-  },
-  {
-   "text": "Klempíř uklidňuje kulturní svět. Muzea Smetany a Dvořáka zůstanou zachována - Pražský deník\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitAFBVV95cUxQaXBGZXRDUDhCeXI4eExta3pBVjZvTDA3RHoxSUtYWF81bkxtbFpRUW9vZW40bkhkMXYzQUpIOVpTbzYxa0htMHRKdG9ZNnZLX1ZmT0FRbTJzMWdzeVlZQ3BNZzI0bWNLZmdZZThsVURrVVdCUGdXNGtTaVZfZEJxSk55U2laQVJJM2NFZXUtUDZDaTl5QUtQWDdwaFJuS0FURHlTT29JZ1JJejZCSFBEY29sSXE?oc=5"
-  },
-  {
-   "text": "GALERIE: Ložisko koronaviru na Vysočině a Zaorálek v karanténě: Lidé znovu nasadili roušky | FOTO 17 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi1AFBVV95cUxQdzh4NHJsYUhvUllYcGFpUEhjZjBELVk5QlI5UFVzZExCVjBneDM5ZndYdEVoMU5iTmtMSkdvRE1RRndHN19KZXlXTlQyTmljUUY3Rm5nNlVkTWF6aVdfUzhSbGNWRnFSUWdWSUJYT0ZRVXNEXzZvY25uelRPQ2d3RFNueGVBVFNJWDMwS1ZOVnBVYmpaTC1VdWVmUVR6US1pRERVMGpOeXFETXdyZzZSbnAxYWxpWHptRmxucjYzNUtmdVZwemhTc2t5QW9rU09QdlRBdg?oc=5"
-  },
-  {
-   "text": "„Rozkaz zněl jasně: Dvě dávky!“ Nechci ministra kultury, který lže. Nechci ministra, který boří. - Médium.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi1AFBVV95cUxNRElkdDRTVVBVdENBZVNKeUdkZ1BDelNMZnRrZWdmRzcyQkV6OEJOLUtoQm9kRWdoQVR5ZnNtLVNkX2pVbWxsandUdzJKZThyMWpDM2IzTHN0dy1oalI1ZE81SU10eEVuSF9ZaXhzYTRua3YzWE5zQzJYMTljWXhOcFlVd1BUQldKZXdrWHVPVGRHZmJjUnpKYXE0OUdHcUpoQThtY2NDR19zZ19zekVVeklmaFVmbWpSSlVXREIwZE5xY0l1aGN6ZmcxTHFuUlB5SVVvag?oc=5"
-  },
-  {
-   "text": "GALERIE: Vyhořelá Kampa se o víkendu opět otevře. Opravy muzea ale potrvají několik měsíců | FOTO 11 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi1AFBVV95cUxQTnJFMU5STXFxOTF2SVdFN1BQcGpyaUpIZnVfSUpYdjN3cXZMOEFQS3VYRGFwU1FvRFhoclRPOUlhTzROM1R6a0d1bUJwWElVMjllODBkVHFuTTN3R09oVVpId2FvUWNkeXdkNWE0NHhlY1BYRUNtWU9nRjVyX2xDcWlrX0p6dkpxdmxIQnRSQ25JOHZGUmRoS0tkU2FxVzJPWTNtVjRCQ3BxNlNSLUdQekxpbzlIeXl3MkRqMEw5amVQYzdsbk5VeGdWYldNQl9KODR1YQ?oc=5"
-  },
-  {
-   "text": "GALERIE: Zeman vzkázal do Varů: „Snobská sebranka a nadlidi.“ Odložení roušek prošetřuje hygiena | FOTO 50 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3AFBVV95cUxOQWRoZmdMekpMVk1kSVc1a3FoVFlFYWJzcGI3eUdwWHRpZU9MaWdrYV93XzlPLTdCS25MR3E1UnRZeUhVNkhVTE1Ia2ZYYnNDZkNMOTVqSFdidkttV19QNlFfelRob3V3VTdYU0hUa2g0QkNIVmwySWxEQlF3azVkaFJPNDVDVGNnZkt2X29Pa3JScjhLaUlQSUV6U0JTYUYyMGc0Q2J2a2JxQ2xoRURGVjY3b1lKOVI3UVFlbTF2SDhZS3VYR1M1WGhjaktfR2JXbG9USmZPbm0xV2Ey?oc=5"
-  },
-  {
-   "text": "GALERIE: Národní muzeum v zoufalém stavu: Stavaři převzali klíč a začnou s miliardovou opravou | FOTO 2 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2AFBVV95cUxPbmg5c1cySWs5OTNGU1RZY3VxdHJDQldWY2VlYlgwS2R2S2hjX2RGUzk5RnZueGhDY0dkb2h4NF9PRXoxX25OMnhvcjlFVUdrOHJHc0hZaVJmY09ReGJCS2RKZ1hBT2RJcmxwSHBkODg0NjRTOGdZMUhfMmprTWVhYVdETk96M2NQV0N3NjA1aGNmYkdwZUxZb3VCTzg0aEdnbEhXNWQ1YmtrRmVfT3ZsR20temdYdnNWVms1MWtLRXNfbU0zbG1hdEJZdDdTd2hCRl9Za0xxT2s?oc=5"
-  },
-  {
-   "text": "GALERIE: Komentář: Skončeme tu státní hanbu. Brady metál od Zemana už dávno dostal | FOTO 2 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixwFBVV95cUxNVDBOMmVoSDdlSG5HNjBXUnNuZm9rSzlSS0U4dmN1RGZmT0IxTmQ3bGNKcWRkLV9OOW11UzRQUFFJVjJXSWplMWxaeGRJWlFXWldTa2I0NzdaTnE3TDRoVlJFcDVjQTFCbTE3N3ZwaFVxdlNURWl5dFp1ZXMwUUNydWVTd3E5NjZhbVc0eWNJVlZrZFpaT0lRUlo3ZnRhMUJ0NS1PNWtfM090Tl9nUUk2M1QzZmpITWtoeTBwcWpoaXZtMXNMMG9z?oc=5"
-  },
-  {
-   "text": "„Komunisti jsou ostuda Česka.“ Herman a spol. uctili hrdiny, co jim vzdorovali - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiygFBVV95cUxOYWEydjZYd1V5MndHQ1JJUVk1a3kxRjJBRk1NbUFFR2ZpYzBuRHk1cEJBazNVS0E3NURocno4bkw0TGJlbU4wamZHRC1UUmU5VjZfV0RkeTMyOXAyS0J4Q3ZSVUFYVkFPOUhXQmY1ckRXMS1kbUFQTDZEcFUxOC16N3RIempuZHFZYmxWWnUtSXVfZnFwTjd5WXJwcFZ1VUJJeXlBSlBkSnZPSHNkQ1RkZFNoemh0eHQ4dlJfQlRqb2t1dWJvclZPOFp3?oc=5"
-  },
-  {
-   "text": "Několik fotografií z Národní tiskové a nakladatelské konference 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijwFBVV95cUxQd0RtNmVwcEJUS01FQ3U2MnNOMk9oRE5DeVZfX21uWnpmdWNnRDJnYVE0N044NlVOR3pQVHM0YTVJMVBiUV9Rd1E3UUVCUWhGV2s1OWNfLXV2TGRIS2pucm5PTlY5MW9NRXd0ZFpWajdORXdXREZUdXFyZE9fZ01LUDBnLVdBdnpzRnpRUlR3MA?oc=5"
-  },
-  {
-   "text": "Využití kulturních výhod k podpoře cestovního ruchu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMif0FVX3lxTFBDdmt1STJkOEo1YW10OWt0a3V0anJ2SWRTa3lVTnFDdDdCeFRnUmhrdkl3VXZBUUNXamp0R0JlWGRFYzI4SlhYNzdJMFliUnlaNWtzdVpmSlo3NFpYVnRXcGxNbThJVXB6UFI1WW9DUzhGTkwtZFc3M0RlQVNjWlE?oc=5"
-  },
-  {
-   "text": "Tisk hraje klíčovou roli v podpoře jednoty uvnitř strany a konsensu ve společnosti. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipgFBVV95cUxPMmVoaGRPRnZFdkVEeFp2d3VoVVJ0Z3hUNW1ZYnN3Ni14VjZCeEU5bHMyblByTDZYU1RtaWZURG9IQmtPVkNsdDM4QkZOajBGNjJ4SDc3MzNaVXlfekxMcnZ1eGxPLWFmNnRFRXdGSmhTcnJTc3MwYVNVLVQxZ21GaXVPZFpQVGZrdFhTUDVkek5JNG5RRVBBaW9IT1FkWjZEeXljcm53?oc=5"
-  },
-  {
-   "text": "Rozšiřování příležitostí stát se lidovým umělcem nebo zasloužilým umělcem. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMifkFVX3lxTFBKUGxPVmd2S3lNOVdBcm9XWFh6SFFRaDBIeS1PZDZIRTNOUlQ4TDJCWThpb042c0R6YnFyeUIxbDh5V3QwQkRHNV9jMWpoNVRYa3dqcFI3U2hkMG1jbURHdmRQYTJXREMwOHk4ZlpKMjIxQ0ZUUmV3VFk1SDkwQQ?oc=5"
-  },
-  {
-   "text": "Národní konference o tisku a publikování v roce 2026 se zúčastnily stovky delegátů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikgFBVV95cUxPcGNYOTA0cVluYk5ySElRWFd4eDh1Y0VOUVBxTFNRS2FhZG0wR0h4T2FNLTJldmhKZFgxMnZCVlpzSDJZMS1XTjNxcEFLQ0Z5LVI4TTd4OGlwQmNzYXFXZmRJUTdWcWQtWHNMYkN3WGYxY05FdWFCVHpQT3NWV1g3ek1DMDhfRjR4c3VpdWpvQmNKdw?oc=5"
-  },
-  {
-   "text": "Souhrn aktualit o aktivitách v sektoru kultury, sportu a cestovního ruchu k 30. prosinci 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimgFBVV95cUxPZ0lNQUx6Zl9UelJCMFdGaXFnbGl6T2h1SzZ3V3FpYzRfYy1CQlJXd3A4MF9KcEIwV0xCbm5laG5Gd2dheGRIM09NZlZRWWlLS0tkY0t5dDNvWTVmVF9JQnBEbTlyRDNEWUZlRUswUFJwY3FuZnNvck9yRDNockNuTVZFUmF6cncxbXdLa2FxZTUtUkhsNkRwczR3?oc=5"
-  },
-  {
-   "text": "Zjišťuji názory na systém odškodnění pro tři osoby, které před 32 lety odevzdaly starobylé bronzové bubny. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMingFBVV95cUxQNVdGcFVvMkRqT2ZWdXR1ejMxcW0wQmxTTnZIS1pPU3hmRHBTbUxRWXROZUpXQ0xQcFlGWHhoTXpZeldiLVpGcWVkT1FxbExOQVc5bVd1M1BTbk5kbHM3LVdOMVdVZjRTOWdlOG40WUdpNlZweXI3ZXBBWlc0dk4tRUppQmhzLWdPVnRiX0tzS3lCcWJmcTNzTk0wS3hNdw?oc=5"
-  },
-  {
-   "text": "Podpora bezpečných, civilizovaných a nekuřáckých obytných prostor. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikwFBVV95cUxQVjJlMFNJUmYySXhQUzcyMG55eDZydndrVDhKVjBTSWYwX0toZm16YmtjQW85ZUlDLVJ4U1VocDZQSkdlOW8weERCWVdlZWdKMVNUSnJqMGY0elQtVDB1VDVla24yRnpVWDdSY2ZfNlJ1cTdYek1KV0hOUndKSDg2Q3NHTEtmRzJDWmFFbkFia3VIVmM?oc=5"
-  },
-  {
-   "text": "Koordinovat vzdělávání, rehabilitaci vězňů a podporu jejich opětovného začlenění do společnosti. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimgFBVV95cUxNUEtPd2l5a0JTTHFMc1NiM2NyWTIyNVo0VGphMnpzVEJoQko5ell4V1R2MDdCZHcyQnptTUJldXVBMmJGWno1aDBuODVmcERoNHRRdWVlaVJGeXNzLW8xR3U0TzhrM2ZfaEZOeGJib2ttcmxMLVVoU18xMndXc1Q0WUdLWGI3ME55MVdiVk9CdVM1eFFseVpwZ0hB?oc=5"
-  },
-  {
-   "text": "Ho Či Minovo Město zvažuje opatření k „blokování rádiových signálů“. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMibkFVX3lxTE5Da1pvdmhkZTREdzE1dDlkVWRhdHlnUGExVFEtSS1FOVZVaXdxVHdfVUhvdTJKckF4V21HVTlLRGtrOTZUclNTa3o1Wnc3YlBEQ0dKZnNxWFltb0hWRUJjLTBON0x4WFpMNkhjY1lR?oc=5"
-  },
-  {
-   "text": "Hanoj ​​podporuje budování zdravého kulturního prostředí od místní úrovně. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMikgFBVV95cUxNc3RlQ1JJYzVvN1RpMkFIaXgxSUtyek1VdVdvM2lIU1ZRZzBoZXZvQjhSWHd1ck8tT0RPTm5Nb1cxWkU2dkZrb2I2TTRDTm5rUG43cjFPZm5xY3Q5d0kwOElrSGFESDU3RzBneWJQeGFZdFF0ZXo3UHdsY3B2TGl5emRrTXlVVklCOVlsMDh2WDVHZw?oc=5"
-  },
-  {
-   "text": "Hanoj ​​představuje 5 produktů zdravotní a turistické péče. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijgFBVV95cUxQNDU4aF9fMVhyRnkyTVBYRjU5UEV0MmhseTJtTDBMRlJCaXIzU3AxeVY1WWlrWVhRYlBzemFET0R4Zk9RUENkT3ctYXQ3RG1uZlhZdEp0RjBnREVRbnkxRVBKbHpfRk1Kam1OZGdJOHhXMEprbnpaWU1aZlo3Mk44R2dUY1BUQnIwUDF6b29B?oc=5"
-  },
-  {
-   "text": "Prostřednictvím sady pro identitu turistické značky provincie Vinh Long - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiiwFBVV95cUxONFJpSF9IejlQaUxjYU9SWVlOLXkyRWdqbklnNVlDY0NwLTRrN205blRSYlNpR3BtWHMyTHJnVURSV0ZwNWd5SV82TDRESmc1eklUdlFsUG5uU0poVEt0LVk4YzJxbHJFdkx3RFgzRlQwN2VUa2pyYmVVZWc2dVFBRkotSnUycUNRRFZZ?oc=5"
-  }
- ],
- "last_digest_date": "2026-12-30"
+ "digest_queue": [],
+ "last_digest_date": "2026-12-31"
 }
