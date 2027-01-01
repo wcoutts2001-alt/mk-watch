@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2027-01-01T03:47:27+00:00",
+   "last_success_at": "2027-01-01T12:06:04+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -161,7 +161,7 @@
     "instagram:a4901e59e6399ce2",
     "instagram:50ab41586010054c"
    ],
-   "last_success_at": "2027-01-01T03:47:27+00:00",
+   "last_success_at": "2027-01-01T12:06:04+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-29T12:16:22+00:00"
   },
@@ -169,24 +169,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2027-01-01T03:47:27+00:00",
+   "last_success_at": "2027-01-01T12:06:04+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:550c2083a133dd3a",
-    "news:dc9c735a34f4143f",
-    "news:8d0b51f3ef0c277a",
-    "news:3e395e4cd4de1064",
-    "news:f3b35b548a614e3b",
-    "news:f42b5420a6c512ff",
-    "news:374ff96087c822a5",
-    "news:d3ea93e9acce354f",
-    "news:f9600ee8650206ff",
-    "news:51709bdf0019565a",
-    "news:53341fc979db5ae6",
     "news:62c6746f30154a72",
     "news:3dd2949ba37446e6",
     "news:03ae30407f59603a",
@@ -675,11 +664,22 @@
     "news:390e4a318aaa65ae",
     "news:33592e75d8a31657",
     "news:ce454cede3451afe",
-    "news:18657c1bdb1dd14b"
+    "news:18657c1bdb1dd14b",
+    "news:1b84f7b8421fed86",
+    "news:60bc06a404ad7a74",
+    "news:461ad1ca9d57ac16",
+    "news:9f2e8d6dc9b0622c",
+    "news:8f2b64c4c4e2a4ad",
+    "news:8f3247229a46f9d1",
+    "news:5b00d82c8ccaa1e8",
+    "news:4e1c182c1fec8219",
+    "news:7d0fc7c7495e17b5",
+    "news:6c208780b37a9f44",
+    "news:a666eedb7431185d"
    ],
-   "last_success_at": "2027-01-01T03:47:27+00:00",
+   "last_success_at": "2027-01-01T12:06:04+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2027-01-01T03:47:27+00:00"
+   "last_new_item_at": "2027-01-01T12:06:04+00:00"
   }
  },
  "digest_queue": [
@@ -718,6 +718,39 @@
   },
   {
    "text": "Jihokorejské esporty zapleteny do skandálu, ministr musí zasáhnout. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMigwFBVV95cUxQMFI3S0lXYnRWeG04VDRRcTZrQ3hOeG5hQXpKb0NnSllQMndpNU9nRURkNVU4SF9MNUc5ZGNIclF4eVBGWjVaVEJNYWk5WGd1NVJRQUFtUVB1eXJ1UFRzMk9vamd5VF9OUHVpUjhIS3JxT2lLbjRkRzBnckF5cUhJcjBJOA?oc=5"
+  },
+  {
+   "text": "GALERIE: Po vraždě novináře skončil na Slovensku ministr, Ficova kráska i tajemník | FOTO 19 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiygFBVV95cUxPMjRvY3lsNGYzTUNEb2pDUnRITXpHRjVlRnd4ckVSUWlKTk1EWUp6VXVtRWV0eDU4M0FIWnVvdnQ0ZDliclhXMDJLQkx2NjhyLS1ITWVQSHQzQ19GUGVodW51Z3pkdFp5WlBRU2U4Y1kwaEtqUWxzemxvVnFXUEJkaVZURElnbHBzTXVzSm5GQi1QZmYtYjNXeFpUMjFkX3JBeXNQcVAteGhNMUNnNXBkWW41Yzh3S0Nad0ljejZwX05iRGhWdDVSNWtB?oc=5"
+  },
+  {
+   "text": "To byl zase týden 177: V novoročním projevu Petr Pavel vzpomíná na největší fiaska české vlády - Extra.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMivAFBVV95cUxOZHhBYjdINldacF9NeXQ5cXhXNFVfbzh0Tmp5ZlZSN0FydHVHZlFwZm1uWlg4NlpBdTMwNDE1Q29idlF0NDhXTTl1UFJVNFh2VEFUV1B5M18wbWJrSlEtUzlnZWlDdk5wSGtVNWhhVE9RblYzT1JYQ0pTSl9Va2Q5eEI5NGdNZFlLRy1IbGxSWDdrRHNNTEJabUIwYXhaZFdzeWxOYkc2Tk1mYWtoY0NwWmlxTjJBZl8wdnc3Xw?oc=5"
+  },
+  {
+   "text": "GALERIE: Vyhořelá Kampa se o víkendu opět otevře. Opravy muzea ale potrvají několik měsíců | FOTO 7 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi0wFBVV95cUxPOVhFV05YYXVaNXZQVVB3OFJFcThJZFk4S2Rtem9Db2t1b2tmQWxMZzIxcHpZVkFzamp0R2lXQUp5NV9ZWlFvaTVDM0hYVk9WUU52amlpX2xNM2R5SWxGUFpDY0ZIU3J6QnlMcXFtbU9LRGt0d0hXOHdZS0FBX3FmMGd3eDJXcnJMall6NUZmd2hPc1BGUV9BbVZRTjc5a1ZVdG5HeFFMai12LU1FTzJnSnJ0Z1VERHhuSDAwcHRSdDh3RFBXNGFvQUgxUGlVdGdwaldZ?oc=5"
+  },
+  {
+   "text": "GALERIE: Politici míří na sudetský sjezd: Přijede Bělobrádek i Herman | FOTO 7 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxNanVkakcyQk04QmxlektraWQxNEJTTWNtX1UxeThkUUZxclpYRm1HdUktaTdkODBwNGRzV3R2c3JzSVZNdWd3V01lY2N2MzN1dXRDa01SajBNeEgwVllibE9fc1F0WjVIOWdSbV9NMVd6cXl1YlppM1h6THczOWlGR3VhWm9WLWhjR014TG5LSm0zUkVrNXBrOUtsUm8tYlRqYWgydzBLZlZzakRhS2lBdG16LWpqeEE?oc=5"
+  },
+  {
+   "text": "GALERIE: Hrzánský palác zpřístupní lidem: Bydlel v něm prezident Masaryk nebo stavitel svatovítské katedrály | FOTO 7 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi7AFBVV95cUxPS0VpOWxLZkF2Q1JIaXQ1bG9Sb1lRZ3o1d19naWl2OG5LTlItSFhpTU5LaHdWZG82R2oySGpjbElZZmxmNDQzVmg5NUJYOTRBekNQZmFfQU1pNTZJdUtUVWhfNmY5a0NfY2hKMl83ajZiMFJ4ZGZfLUVLUGlOVGhLc29hLTlYMGgzWkdsNW9sR0FGVDdfRUpQYXZ4QWZhWWIzSWl6cDlFeXJ4S0ZueFlpUGZnQkpfdTJPUktIMnQ2bG9HdFpKay00R0ttelBMb1NvZDliTElycXhQX1gzS3docndVZHc5T1FsMXUzdg?oc=5"
+  },
+  {
+   "text": "GALERIE: Pohled z helikoptéry: Plameny ničí Národní muzeum v Praze | FOTO 30 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitAFBVV95cUxQbTU1b2RnbU5BRGVNM1AzNHpGR1FOaFRSZXoxY1VtME5lbmJ3bjltOTI2Z25WakZ2NWhoeUtJY0VMZkMwMGpJT01DNW1kYmp0Y19OUE93N0NreVhKVXNVNXBRN3NYaWdCZmlhMGVJZjZweTlZeE9mWlVGX2hIUHpOaTdPbjJZRzBhXzBBN2l5dDIxWHpEdTYxSUwzYW1MUFA5a3ZQWFpmWTd6MmtWUS1mZkJ5dGM?oc=5"
+  },
+  {
+   "text": "Hanoj ​​si klade za cíl v roce 2027 přivítat 10,2 milionu zahraničních turistů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimgFBVV95cUxPOE01SjJXd3FBdTIySEZPZFl2ZXVvT0thSnpPMTdoRk4zMXV0djk3RzFvUFpoQ1E2bFJ3cHpGaDQ2eEQxd3lpTF9wS1NrbDBwd2ZDMDRibXhUbHFCSXdUVDJCeE5GQ3pFbF9VcDRSOEFzN2dPeEZsU3ZsdVp2TnQ2Y0lqeW5KM29OakJzVzBFWmN0OFJWcV94RTNn?oc=5"
+  },
+  {
+   "text": "„Rekordy“, které zanechaly stopu na Vietnam Creative Advertising Awards 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMinwFBVV95cUxPdEFGbXlneUFablpGUzlFMnZvUVN2a1d4QUxpTmdfWE5ocE9HQVEzeG9wMnA3d0lYQmVJcmZWUzF5bGF0OXRJMjJ4c2VLeGg0R0FHM1M3OW5QRzVmNnZUaDQ2RGJ1bS1WTlZXNGx1cktWSlZxWU13eHFFLWNWTVJsU2dwaldseTZhWWlkUnlQc3Eyc0lyTjBISnJmbEU1YVU?oc=5"
+  },
+  {
+   "text": "Letiště Da Nang je na začátku roku plné turistů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMihwFBVV95cUxPd1YxazY4Q3BRaXlPd2N1YnR2WWV3RFo4VmdKZmJNMEp4R0Njdk1KTXdkX01qdW04ODFOMUVnQzNRd2p0ZmZPTEdIdWFNMGsyTU95WTdGVkM1cW9hME5CYXpmQ1N6WkZqWlVXS0ZWRm1yQzUycGRSRWtfeThuV2d5azg0NHlYeGs?oc=5"
+  },
+  {
+   "text": "Ho Či Minovo Město přivítá turisty začátkem roku 2027 na letišti Tan Son Nhat a ostrově Con Dao. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiiwFBVV95cUxORHc4b3UwR1lua0RndkJIRmgyTnh1T3UwQVE2MTB4RnBZOTlzZVktdEpxZnc2OU9tQTljTGRucENiMXpfOG5tWVpDLWFGUGFoRTE4NjA2QXlqT3dNNFJrdEp6MkV3aDd6SHAyaTZuT2dRMHJJRXcyWW9Ua043VFByQ3MxN2RlTjZpbjZJ?oc=5"
+  },
+  {
+   "text": "Začátkem roku 2027 přivítá Vinh Long téměř 70 zahraničních turistů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijwFBVV95cUxNQW5HeG5NSWdXd0RBOGd1RGtSc1o3OXNXRkwtaXJrSTdsaWZyZ01PUDJmMUZPVVU2XzV3aFdZbk53Q1Q1bDZKWERldTI0VU5OS0dGRUZnYVY2aXJIdTNqblBpRnFYUGthVXZjMk0xWHFRZ2RPdDV5SUlHczBHWGFRaWs3R083UzJuLXdwY0JfSQ?oc=5"
   }
  ],
  "last_digest_date": "2026-12-31"
