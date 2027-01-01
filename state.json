@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2026-12-31T23:04:40+00:00",
+   "last_success_at": "2027-01-01T03:47:27+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -161,7 +161,7 @@
     "instagram:a4901e59e6399ce2",
     "instagram:50ab41586010054c"
    ],
-   "last_success_at": "2026-12-31T23:04:40+00:00",
+   "last_success_at": "2027-01-01T03:47:27+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-29T12:16:22+00:00"
   },
@@ -169,21 +169,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2026-12-31T23:04:40+00:00",
+   "last_success_at": "2027-01-01T03:47:27+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:34110b7ac4946ed0",
-    "news:2cd568d7c3e4899f",
-    "news:95c29ce77181ea5a",
-    "news:586090bb601137c8",
-    "news:c32a2bc93738356f",
-    "news:88031081b5f0e5a4",
-    "news:a6fe2a1b273d91b5",
-    "news:ce1d2c5dd7c08d79",
     "news:550c2083a133dd3a",
     "news:dc9c735a34f4143f",
     "news:8d0b51f3ef0c277a",
@@ -675,11 +667,19 @@
     "news:695f441bc459befd",
     "news:a0b3657b64e86e24",
     "news:972ca5a65aa6bacc",
-    "news:c355b80906234de2"
+    "news:c355b80906234de2",
+    "news:17b1a8b6425dbb33",
+    "news:9216300eefd65524",
+    "news:a7a81c4a7f83ae5d",
+    "news:9299173a434abd4c",
+    "news:390e4a318aaa65ae",
+    "news:33592e75d8a31657",
+    "news:ce454cede3451afe",
+    "news:18657c1bdb1dd14b"
    ],
-   "last_success_at": "2026-12-31T23:04:40+00:00",
+   "last_success_at": "2027-01-01T03:47:27+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2026-12-31T23:04:40+00:00"
+   "last_new_item_at": "2027-01-01T03:47:27+00:00"
   }
  },
  "digest_queue": [
@@ -697,6 +697,27 @@
   },
   {
    "text": "GALERIE: Zeman přeživšímu holocaustu medaili nedá. Vynahradí mu to olomoucká univerzita? | FOTO 19 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ08xX3dSSVRrMXRYcjB2QS1IbEx0QzdlOExNWXhkRnc2X2RKY2ZRanRoeVVSNG5MOV9ySEdCVFdUcjVLcXdjS21fN0NlcWZyaDRUNGlUUE1EdXlWUnF2VmRwYkVUa2xpVTZVSUh0czkwTkxGVk9CLWk0V3lKem8xUjhUV1RJYl9wUTZacVlpQUs5T3UtOUpER0lROEM0TWd2M3BEeU5VSVlEWDk4aVdaU1lNRUxuZzdqVnJRbmk1NVNFb0I1TU54S202c0t3MnNZ?oc=5"
+  },
+  {
+   "text": "Praze došla trpělivost, opraví Libeňský most: „Na ministerstvo kultury nebudeme čekat,“ říká Dolínek - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi6AFBVV95cUxORXp5eWpYbmx6aC1kZzJnVWxMbVFwb3J0blJYdFFINTJNLVlzSXd6UG1xME5PdkRlaXF6ZXRINFlYSUZ5TThnaF9kcWJQQkNxLW1Qblh0dGdMSFAwT01VcXhaMHpFZjlsYUYtR0tNUzVzMjNvZk9sS0xmTDc4elV1bXBaaGxjUDZaZXIzcS0wVndIUFhZRVA4dGZXQm1KdjFBMnZCS1NjLVpVQWhIU2x4eFV6eEQ3YVA2NVdPNXY1Y2dzV1VCa2lYV0F2MGhmWFZVM21mVFBLbDBKV0xyZ2lIcHhuSncxRXo1?oc=5"
+  },
+  {
+   "text": "GALERIE: Forman, Zaoralová i Ajvaz: Zaorálek udělil ceny osobnostem české kultury | FOTO 7 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixgFBVV95cUxQQjZaZHhxTkpxeXFzSEtUN0w3bmNVczFmdXg0RTNYbjhycXJ2UVRBamxqWEpBVlhrdEMyMGNUZXZxVWFPc2dVbW5XNjh6RlBkTzB3aEswUmlabnlZbUNrb2VhS3B3WTVuR3Y2WldRbWkzWUptaE9MdnBsa21jRzRicXFjeUVvR2pSQ3l0UFUtaXIwZkhkT1ZMQ29HT1ljTWNXT21nSGlMYjBaZTZlLTFkb3AyQ211RDFQVEw2NWNkMFhKMlRHY0E?oc=5"
+  },
+  {
+   "text": "GALERIE: Zeman vzkázal do Varů: „Snobská sebranka a nadlidi.“ Odložení roušek prošetřuje hygiena | FOTO 21 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3AFBVV95cUxOeTVxdU0tRnJ4dnlyYkVlQ3ZFRDU4ME1xUkJfUDd0X1REaHJxYUIwd1hIQ2dCSmR6OFd3Y3BjUzlNcVZpSGxnZkhoS2o4N21IOGUwdlpmdDVOWjhjc2RxLXQxcmVlWEhkM0psZ3dHbmlHSmZ4MjRJRWp1UXQzdnM1UHp6QkZSZG5WdlNHNGNsaWR5ZDFGRDNGUGJncmVvc3plQWhFcW1FQmdhcmh0MndKM0hGMGg0UGZlZnR2M1cxLWp1RktGZW43bXZ1ZXZ6MndvVFVsRXFQVGRSM2tu?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury, sportu a cestovního ruchu navrhlo na Národní tiskové a publikační konferenci v roce 2026 proveditelná řešení. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirwFBVV95cUxQSkRuZ3BiSmYtTE9ScVNWQjdRQjJtXzR1VTMzVlpMSUZYVXQ2MGY2dUtFd0lSelFmTmFyUHhVSnV0bEpseEh6T0VpNV8zSDNURkxSaHBtaWZ4SVhJSWMxRXZVZnRoU3BvUmhUa1FCcGVzVC1zRTdwT0lCTktPUjdEYzd5OXBVNzBZejQwQzQ4MWI3SFJXejVIbnhmOFhfZDkyVFJWU0hHNWpOMUY3UThB?oc=5"
+  },
+  {
+   "text": "GALERIE: Zeman přeživšímu holocaustu medaili nedá. Vynahradí mu to olomoucká univerzita? | FOTO 3 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizwFBVV95cUxQWGtnTW9nMzFobkVFQ2t2dmg4MllIdGZVYmJGVFJzc0ZBVk1MdWpaZmR5NlR1bV9SVHpKbWdOX2F3QnI2bUJXeVRQNGFBVlY0WmVIZC1Wc2pkaWlKTkprMDdaSHpINEdnM2hiM3Q5Y1l5RGFqMTNPYWQxU1BrRHNwOUxvaHZqc093T0lFZFZiYXpjWWttd2pCYTE0a3FVbzF3dGVqdVFFdU5hNm40S2VlTlhaWVhscFRWUzdBVmFQbThkT3FqN01lVjlJRUZXcDQ?oc=5"
+  },
+  {
+   "text": "Několik fotografií z celostátní konference shrnující práci propagandistického oddělení v roce 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMinwFBVV95cUxPcVE4NWdHNGVnVmFrQ3F2bVZPMDI0MHd5VEEyOVp6RHcwQm5pTFgtMDFwMGV4M09mWVBtRmNRaS1YSUNkbV9SLUh2TERiOTRTZGw1amxWQlhXblZLWTJzelNQMG1KbUZVWkFIeVdZaXItX0toUTcwYThNS1RfZzY3aUlzY1oyLXI3bF9ETVc2SHVCZHY2eVFlWG1KY2tWREU?oc=5"
+  },
+  {
+   "text": "Jihokorejské esporty zapleteny do skandálu, ministr musí zasáhnout. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMigwFBVV95cUxQMFI3S0lXYnRWeG04VDRRcTZrQ3hOeG5hQXpKb0NnSllQMndpNU9nRURkNVU4SF9MNUc5ZGNIclF4eVBGWjVaVEJNYWk5WGd1NVJRQUFtUVB1eXJ1UFRzMk9vamd5VF9OUHVpUjhIS3JxT2lLbjRkRzBnckF5cUhJcjBJOA?oc=5"
   }
  ],
  "last_digest_date": "2026-12-31"
