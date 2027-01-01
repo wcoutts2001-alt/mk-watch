@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2027-01-01T12:06:04+00:00",
+   "last_success_at": "2027-01-01T19:48:50+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -161,7 +161,7 @@
     "instagram:a4901e59e6399ce2",
     "instagram:50ab41586010054c"
    ],
-   "last_success_at": "2027-01-01T12:06:04+00:00",
+   "last_success_at": "2027-01-01T19:48:50+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-29T12:16:22+00:00"
   },
@@ -169,25 +169,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2027-01-01T12:06:04+00:00",
+   "last_success_at": "2027-01-01T19:48:50+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:62c6746f30154a72",
-    "news:3dd2949ba37446e6",
-    "news:03ae30407f59603a",
-    "news:cbb5584fe486d3ed",
-    "news:b7377bcae48dc2fb",
-    "news:6476be5fb9a02d9a",
-    "news:d701f5053048056c",
-    "news:8e95cf9e4bf18e9b",
-    "news:a92af9fb259b9bf0",
-    "news:074b9ed11f936307",
-    "news:329aa1d48d2c2957",
-    "news:17466ef748812455",
     "news:21072a25b5cf7280",
     "news:3d150665f26921bf",
     "news:94307ad2abdb19df",
@@ -675,83 +663,25 @@
     "news:4e1c182c1fec8219",
     "news:7d0fc7c7495e17b5",
     "news:6c208780b37a9f44",
-    "news:a666eedb7431185d"
+    "news:a666eedb7431185d",
+    "news:a6ff3a798faa65b0",
+    "news:e2174e10ae8f931c",
+    "news:b5c3ceef1b7a64c5",
+    "news:ce90690373178dcc",
+    "news:7604f57b038119df",
+    "news:df58a1873e0c6cbe",
+    "news:a34c271a58dd9bea",
+    "news:7a20f36b16fbb750",
+    "news:281360ee7f1fe1de",
+    "news:6c9eae41ebe7639e",
+    "news:07c5c1cf0fb0162d",
+    "news:d80185832435bb22"
    ],
-   "last_success_at": "2027-01-01T12:06:04+00:00",
+   "last_success_at": "2027-01-01T19:48:50+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2027-01-01T12:06:04+00:00"
+   "last_new_item_at": "2027-01-01T19:48:50+00:00"
   }
  },
- "digest_queue": [
-  {
-   "text": "GALERIE: Do osudu veleslavínského zámku se vložilo ministerstvo kultury. Připadne památka Praze? | FOTO 10 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi2gFBVV95cUxOTV9QMmc5UVlOY0FPZElXQnZQTWhyNEU5WUU0dmdzN3ZTWUJWeVVMamxuWmp3aHlhYkZiNThReG9iaWtOYnNVVGJFMDZwNXctSXdINTNIVVUteE9JakhBUERjLW5ZbDJPMnhYVTBfRUtxYnQxVWVxcFdOcHQ4OEgtVG14VXV6THNSVkU4SDBGYTBvbXl2ZVZ4b05kWnRfUndsM0tfcUI3VU1EeW9xTGpsZXY4ZkhHYTlnM1QxMGFEcVJjdWFCMnhhTUZwVDg4cnBfS01DMEpRdWVBdw?oc=5"
-  },
-  {
-   "text": "Can Tho: Vernisáž výstavy „Zemědělské a rybářské nástroje – vzpomínky na říční region“ - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijgFBVV95cUxQeml3V3JRMWpxMFdlRmZMWWpXdWN2QW5nRGl1MFdkNWpDNVR4NnN6Q0Z0QTI4WjNUajVMOE1ocVBZRUNVQnVjRjBVSjd5dm02dE52a1FMNFphcF85WFR6S2x6N2pWUENvdTM3VWZaaUdHVU9XWTVCYV9yZ0JsRXFQRy1PaHMwazJfdERwdDdR?oc=5"
-  },
-  {
-   "text": "Každý šťastný jednotlivec a rodina přispívá k posílení pevných základů národa. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirgFBVV95cUxPaHZxM0FfNmZDQU9QV2VmN0VVYU1xREFCRGVwZFhDdDFPVC0xTzhqZWdHYVd4MV9VZzgyUGRlRmtld3VTWjFSSEdzcHpiUUxoNlJpM2NVNHhqQ1dIaFhVQzhnSVZrbENUd0ZjT0M5Q3ZKWDByakRKTUR3RWM4TGVxNjI3RTdFa0N2UFB0NmdQaTVESFdJczB3OEx3ekR5dkhKTHpHLTZwbmh1NUswLXc?oc=5"
-  },
-  {
-   "text": "Do státních muzeí půjdete zdarma každou první neděli v měsíci i v roce 2027 - Centrum.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMisgFBVV95cUxPQzQyejVrZ3NuN1o2SDR4U2RJZWVsRVYyYUNPdEJESUVIWGJnUHJObmNqckJ0Z1BCdEJ4NXYzU05SMVZYUG5lU0ZRc0tvLUcxVEZOOXMwZEFxS2t6ZG8xZUhZaUduamZLMTdKU0lwZURuV2lBSEFrQmVQQ3hlQkdhbXNMdmloV1hIWU1lTWFoOTlrSTA5ck9aVm1TUjBpcGdGT0hGWUlaaHowOG1DZGVhTkVn?oc=5"
-  },
-  {
-   "text": "GALERIE: Zeman přeživšímu holocaustu medaili nedá. Vynahradí mu to olomoucká univerzita? | FOTO 19 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ08xX3dSSVRrMXRYcjB2QS1IbEx0QzdlOExNWXhkRnc2X2RKY2ZRanRoeVVSNG5MOV9ySEdCVFdUcjVLcXdjS21fN0NlcWZyaDRUNGlUUE1EdXlWUnF2VmRwYkVUa2xpVTZVSUh0czkwTkxGVk9CLWk0V3lKem8xUjhUV1RJYl9wUTZacVlpQUs5T3UtOUpER0lROEM0TWd2M3BEeU5VSVlEWDk4aVdaU1lNRUxuZzdqVnJRbmk1NVNFb0I1TU54S202c0t3MnNZ?oc=5"
-  },
-  {
-   "text": "Praze došla trpělivost, opraví Libeňský most: „Na ministerstvo kultury nebudeme čekat,“ říká Dolínek - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi6AFBVV95cUxORXp5eWpYbmx6aC1kZzJnVWxMbVFwb3J0blJYdFFINTJNLVlzSXd6UG1xME5PdkRlaXF6ZXRINFlYSUZ5TThnaF9kcWJQQkNxLW1Qblh0dGdMSFAwT01VcXhaMHpFZjlsYUYtR0tNUzVzMjNvZk9sS0xmTDc4elV1bXBaaGxjUDZaZXIzcS0wVndIUFhZRVA4dGZXQm1KdjFBMnZCS1NjLVpVQWhIU2x4eFV6eEQ3YVA2NVdPNXY1Y2dzV1VCa2lYV0F2MGhmWFZVM21mVFBLbDBKV0xyZ2lIcHhuSncxRXo1?oc=5"
-  },
-  {
-   "text": "GALERIE: Forman, Zaoralová i Ajvaz: Zaorálek udělil ceny osobnostem české kultury | FOTO 7 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixgFBVV95cUxQQjZaZHhxTkpxeXFzSEtUN0w3bmNVczFmdXg0RTNYbjhycXJ2UVRBamxqWEpBVlhrdEMyMGNUZXZxVWFPc2dVbW5XNjh6RlBkTzB3aEswUmlabnlZbUNrb2VhS3B3WTVuR3Y2WldRbWkzWUptaE9MdnBsa21jRzRicXFjeUVvR2pSQ3l0UFUtaXIwZkhkT1ZMQ29HT1ljTWNXT21nSGlMYjBaZTZlLTFkb3AyQ211RDFQVEw2NWNkMFhKMlRHY0E?oc=5"
-  },
-  {
-   "text": "GALERIE: Zeman vzkázal do Varů: „Snobská sebranka a nadlidi.“ Odložení roušek prošetřuje hygiena | FOTO 21 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi3AFBVV95cUxOeTVxdU0tRnJ4dnlyYkVlQ3ZFRDU4ME1xUkJfUDd0X1REaHJxYUIwd1hIQ2dCSmR6OFd3Y3BjUzlNcVZpSGxnZkhoS2o4N21IOGUwdlpmdDVOWjhjc2RxLXQxcmVlWEhkM0psZ3dHbmlHSmZ4MjRJRWp1UXQzdnM1UHp6QkZSZG5WdlNHNGNsaWR5ZDFGRDNGUGJncmVvc3plQWhFcW1FQmdhcmh0MndKM0hGMGg0UGZlZnR2M1cxLWp1RktGZW43bXZ1ZXZ6MndvVFVsRXFQVGRSM2tu?oc=5"
-  },
-  {
-   "text": "Ministerstvo kultury, sportu a cestovního ruchu navrhlo na Národní tiskové a publikační konferenci v roce 2026 proveditelná řešení. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirwFBVV95cUxQSkRuZ3BiSmYtTE9ScVNWQjdRQjJtXzR1VTMzVlpMSUZYVXQ2MGY2dUtFd0lSelFmTmFyUHhVSnV0bEpseEh6T0VpNV8zSDNURkxSaHBtaWZ4SVhJSWMxRXZVZnRoU3BvUmhUa1FCcGVzVC1zRTdwT0lCTktPUjdEYzd5OXBVNzBZejQwQzQ4MWI3SFJXejVIbnhmOFhfZDkyVFJWU0hHNWpOMUY3UThB?oc=5"
-  },
-  {
-   "text": "GALERIE: Zeman přeživšímu holocaustu medaili nedá. Vynahradí mu to olomoucká univerzita? | FOTO 3 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizwFBVV95cUxQWGtnTW9nMzFobkVFQ2t2dmg4MllIdGZVYmJGVFJzc0ZBVk1MdWpaZmR5NlR1bV9SVHpKbWdOX2F3QnI2bUJXeVRQNGFBVlY0WmVIZC1Wc2pkaWlKTkprMDdaSHpINEdnM2hiM3Q5Y1l5RGFqMTNPYWQxU1BrRHNwOUxvaHZqc093T0lFZFZiYXpjWWttd2pCYTE0a3FVbzF3dGVqdVFFdU5hNm40S2VlTlhaWVhscFRWUzdBVmFQbThkT3FqN01lVjlJRUZXcDQ?oc=5"
-  },
-  {
-   "text": "Několik fotografií z celostátní konference shrnující práci propagandistického oddělení v roce 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMinwFBVV95cUxPcVE4NWdHNGVnVmFrQ3F2bVZPMDI0MHd5VEEyOVp6RHcwQm5pTFgtMDFwMGV4M09mWVBtRmNRaS1YSUNkbV9SLUh2TERiOTRTZGw1amxWQlhXblZLWTJzelNQMG1KbUZVWkFIeVdZaXItX0toUTcwYThNS1RfZzY3aUlzY1oyLXI3bF9ETVc2SHVCZHY2eVFlWG1KY2tWREU?oc=5"
-  },
-  {
-   "text": "Jihokorejské esporty zapleteny do skandálu, ministr musí zasáhnout. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMigwFBVV95cUxQMFI3S0lXYnRWeG04VDRRcTZrQ3hOeG5hQXpKb0NnSllQMndpNU9nRURkNVU4SF9MNUc5ZGNIclF4eVBGWjVaVEJNYWk5WGd1NVJRQUFtUVB1eXJ1UFRzMk9vamd5VF9OUHVpUjhIS3JxT2lLbjRkRzBnckF5cUhJcjBJOA?oc=5"
-  },
-  {
-   "text": "GALERIE: Po vraždě novináře skončil na Slovensku ministr, Ficova kráska i tajemník | FOTO 19 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiygFBVV95cUxPMjRvY3lsNGYzTUNEb2pDUnRITXpHRjVlRnd4ckVSUWlKTk1EWUp6VXVtRWV0eDU4M0FIWnVvdnQ0ZDliclhXMDJLQkx2NjhyLS1ITWVQSHQzQ19GUGVodW51Z3pkdFp5WlBRU2U4Y1kwaEtqUWxzemxvVnFXUEJkaVZURElnbHBzTXVzSm5GQi1QZmYtYjNXeFpUMjFkX3JBeXNQcVAteGhNMUNnNXBkWW41Yzh3S0Nad0ljejZwX05iRGhWdDVSNWtB?oc=5"
-  },
-  {
-   "text": "To byl zase týden 177: V novoročním projevu Petr Pavel vzpomíná na největší fiaska české vlády - Extra.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMivAFBVV95cUxOZHhBYjdINldacF9NeXQ5cXhXNFVfbzh0Tmp5ZlZSN0FydHVHZlFwZm1uWlg4NlpBdTMwNDE1Q29idlF0NDhXTTl1UFJVNFh2VEFUV1B5M18wbWJrSlEtUzlnZWlDdk5wSGtVNWhhVE9RblYzT1JYQ0pTSl9Va2Q5eEI5NGdNZFlLRy1IbGxSWDdrRHNNTEJabUIwYXhaZFdzeWxOYkc2Tk1mYWtoY0NwWmlxTjJBZl8wdnc3Xw?oc=5"
-  },
-  {
-   "text": "GALERIE: Vyhořelá Kampa se o víkendu opět otevře. Opravy muzea ale potrvají několik měsíců | FOTO 7 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi0wFBVV95cUxPOVhFV05YYXVaNXZQVVB3OFJFcThJZFk4S2Rtem9Db2t1b2tmQWxMZzIxcHpZVkFzamp0R2lXQUp5NV9ZWlFvaTVDM0hYVk9WUU52amlpX2xNM2R5SWxGUFpDY0ZIU3J6QnlMcXFtbU9LRGt0d0hXOHdZS0FBX3FmMGd3eDJXcnJMall6NUZmd2hPc1BGUV9BbVZRTjc5a1ZVdG5HeFFMai12LU1FTzJnSnJ0Z1VERHhuSDAwcHRSdDh3RFBXNGFvQUgxUGlVdGdwaldZ?oc=5"
-  },
-  {
-   "text": "GALERIE: Politici míří na sudetský sjezd: Přijede Bělobrádek i Herman | FOTO 7 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitwFBVV95cUxNanVkakcyQk04QmxlektraWQxNEJTTWNtX1UxeThkUUZxclpYRm1HdUktaTdkODBwNGRzV3R2c3JzSVZNdWd3V01lY2N2MzN1dXRDa01SajBNeEgwVllibE9fc1F0WjVIOWdSbV9NMVd6cXl1YlppM1h6THczOWlGR3VhWm9WLWhjR014TG5LSm0zUkVrNXBrOUtsUm8tYlRqYWgydzBLZlZzakRhS2lBdG16LWpqeEE?oc=5"
-  },
-  {
-   "text": "GALERIE: Hrzánský palác zpřístupní lidem: Bydlel v něm prezident Masaryk nebo stavitel svatovítské katedrály | FOTO 7 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi7AFBVV95cUxPS0VpOWxLZkF2Q1JIaXQ1bG9Sb1lRZ3o1d19naWl2OG5LTlItSFhpTU5LaHdWZG82R2oySGpjbElZZmxmNDQzVmg5NUJYOTRBekNQZmFfQU1pNTZJdUtUVWhfNmY5a0NfY2hKMl83ajZiMFJ4ZGZfLUVLUGlOVGhLc29hLTlYMGgzWkdsNW9sR0FGVDdfRUpQYXZ4QWZhWWIzSWl6cDlFeXJ4S0ZueFlpUGZnQkpfdTJPUktIMnQ2bG9HdFpKay00R0ttelBMb1NvZDliTElycXhQX1gzS3docndVZHc5T1FsMXUzdg?oc=5"
-  },
-  {
-   "text": "GALERIE: Pohled z helikoptéry: Plameny ničí Národní muzeum v Praze | FOTO 30 - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMitAFBVV95cUxQbTU1b2RnbU5BRGVNM1AzNHpGR1FOaFRSZXoxY1VtME5lbmJ3bjltOTI2Z25WakZ2NWhoeUtJY0VMZkMwMGpJT01DNW1kYmp0Y19OUE93N0NreVhKVXNVNXBRN3NYaWdCZmlhMGVJZjZweTlZeE9mWlVGX2hIUHpOaTdPbjJZRzBhXzBBN2l5dDIxWHpEdTYxSUwzYW1MUFA5a3ZQWFpmWTd6MmtWUS1mZkJ5dGM?oc=5"
-  },
-  {
-   "text": "Hanoj ​​si klade za cíl v roce 2027 přivítat 10,2 milionu zahraničních turistů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimgFBVV95cUxPOE01SjJXd3FBdTIySEZPZFl2ZXVvT0thSnpPMTdoRk4zMXV0djk3RzFvUFpoQ1E2bFJ3cHpGaDQ2eEQxd3lpTF9wS1NrbDBwd2ZDMDRibXhUbHFCSXdUVDJCeE5GQ3pFbF9VcDRSOEFzN2dPeEZsU3ZsdVp2TnQ2Y0lqeW5KM29OakJzVzBFWmN0OFJWcV94RTNn?oc=5"
-  },
-  {
-   "text": "„Rekordy“, které zanechaly stopu na Vietnam Creative Advertising Awards 2026. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMinwFBVV95cUxPdEFGbXlneUFablpGUzlFMnZvUVN2a1d4QUxpTmdfWE5ocE9HQVEzeG9wMnA3d0lYQmVJcmZWUzF5bGF0OXRJMjJ4c2VLeGg0R0FHM1M3OW5QRzVmNnZUaDQ2RGJ1bS1WTlZXNGx1cktWSlZxWU13eHFFLWNWTVJsU2dwaldseTZhWWlkUnlQc3Eyc0lyTjBISnJmbEU1YVU?oc=5"
-  },
-  {
-   "text": "Letiště Da Nang je na začátku roku plné turistů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMihwFBVV95cUxPd1YxazY4Q3BRaXlPd2N1YnR2WWV3RFo4VmdKZmJNMEp4R0Njdk1KTXdkX01qdW04ODFOMUVnQzNRd2p0ZmZPTEdIdWFNMGsyTU95WTdGVkM1cW9hME5CYXpmQ1N6WkZqWlVXS0ZWRm1yQzUycGRSRWtfeThuV2d5azg0NHlYeGs?oc=5"
-  },
-  {
-   "text": "Ho Či Minovo Město přivítá turisty začátkem roku 2027 na letišti Tan Son Nhat a ostrově Con Dao. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiiwFBVV95cUxORHc4b3UwR1lua0RndkJIRmgyTnh1T3UwQVE2MTB4RnBZOTlzZVktdEpxZnc2OU9tQTljTGRucENiMXpfOG5tWVpDLWFGUGFoRTE4NjA2QXlqT3dNNFJrdEp6MkV3aDd6SHAyaTZuT2dRMHJJRXcyWW9Ua043VFByQ3MxN2RlTjZpbjZJ?oc=5"
-  },
-  {
-   "text": "Začátkem roku 2027 přivítá Vinh Long téměř 70 zahraničních turistů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMijwFBVV95cUxNQW5HeG5NSWdXd0RBOGd1RGtSc1o3OXNXRkwtaXJrSTdsaWZyZ01PUDJmMUZPVVU2XzV3aFdZbk53Q1Q1bDZKWERldTI0VU5OS0dGRUZnYVY2aXJIdTNqblBpRnFYUGthVXZjMk0xWHFRZ2RPdDV5SUlHczBHWGFRaWs3R083UzJuLXdwY0JfSQ?oc=5"
-  }
- ],
- "last_digest_date": "2026-12-31"
+ "digest_queue": [],
+ "last_digest_date": "2027-01-01"
 }
