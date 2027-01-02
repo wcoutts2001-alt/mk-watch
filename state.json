@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2027-01-02T07:42:44+00:00",
+   "last_success_at": "2027-01-02T14:50:10+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -161,7 +161,7 @@
     "instagram:a4901e59e6399ce2",
     "instagram:50ab41586010054c"
    ],
-   "last_success_at": "2027-01-02T07:42:44+00:00",
+   "last_success_at": "2027-01-02T14:50:10+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-29T12:16:22+00:00"
   },
@@ -169,22 +169,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2027-01-02T07:42:44+00:00",
+   "last_success_at": "2027-01-02T14:50:10+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:6dd905f59967570a",
-    "news:1dd59372ffbb63cf",
-    "news:a3e3b9efebaa0b2f",
-    "news:fec6f3c676c9a62c",
-    "news:2130989305d3febc",
-    "news:d7c5f087aabc8a88",
-    "news:5714bff087ff6df5",
-    "news:d90494f89344c14c",
-    "news:19d4647a4b690197",
     "news:8aaea448d009ba56",
     "news:4efb00db2381f3e6",
     "news:7d0ac4c3c11912ae",
@@ -675,11 +666,20 @@
     "news:c5f2cad0c333187f",
     "news:b09634faaa9b95fc",
     "news:f1129f01ed5933d3",
-    "news:24edb84f1920928f"
+    "news:24edb84f1920928f",
+    "news:596f46ddd7b55c1c",
+    "news:a06a5be76fe8a8a4",
+    "news:dc0da00f815a3f45",
+    "news:f720942f9c762205",
+    "news:10ed4a20a9b693de",
+    "news:534d7ef1ae50f38a",
+    "news:a209966a5a172ff0",
+    "news:fd4153a456446597",
+    "news:66953e1eb0aa2823"
    ],
-   "last_success_at": "2027-01-02T07:42:44+00:00",
+   "last_success_at": "2027-01-02T14:50:10+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2027-01-02T07:42:44+00:00"
+   "last_new_item_at": "2027-01-02T14:50:10+00:00"
   }
  },
  "digest_queue": [
@@ -718,6 +718,33 @@
   },
   {
    "text": "Vytváření hodnotových řetězců z vietnamských kulturních zdrojů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMigAFBVV95cUxPaDRzZGxUb013V2hjQUd2eHFIY212aUlmWnV0d2FHYks3ZTQ2d0ZaNDNYb1djaHRXMzNObktCX0tUYWxUaUtiaV8wdS1TQ1c1YWowUkEtYk4tMDNUanRqeDBIR2ZHczA4ZnhINzVvLXJBekJyT2VWaFV5V1ZxZzREVA?oc=5"
+  },
+  {
+   "text": "„Komunisti jsou ostuda Česka.“ Herman a spol. uctili hrdiny, co jim vzdorovali - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiygFBVV95cUxQbUFWTWd3WC1ROExZcVZaUHoybHlaWExMcEFXTVpwRTRFNFlvbk4zbzJYOXJoUXAyN2lVUWllaHZxalV0eTNBZVZmUEhWWlB4dW90SlhEWVg4SVRMYlQtQllxaWNkUGppTGdjSE1LcU5Jdkh2NXQ3cEQyckVqQTJTNHowMXR6T1RuUHFoOHZuSFFzejhEaXJoWVNyeUZaNXNLWHFOXzJ1SmIwRzVxU2p3VE44MmJNVHAzX3plM2oyaW9Ibk5RaURFVldn?oc=5"
+  },
+  {
+   "text": "Zachování kulturní identity a uvolnění rozvojového potenciálu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMidkFVX3lxTE9RWlE3Tkt0cE5JOFFTNU9ZakhOVHRvVkVIZ0ZlOWVBUGRab0RyZVBuWG9PU1FVRGxLUWhvRFVkRV9zNmJkVTVPSEdiYTJTbHFQeG9PQ3J5ZFZ5ZHBZczZhT29ya3VHMGZKRHBUbHF5UzZPS3lqTWc?oc=5"
+  },
+  {
+   "text": "V roce 2027 přivítáme první turisty do Hue letecky. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilwFBVV95cUxQMjRESjQ4R0dQNWVoQ2JiZGN1cUtFSFJVTVdPSWRQNFdQNDBZQUlTS0lleWRla2NqQnF4bnI1OTM1ck1zVGVCc001dS1WWW5aVFE1cDdUcTFCZHhMSmVVMjB2TzkyNjVZRnByYWhZWUYtTHp6N053S2JIZkxJX3lrQi00SW5zMk9wVldTaldZdE1DaTNtWS1R?oc=5"
+  },
+  {
+   "text": "[Video] Phong Nha - Ke Bang se řadí mezi 10 nejlepších destinací pro dobrodružnou turistiku na světě. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiogFBVV95cUxOc2xaNzVReW92LWhKbng3R05JdkhFRHRObTJDUG5MOEdRQmo1eGlMbHRSWlY2SkJ3NGlRaS04bTA0X2FSclBQdjM3RVozSk94RnNXc1BVN0lDXzcyTkVtX1Q3ZEhDVlVDQ05lclRzMjNjWmJLeDh6UWt2Y1J0aG8yRG44VVoxTXpjb0dOMFJna0FJaWF1U1hOLVVkdndrRjAyLUE?oc=5"
+  },
+  {
+   "text": "Lang Son v roce 2027 přivítá první skupinu turistů přes mezinárodní hraniční bránu Huu Nghi. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMirwFBVV95cUxPQVcxZDVjQlE3eWR3dFA1bVJ6eTZDcEhsYWNXaFNjNU9VcDdBeWxTUzFVVDdScWQ1aHFMbVN6aVhMVFltVUE4SEN2RWwySk02SXJ1dGdqdl9kX2h2YUR6Z2xwTmFsNnZLTmlnN0liWUpLNF8tRW9ocDZHc2JCcW54M25xbHhYQS1kQWlMU1IxYjVYY0pSWVJoWnhTbGJNeUt0TkEtYkJxR1ZLNkp6SjJR?oc=5"
+  },
+  {
+   "text": "Turismus je na Nový rok 2027 v plném proudu. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiekFVX3lxTE03VkdKZ21rVXlOMGd3NnFvZkZKbndpeTlFdjBkMnZRaVhJemF0MHJFYV9QRXdWblJMWlF1MmY2cmdZMGFzUWtDa21fdk5vOUZKTTZNbDlxY2FjeGhXV1JMRG9DNFE1ei1qOU5wR0Y2bTJ6cHRITXdvSDVn?oc=5"
+  },
+  {
+   "text": "Téměř 1 000 sportovců se v Can Tho zúčastnilo deskové hry na SUPu, závodu modelů lodí a závodu miniloďek. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMixgFBVV95cUxNQXlLNUJld0JNY05YM0laWEQyRlVXXzJnZ3dKUXRMTVlDNTZ0aUZTZ2YyYkxLLVplX0FraXVqTlNrRl83aHhKdklGaHQtV29QTFBRUWRSOU5QeW1YRVJMa1R1bDVMZmxrWFRVVGhpdWE2YmF3TzJwaUlYbGJLRWJTS3dNOVpaX1NkY0dYazNKMTlqNGdKVDdQRVpialVJbk5OVnJLYS1IREJfU1hraXk3MzY2LWtuTVpiWmhLaWFzSnhrdlpVS3c?oc=5"
+  },
+  {
+   "text": "Dien Bien postavil plovoucí pódium uprostřed jezera, obklopené rozlehlými poli květů třešní. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiogFBVV95cUxPb3dGc3dkeHV5b3BBUDNCUHV5SnVMOE9mREZOcm1qNlpBSXprMHJLcmp4VUNvS181WkJDT1JCc1RncXRKYmlEbzJMbjVWbnlhTXhTSUlMYVJpR3daN19wZ2NVWmpLVlB3TDBhcHRoU0hSUHY5U0FHbEotYnRHYlJ1aU9aSTBLekZtSE9uOWw1Z1UwQmxRR0lRRHVtN3EtQkQ3SlE?oc=5"
+  },
+  {
+   "text": "Vítejte první cestující na prvním letu do Gia Lai v roce 2027. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMimwFBVV95cUxPbnRvRVEwM1l5T1NHYmowMFVOZlE5NHFlSzJydEd3Qml0UTUzekVDNU0yeXlGOGJhTkxiaWVUdDU2dThCYVpSMkJDWWhiTjdFRlRtdkNmNHlsdVFKQXdDVFZLOE9HZWRSSXFfTVlydjZtSWFqVVh6alJjYWFFLTRJa0tZTGV2ZjNmN3c3YlhoTzB0a0NPcHRKc1lKWQ?oc=5"
   }
  ],
  "last_digest_date": "2027-01-01"
