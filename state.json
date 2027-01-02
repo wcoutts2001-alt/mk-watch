@@ -42,7 +42,7 @@
     "website:7c24f6ce374ace21",
     "website:e5a6956f5c475e09"
    ],
-   "last_success_at": "2027-01-02T01:01:55+00:00",
+   "last_success_at": "2027-01-02T07:42:44+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-14T16:46:16+00:00"
   },
@@ -161,7 +161,7 @@
     "instagram:a4901e59e6399ce2",
     "instagram:50ab41586010054c"
    ],
-   "last_success_at": "2027-01-02T01:01:55+00:00",
+   "last_success_at": "2027-01-02T07:42:44+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-12-29T12:16:22+00:00"
   },
@@ -169,21 +169,13 @@
    "seen": [
     "x:56dce69424a3b48f"
    ],
-   "last_success_at": "2027-01-02T01:01:55+00:00",
+   "last_success_at": "2027-01-02T07:42:44+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
    "last_new_item_at": "2026-10-14T16:05:56+00:00",
    "alerted": true
   },
   "news": {
    "seen": [
-    "news:3dcef8abdcd10059",
-    "news:73b3a6211b2d9207",
-    "news:289dba723a01ca1f",
-    "news:5ff12e501e570664",
-    "news:90a3f750320b7b00",
-    "news:f6ba6e96aaade57d",
-    "news:bb4d1327bc363222",
-    "news:2bfc67db980acc41",
     "news:6dd905f59967570a",
     "news:1dd59372ffbb63cf",
     "news:a3e3b9efebaa0b2f",
@@ -675,11 +667,19 @@
     "news:2927576bf8a7d71a",
     "news:4169723f9b713d67",
     "news:85f8ab583db6ccc7",
-    "news:181a20d3fc59438c"
+    "news:181a20d3fc59438c",
+    "news:c7b93fbade710906",
+    "news:29af8f3322578256",
+    "news:990a07e4f46f2a25",
+    "news:1ae518cff5652468",
+    "news:c5f2cad0c333187f",
+    "news:b09634faaa9b95fc",
+    "news:f1129f01ed5933d3",
+    "news:24edb84f1920928f"
    ],
-   "last_success_at": "2027-01-02T01:01:55+00:00",
+   "last_success_at": "2027-01-02T07:42:44+00:00",
    "initialized": "2026-10-14T16:05:56+00:00",
-   "last_new_item_at": "2027-01-02T01:01:55+00:00"
+   "last_new_item_at": "2027-01-02T07:42:44+00:00"
   }
  },
  "digest_queue": [
@@ -694,6 +694,30 @@
   },
   {
    "text": "Hanoj ​​v roce 2027 vítá své první zahraniční návštěvníky. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMilgFBVV95cUxPT19hWHFydWZLNmtrOV9yNzJaQVU3RmJ4dE9ULTZfMm5lZTZnTTNOVHJ4SzVOSDd5M01SODJBYzBDY3RMMG1EZjkwbGc1T3VxcC13czZDLV9iRzFLbFZNZVRNMG1zUUV4Wm5CdHBUYTlXUkdlZVlpQ2VTM0VpWkM3VVRqLS1UTzBEQUpKRTdIUUlveUNJcEE?oc=5"
+  },
+  {
+   "text": "Praze došla trpělivost, opraví Libeňský most: „Na ministerstvo kultury nebudeme čekat,“ říká Dolínek - Blesk.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMi6AFBVV95cUxNb1dBNVZaNEF2M2EyajlRUEFGekpOLUc3d0ZnR0l2WHZpMHQzUkx3S2pJOTRkMUNCdnZoRUY5TUZGMWNFcDladzd1Y2ZTQmNFdDBkWEQ1ZlptdEY0d0M2cXBWRkV4OWlkeTktZ0FuSmRqXy0zQVM1VEZId1NmdERsZGtBbU5UTFdMSFViWnlGUFRvVk96UURNdmVZSzRaUTJQajNYSkRQaDZWUTVCZngwUC1abjcxOFJfcWpqaUtlMExGcEgta0t6bWFmMTJNY2FDME5WTVJ5S056SDdYSzI4MTNQVThqRnFM?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury, sportu a cestovního ruchu urychluje správní reformy s cílem vytvořit moderní správní systém v období 2026–2030. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiuAFBVV95cUxNWUw2ZUpoMnNGREIwbVlCUzRfZFpScWFRa0RMUHFrTzN0clM1Q2xxVlp1cEhsWXJKMGdyLVNiWWVzVHRxSV9uM3VDRmZKS3YySVgtR1ZUUjN1SmFEUkFyVUp5MnRabU9wR3o2Vm9zTVVrb2prYmpoeDVhMElmNm51UTM3cWNud3BSSnFqeTh2bXBYdzJvNHhrbUNrVWdZaUtzWWMzcV9BY2o5R19mbmNLSnVQczY0Z3dS?oc=5"
+  },
+  {
+   "text": "Kolik utratíte za kulturu? Někdo do 600 korun měsíčně, někdo nic, čím dál raději ale máme pasivnější zážitky - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMizAFBVV95cUxOdmRfNTh4dWRVa3c3STl0VzFsWDZUYXY5amJtLUhiWHgwZ1Z0d0F1UFVMMWFzWkZkWjVjZVl5Q0ZMdU5fQnZYMlVGYjRXM3l3eXl4cmc1N3I5N3BKZkY3SFNDWDNVZE5SM1EydG42ZHZFUTFuNE15blY5cFRzalFVM0Z4UnU1UkktQ1BBMWM4b3JDSU9yVUN3NWpaTkZuR3JCTHBXejRuTXlyNFBlaFdJM1hrQ0s2WUdUOXdRcGVmTU9DaFlFQkpwMkVWVHo?oc=5"
+  },
+  {
+   "text": "Ministerstvo kultury, sportu a cestovního ruchu: Zpracováno 485/487 dopisů/petic, nebyly zapojeny žádné velké skupiny. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMipgFBVV95cUxQbjI3Q1dEREgzcWUxcXk0MEVFbG9tRnUwYS1NcVVmRlFRSUtORndCTS1KMlFjeEJ0c1g1Mzk1VlFMWEFUY1JIY1ROcVBXQTNtQllhazhnTGpqMGl5SjRhMF9wQXNpY1RSRm9LMFFvWVlKRVgwVkRUQ1JMUENtZ3lDX1c1amZCTHlTcDlUcGZJNFBObk9MTm9FTDk3UFJYaGxMRTNTdGJ3?oc=5"
+  },
+  {
+   "text": "Studio N o temných scénářích roku: Mrtvé NATO, iracionální Babiš, ovládnuté instituce a Putinův Trump - Deník N\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiwwFBVV95cUxQTmhSMl9pWUxRZVB5X0Z3UUw3RVdNNk9ESlRfOUxFMzNlRXg0dHVQVzhKNkJ5b01uWS1SUlNNTXpMc3Q0V3MyUG9ITlp6NjVDSjVoUGlvdElHN3g5MU54THNXQy14cmdVZWJIVlg4ZlVrQXFILUJkYmJ6RFRUbDNNdkh1b1dTS0NrZkJuU0RacERsc2JoOGxwNFVKX0VER2x2S2NGRDVTcUtlTnVCWXJLMnJtZjlhMEhiWXd0cHRkQ2pDZ00?oc=5"
+  },
+  {
+   "text": "FOTO: Janek Ledecký se v pořadu K věci opřel do ministra kultury. – stránka 1 - Extra.cz\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiX0FVX3lxTE1nZ0hPRFdvNGVPckRZcmtVODZLejFKWHppMmhjS0VIWC1LaDd2aGZQb0daNmxlUnZWb3NReWFuNkdEWFA3dVAyVWpmY08tRHhaUWVlcmZ1cEd2N3RtdWhz?oc=5"
+  },
+  {
+   "text": "Příležitosti a výzvy jdou ruku v ruce. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMiZkFVX3lxTFBDdEY4VHN1ZWJ6Mm93WHJ2OWZ4b2otb0RGVzB2Q3g5UHlpUVlkLTFUOVN5UHQybjBhWF9TUUU2ekFKRzdySkF0c1hKSTZBbFhmY2JUeE85YTA4dFY3azBvS2E3bHdOQQ?oc=5"
+  },
+  {
+   "text": "Vytváření hodnotových řetězců z vietnamských kulturních zdrojů. - Vietnam.vn\n(News (Google News))\nhttps://news.google.com/rss/articles/CBMigAFBVV95cUxPaDRzZGxUb013V2hjQUd2eHFIY212aUlmWnV0d2FHYks3ZTQ2d0ZaNDNYb1djaHRXMzNObktCX0tUYWxUaUtiaV8wdS1TQ1c1YWowUkEtYk4tMDNUanRqeDBIR2ZHczA4ZnhINzVvLXJBekJyT2VWaFV5V1ZxZzREVA?oc=5"
   }
  ],
  "last_digest_date": "2027-01-01"
